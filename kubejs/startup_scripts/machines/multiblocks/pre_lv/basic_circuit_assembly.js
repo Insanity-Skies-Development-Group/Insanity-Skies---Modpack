@@ -1,9 +1,20 @@
+GTCEuStartupEvents.registry('gtceu:recipe_type', event => {
+
+    event.create('basic_circuit_assembly')
+        .category('circuitry')
+        .setEUIO('in')
+        .setMaxIOSize(12, 2, 3, 0)
+        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, FillDirection.LEFT_TO_RIGHT)
+        .setSound(GTSoundEntries.ASSEMBLER);
+
+});
+
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {
 
     event
-        .create('circuit_assembler', 'multiblock')
+        .create('basic_circuit_assembly', 'multiblock')
         .rotationState(RotationState.ALL)
-        .recipeType('dummy')
+        .recipeType('basic_circuit_assembly')
 		.appearanceBlock(() => Block.getBlock('gtceu:solid_machine_casing'))
         .pattern(definition => FactoryBlockPattern.start()
             .aisle(' BBBBB ', ' BBCBB ', ' DBBBD ', '   B   ', '       ') 
@@ -17,7 +28,11 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .aisle('DBBBBBD', 'DBGFGBD', 'BB   BB', 'DB   BD', ' BHBHB ') 
             .aisle('DBBBBBD', ' BEFEB ', ' B   B ', ' BB BB ', '  BBB  ') 
             .aisle(' BBBBB ', ' BB@BB ', ' DBBBD ', '   B   ', '       ') 
-            .where('B', Predicates.blocks('gtceu:solid_machine_casing'))
+            .where('B', Predicates.blocks('gtceu:solid_machine_casing')
+                .or(Predicates.abilities(PartAbility.IMPORT_ITEMS).setMaxGlobalLimited(6).setPreviewCount(1))
+                .or(Predicates.abilities(PartAbility.EXPORT_ITEMS).setMaxGlobalLimited(2).setPreviewCount(1))
+                .or(Predicates.abilities(PartAbility.IMPORT_FLUIDS).setMaxGlobalLimited(3).setPreviewCount(1))
+                .or(Predicates.abilities(PartAbility.INPUT_ENERGY).setMaxGlobalLimited(1)))
             .where(' ', Predicates.any())
             .where('C', Predicates.blocks('create:andesite_encased_shaft'))
             .where('D', Predicates.blocks('gtceu:steel_frame'))
@@ -29,5 +44,5 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .where('@', Predicates.controller(Predicates.blocks(definition.get())))
             .build()
         )
-        .workableCasingModel('minecraft:block/stone', 'gtceu:block/multiblock/primitive_blast_furnace');
+        .workableCasingModel('gtceu:block/casings/solid/machine_casing_solid_steel','gtceu:block/machines/assembler');
 });

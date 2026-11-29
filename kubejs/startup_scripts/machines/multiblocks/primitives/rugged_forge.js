@@ -1,6 +1,6 @@
 
 GTCEuStartupEvents.registry('gtceu:recipe_type', event => {
-	event.create('rugged_alloyer')
+	event.create('rugged_forge')
 		.category('primitive')
 		.setMaxIOSize(3, 2, 0, 0)
 		.setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT)
@@ -8,9 +8,9 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', event => {
 });
 
 GTCEuStartupEvents.registry('gtceu:machine', event => {
-	event.create('rugged_alloyer', 'primitive')
+	event.create('rugged_forge', 'primitive')
 		.rotationState(RotationState.ALL)
-		.recipeType('rugged_alloyer')
+		.recipeType('rugged_forge')
 		.appearanceBlock(() => Block.getBlock('kubejs:reinforced_stone_bricks'))
 		.pattern(definition => FactoryBlockPattern.start()
 			.aisle('AAA', 'AAA', 'AAA', 'AAA')
@@ -24,7 +24,7 @@ GTCEuStartupEvents.registry('gtceu:machine', event => {
 		.editableUI(
 			global.ui_builder({
 				group: 'primitive',
-				name: 'rugged_alloyer',
+				name: 'rugged_forge',
 				size: [166, 50],
 				background: GuiTextures.BACKGROUND,
 				progress: {

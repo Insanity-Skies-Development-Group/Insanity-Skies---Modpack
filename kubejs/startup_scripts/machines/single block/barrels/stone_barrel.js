@@ -1,3 +1,5 @@
+// to remove
+
 GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
     event
         .create('stone_barrel')

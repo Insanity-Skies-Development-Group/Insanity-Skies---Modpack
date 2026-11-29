@@ -1,4 +1,3 @@
-
 GTCEuStartupEvents.registry('gtceu:recipe_type', event => {
 
     event.create('reinforced_blast_furnace')
@@ -23,31 +22,31 @@ GTCEuStartupEvents.registry('gtceu:machine', event => {
             .aisle(' PPP ', ' P@P ', '  P  ', '  P  ', '     ', '     ')
             .where('@', Predicates.controller(Predicates.blocks(definition.get())))
             .where('P', Predicates.blocks('kubejs:refractory_heat_bricks'))
-            .where('#', Predicates.blocks('minecraft:air'))
+            .where('#', Predicates.air())
 			.where(' ', Predicates.any())
             .build())
-        .workableCasingModel('kubejs:block/hardmode/refractory_heat_bricks',
-        'gtceu:block/multiblock/primitive_blast_furnace')
+        .workableCasingModel('kubejs:block/hardmode/refractory_heat_bricks','gtceu:block/multiblock/primitive_blast_furnace')
         .editableUI(
-			global.ui_builder({
-				group: 'primitive',
-				name: 'reinforced_blast_furnace',
-				size: [166, 50],
-				background: GuiTextures.BACKGROUND,
-				progress: {
-					pos: [80, 16],
-					size: [20, 20],
-					texture: GuiTextures.PROGRESS_BAR_ARROW
-				},
-				inputs: [
-					{ type: 'item', index: 0, pos: [16, 16], texture: GuiTextures.SLOT },
-					{ type: 'item', index: 1, pos: [34, 16], texture: GuiTextures.SLOT },
-					{ type: 'item', index: 2, pos: [52, 16], texture: GuiTextures.SLOT },
-				],
-				outputs: [
-					{ type: 'item', index: 0, pos: [112, 16], texture: GuiTextures.SLOT },
-					{ type: 'item', index: 1, pos: [130, 16], texture: GuiTextures.SLOT }
-				],
-			})
-		);
+            global.ui_builder({
+                group: 'primitive',
+                name: 'reinforced_blast_furnace',
+                size: [176, 96],
+                background: GuiTextures.PRIMITIVE_BACKGROUND,
+                progress: {
+                    pos: [59, 39],
+                    size: [20, 15],
+                    texture: GuiTextures.PRIMITIVE_BLAST_FURNACE_PROGRESS_BAR,
+                },
+                inputs: [
+                    { type: 'item', index: 0, pos: [34, 20], texture: GuiTextures.PRIMITIVE_SLOT },
+                    { type: 'item', index: 1, pos: [34, 38], texture: GuiTextures.PRIMITIVE_SLOT },
+                    { type: 'item', index: 2, pos: [34, 56], texture: GuiTextureGroup(GuiTextures.PRIMITIVE_SLOT, GuiTextures.PRIMITIVE_FURNACE_OVERLAY) }
+                ],
+                outputs: [
+                    { type: 'item', index: 0, pos: [86, 38], texture: GuiTextures.PRIMITIVE_SLOT },
+                    { type: 'item', index: 1, pos: [104, 38], texture: GuiTextureGroup(GuiTextures.PRIMITIVE_SLOT, GuiTextures.PRIMITIVE_DUST_OVERLAY) },
+                    { type: 'item', index: 2, pos: [122, 38], texture: GuiTextureGroup(GuiTextures.PRIMITIVE_SLOT, GuiTextures.PRIMITIVE_DUST_OVERLAY) }
+                ]
+            })
+        );
 }); 

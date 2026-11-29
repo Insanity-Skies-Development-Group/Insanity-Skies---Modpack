@@ -40,7 +40,7 @@ ServerEvents.recipes((event) => {
             // Mega Kiln
             if(material === 'poor_coals') return;
             event.recipes.gtceu
-                .kiln(id(`mega_${output.split(':')[1]}_via_${material}`))
+                .mega_kiln(id(`${output.split(':')[1]}_via_${material}`))
                 .itemInputs(`${16 * input.split('x ')[0]}x ${input.split('x ')[1]}`)
                 .itemInputs(`${baseFuelQuantity * defaultUseQuantity}x ${blockTag}`)
                 .itemOutputs(`${16 * output.split('x ')[0]}x ${output.split('x ')[1]}`)

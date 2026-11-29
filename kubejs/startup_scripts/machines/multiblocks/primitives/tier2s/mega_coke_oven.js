@@ -1,9 +1,19 @@
+GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
+    
+    event
+        .create('mega_coke_oven')
+        .category('primitive')
+        .setMaxIOSize(2, 1, 0, 1)
+        .setSound(GTSoundEntries.FURNACE);
+
+});
+
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {
 
     event
-        .create('mega_coker', 'multiblock')
+        .create('mega_coke_oven', 'multiblock')
         .rotationState(RotationState.ALL)
-        .recipeType('dummy')
+        .recipeType('mega_coke_oven')
 		.appearanceBlock(() => Block.getBlock('gtceu:coke_oven_bricks'))
         .pattern(definition => FactoryBlockPattern.start()
             .aisle('  BCBBBCB  ', '  BC D CB  ', '   BCCCB   ', '    CCC    ', '     C     ', '     C     ', '           ', '           ', '           ', '           ', '           ', '           ', '           ', '           ') 
@@ -19,7 +29,10 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .aisle('  BCBBBCB  ', '  BC   CB  ', '   BCCCB   ', '    C@C    ', '     C     ', '     C     ', '           ', '           ', '           ', '           ', '           ', '           ', '           ', '           ') 
             .where(' ', Predicates.any())
             .where('B', Predicates.blocks('gtceu:steel_frame'))
-            .where('C', Predicates.blocks('gtceu:coke_oven_bricks'))
+            .where('C', Predicates.blocks('gtceu:coke_oven_bricks')
+                .or(Predicates.abilities(PartAbility.IMPORT_ITEMS).setMaxGlobalLimited(3).setPreviewCount(1))
+                .or(Predicates.abilities(PartAbility.EXPORT_ITEMS).setMaxGlobalLimited(3).setPreviewCount(1))
+                .or(Predicates.abilities(PartAbility.EXPORT_FLUIDS).setMaxGlobalLimited(2).setPreviewCount(1)))
             .where('D', Predicates.blocks('create:andesite_encased_shaft'))
             .where('E', Predicates.blocks('kubejs:primitive_heat_escape_casing'))
             .where('F', Predicates.blocks('gtceu:steel_gearbox'))
@@ -28,5 +41,6 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .where('@', Predicates.controller(Predicates.blocks(definition.get())))      
             .build()
         )
-        .workableCasingModel('minecraft:block/stone', 'gtceu:block/multiblock/primitive_blast_furnace');
+        .workableCasingModel('gtceu:block/casings/solid/machine_coke_bricks', 'gtceu:block/multiblock/coke_oven');
+
 });

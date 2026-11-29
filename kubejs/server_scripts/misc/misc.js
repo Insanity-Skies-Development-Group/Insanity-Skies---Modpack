@@ -117,14 +117,14 @@ ServerEvents.recipes((event) => {
     ).id('insanity_skies:haunting/saplings')
 
     event.remove({ id: 'gtceu:laser_engraver/engrave_cpu_silicon' });
-    event.recipes.gtceu
-        .laser_engraver(id('engrave_cpu_silicon'))
-        .itemInputs('gtceu:silicon_wafer')
-        .notConsumable('#forge:lenses/light_blue')
-        .itemOutputs('gtceu:cpu_wafer')
-        .duration(900)
-        .EUt(120)
-        .cleanroom(CleanroomType.CLEANROOM);
+    // event.recipes.gtceu
+    //     .laser_engraver(id('engrave_cpu_silicon'))
+    //     .itemInputs('gtceu:silicon_wafer')
+    //     .notConsumable('#forge:lenses/light_blue')
+    //     .itemOutputs('gtceu:cpu_wafer')
+    //     .duration(900)
+    //     .EUt(120)
+    //     .cleanroom(CleanroomType.CLEANROOM);
 
     event.remove({ id: 'gtceu:centrifuge/endstone_separation' });
 
@@ -146,45 +146,45 @@ ServerEvents.recipes((event) => {
     event.remove({ id: /gtceu:forming_press\/copy_shape.*/ });
     event.remove({ id: /gtceu:forming_press\/copy_mold.*/ });
 
-    const mold = (type, ex, circuit) => {
-        let variant = ex == true ? 'extruder' : 'casting';
-        event.recipes.gtceu
-            .forming_press(id(`${type}_${variant}_hm`))
-            .itemInputs('gtceu:empty_mold')
-            .circuit(circuit)
-            .itemOutputs(`gtceu:${type}_${variant}_mold`)
-            .duration(40)
-            .EUt(24);
-    };
-    mold('block', true, 1);
-    mold('block', false, 2);
-    mold('ingot', true, 3);
-    mold('ingot', false, 4);
-    mold('plate', true, 5);
-    mold('plate', false, 6);
-    mold('gear', true, 7);
-    mold('gear', false, 8);
-    mold('small_gear', true, 9);
-    mold('small_gear', false, 10);
-    mold('rotor', true, 11);
-    mold('rotor', false, 12);
-    mold('bottle', true, 13);
-    mold('bottle', false, 14);
-    mold('tiny_pipe', true, 15);
-    mold('small_pipe', true, 16);
-    mold('normal_pipe', true, 17);
-    mold('large_pipe', true, 18);
-    mold('huge_pipe', true, 19);
-    mold('bolt', true, 20);
-    mold('ring', true, 21);
-    mold('cell', true, 22);
-    mold('cylinder', false, 23);
-    mold('ball', false, 24);
-    mold('pill', false, 25);
-    mold('nugget', false, 26);
-    mold('anvil', false, 27);
-    // mold('credit',false,28);
-    mold('name', false, 29);
+    // const mold = (type, ex, circuit) => {
+    //     let variant = ex == true ? 'extruder' : 'casting';
+    //     event.recipes.gtceu
+    //         .forming_press(id(`${type}_${variant}_hm`))
+    //         .itemInputs('gtceu:empty_mold')
+    //         .circuit(circuit)
+    //         .itemOutputs(`gtceu:${type}_${variant}_mold`)
+    //         .duration(40)
+    //         .EUt(24);
+    // };
+    // mold('block', true, 1);
+    // mold('block', false, 2);
+    // mold('ingot', true, 3);
+    // mold('ingot', false, 4);
+    // mold('plate', true, 5);
+    // mold('plate', false, 6);
+    // mold('gear', true, 7);
+    // mold('gear', false, 8);
+    // mold('small_gear', true, 9);
+    // mold('small_gear', false, 10);
+    // mold('rotor', true, 11);
+    // mold('rotor', false, 12);
+    // mold('bottle', true, 13);
+    // mold('bottle', false, 14);
+    // mold('tiny_pipe', true, 15);
+    // mold('small_pipe', true, 16);
+    // mold('normal_pipe', true, 17);
+    // mold('large_pipe', true, 18);
+    // mold('huge_pipe', true, 19);
+    // mold('bolt', true, 20);
+    // mold('ring', true, 21);
+    // mold('cell', true, 22);
+    // mold('cylinder', false, 23);
+    // mold('ball', false, 24);
+    // mold('pill', false, 25);
+    // mold('nugget', false, 26);
+    // mold('anvil', false, 27);
+    // // mold('credit',false,28);
+    // mold('name', false, 29);
 
     // event.recipes.gtceu
     //     .mixer(id('gray_iron_dust'))
@@ -193,27 +193,27 @@ ServerEvents.recipes((event) => {
     //     .duration(132)
     //     .EUt(120);
 
-    event.recipes.gtceu
-        .electric_blast_furnace(id('gray_iron_ingot'))
-        .itemInputs('gtceu:gray_iron_dust', 'gtceu:carbon_dust')
-        .itemOutputs('gtceu:gray_iron_ingot')
-        .blastFurnaceTemp(1800)
-        .duration(280)
-        .EUt(120);
+    // event.recipes.gtceu
+    //     .electric_blast_furnace(id('gray_iron_ingot'))
+    //     .itemInputs('gtceu:gray_iron_dust', 'gtceu:carbon_dust')
+    //     .itemOutputs('gtceu:gray_iron_ingot')
+    //     .blastFurnaceTemp(1800)
+    //     .duration(280)
+    //     .EUt(120);
 
-    event.recipes.gtceu
-        .assembler(id('data_access_hatch'))
-        .itemInputs(
-            'gtceu:mv_input_bus',
-            '9x gtceu:data_stick',
-            '24x gtceu:fine_platinum_wire',
-            '4x #gtceu:circuits/ev',
-            '4x gtceu:blue_alloy_double_cable'
-        )
-        .inputFluids('gtceu:silicone_rubber 576')
-        .itemOutputs('gtceu:data_access_hatch')
-        .duration(1200)
-        .EUt(480);
+    // event.recipes.gtceu
+    //     .assembler(id('data_access_hatch'))
+    //     .itemInputs(
+    //         'gtceu:mv_input_bus',
+    //         '9x gtceu:data_stick',
+    //         '24x gtceu:fine_platinum_wire',
+    //         '4x #gtceu:circuits/ev',
+    //         '4x gtceu:blue_alloy_double_cable'
+    //     )
+    //     .inputFluids('gtceu:silicone_rubber 576')
+    //     .itemOutputs('gtceu:data_access_hatch')
+    //     .duration(1200)
+    //     .EUt(480);
 
     // Clearing non Certus Outputs
     [

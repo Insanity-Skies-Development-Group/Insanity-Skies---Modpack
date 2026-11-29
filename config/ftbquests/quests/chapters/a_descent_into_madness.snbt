@@ -582,7 +582,7 @@
 				"Andesite - Sphalerite"
 				"Basalt - Pyrite"
 				"Blackstone - Magnetite"
-				"Deepslate - Galena"
+				"Deepslate - Chalcocite"
 			]
 			id: "299F2383569EEFA4"
 			size: 1.0d
@@ -1004,7 +1004,7 @@
 			size: 1.1d
 			tasks: [{
 				id: "2EECC19B0000F0AF"
-				item: "gtceu:rugged_alloyer"
+				item: "gtceu:rugged_forge"
 				type: "item"
 			}]
 			x: -6.0d

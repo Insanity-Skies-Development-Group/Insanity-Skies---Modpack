@@ -156,38 +156,38 @@ ServerEvents.recipes((event) => {
     event.remove({ id: 'gtceu:shaped/casing_steel_solid' });
     event.remove({ id: 'gtceu:assembler/casing_steel_solid' });
 
-    event.recipes.gtceu
-        .assembler(id('solid_machine_casing'))
-        .itemInputs('6x gtceu:steel_plate', 'gtceu:steel_frame')
-        .itemOutputs('2x gtceu:solid_machine_casing')
-        .circuit(6)
-        .duration(100)
-        .EUt(8);
+    // event.recipes.gtceu
+    //     .assembler(id('solid_machine_casing'))
+    //     .itemInputs('6x gtceu:steel_plate', 'gtceu:steel_frame')
+    //     .itemOutputs('2x gtceu:solid_machine_casing')
+    //     .circuit(6)
+    //     .duration(100)
+    //     .EUt(8);
 
-    event.recipes.gtceu
-        .mixer(id('porcelain_clay'))
-        .itemInputs('2x minecraft:clay_ball', 'minecraft:bone_meal', 'gtceu:small_ash_dust')
-        .itemOutputs('3x exnihilosequentia:porcelain_clay')
-        .duration(160)
-        .EUt(4);
+    // event.recipes.gtceu
+    //     .mixer(id('porcelain_clay'))
+    //     .itemInputs('2x minecraft:clay_ball', 'minecraft:bone_meal', 'gtceu:small_ash_dust')
+    //     .itemOutputs('3x exnihilosequentia:porcelain_clay')
+    //     .duration(160)
+    //     .EUt(4);
 
     event.remove({ output: 'laserio:logic_chip_raw' });
     event.remove({ output: 'laserio:logic_chip' });
-    event.recipes.gtceu
-        .circuit_facility(id('logic_chip_raw'))
-        .itemInputs('#gtceu:circuits/lv', '8x exnihilosequentia:porcelain_clay', 'gtceu:small_redstone_dust')
-        .inputFluids('gtceu:tin 36')
-        .itemOutputs('laserio:logic_chip_raw')
-        .duration(320)
-        .EUt(24);
+    // event.recipes.gtceu
+    //     .circuit_facility(id('logic_chip_raw'))
+    //     .itemInputs('#gtceu:circuits/lv', '8x exnihilosequentia:porcelain_clay', 'gtceu:small_redstone_dust')
+    //     .inputFluids('gtceu:tin 36')
+    //     .itemOutputs('laserio:logic_chip_raw')
+    //     .duration(320)
+    //     .EUt(24);
 
-    event.recipes.gtceu
-        .electric_blast_furnace(id('logic_chip'))
-        .itemInputs('laserio:logic_chip_raw')
-        .itemOutputs('laserio:logic_chip')
-        .duration(400)
-        .blastFurnaceTemp(960)
-        .EUt(30);
+    // event.recipes.gtceu
+    //     .electric_blast_furnace(id('logic_chip'))
+    //     .itemInputs('laserio:logic_chip_raw')
+    //     .itemOutputs('laserio:logic_chip')
+    //     .duration(400)
+    //     .blastFurnaceTemp(960)
+    //     .EUt(30);
 
     event.recipes.create
         .mechanical_crafting('gtceu:large_stone_barrel', [
@@ -299,17 +299,17 @@ ServerEvents.recipes((event) => {
         })
         .id('insanity_skies:mechanical_crafting/meshblock');
 
-    event.recipes.gtceu
-        .assembler(id('meshblock'))
-        .itemInputs(
-            '1x gtceu:treated_wood_frame',
-            '2x exnihilosequentia:flint_mesh',
-            '2x exnihilosequentia:string_mesh',
-            '4x gtceu:treated_wood_rod'
-        )
-        .itemOutputs('2x kubejs:meshblock')
-        .duration(80)
-        .EUt(6);
+    // event.recipes.gtceu
+    //     .assembler(id('meshblock'))
+    //     .itemInputs(
+    //         '1x gtceu:treated_wood_frame',
+    //         '2x exnihilosequentia:flint_mesh',
+    //         '2x exnihilosequentia:string_mesh',
+    //         '4x gtceu:treated_wood_rod'
+    //     )
+    //     .itemOutputs('2x kubejs:meshblock')
+    //     .duration(80)
+    //     .EUt(6);
 
     let fluidPipez = 'gtceu:iron_foil';
     event.recipes.create
@@ -383,14 +383,14 @@ ServerEvents.recipes((event) => {
         .loops(2)
         .id('insanity_skies:sequenced_assembly/fluid_cell');
 
-    event.remove({ id: 'gtceu:assembler/flower_pot' });
-    event.recipes.gtceu
-        .assembler(id('flower_pot'))
-        .itemInputs('3x minecraft:brick')
-        .itemOutputs('minecraft:flower_pot')
-        .circuit(0)
-        .duration(10)
-        .EUt(2);
+    // event.remove({ id: 'gtceu:assembler/flower_pot' });
+    // event.recipes.gtceu
+    //     .assembler(id('flower_pot'))
+    //     .itemInputs('3x minecraft:brick')
+    //     .itemOutputs('minecraft:flower_pot')
+    //     .circuit(0)
+    //     .duration(10)
+    //     .EUt(2);
 
     //Mass Removals
 

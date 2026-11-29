@@ -42,37 +42,27 @@ StartupEvents.registry('item', (event) => {
         'rotor','spring','small_spring','single_wire',
         'fine_wire','fluid_pipe','item_pipe',
     ].forEach((id) => {
+        
         event.create(`incomplete_${id}`).maxStackSize(64).texture(`kubejs:item/hm/incomplete_parts/incomplete_${id}`);
+        
     });
 
     // === Tools ===
-    event
-        .create('basic_scavenging_rod')
-        .maxDamage(256)
-        .unstackable()
-        .texture(`kubejs:item/hm/pre-lv/basic_scavenging_rod`);
+    event.create('basic_scavenging_rod').maxDamage(256).unstackable().texture(`kubejs:item/hm/pre-lv/basic_scavenging_rod`);
 
-    event
-        .create('scavenging_rod')
-        .maxDamage(512)
-        .unstackable()
-        .texture(`kubejs:item/hm/pre-lv/scavenging_rod`);
+    event.create('scavenging_rod').maxDamage(512).unstackable().texture(`kubejs:item/hm/pre-lv/scavenging_rod`);
 
-    event
-        .create(`ulv_emitter`)
-        .texture(`kubejs:item/hm/pre-lv/ulv_emitter`);
+    event.create(`ulv_emitter`).texture(`kubejs:item/hm/pre-lv/ulv_emitter`);
 
     // === Ceramic Molds
-    ['ingot', 'ball', 'raw'].forEach(
-        (ceramic) => {
-        event
-            .create(`unfired_${ceramic}_ceramic_casting_mold`)
-            .texture(`kubejs:item/hm/pre-lv/unfired_${ceramic}_ceramic_casting_mold`);
+    ['ingot', 'ball', 'raw'].forEach((ceramic) => {
+
+        event.create(`unfired_${ceramic}_ceramic_casting_mold`).texture(`kubejs:item/hm/pre-lv/unfired_${ceramic}_ceramic_casting_mold`);
+
         if (ceramic !== 'raw')
-        event
-            .create(`${ceramic}_ceramic_casting_mold`)
-            .texture(`kubejs:item/hm/pre-lv/${ceramic}_ceramic_casting_mold`);
-        }
-    );
+
+        event.create(`${ceramic}_ceramic_casting_mold`).texture(`kubejs:item/hm/pre-lv/${ceramic}_ceramic_casting_mold`);
+        
+    });
 
 });

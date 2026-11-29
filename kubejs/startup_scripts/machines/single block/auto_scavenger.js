@@ -3,7 +3,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
         .create('auto_scavenger')
         .category('primitive')
         .setEUIO('in')
-        .setMaxIOSize(3, 10, 0, 0)
+        .setMaxIOSize(1, 1, 0, 0)
         .setProgressBar(GuiTextures.PROGRESS_BAR_SIFT, FillDirection.LEFT_TO_RIGHT)
         .setSound(GTSoundEntries.MINER);
 });

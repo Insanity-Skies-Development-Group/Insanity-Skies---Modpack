@@ -15,24 +15,19 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
         .create('large_barrel', 'primitive')
         .rotationState(RotationState.ALL)
         .recipeType('large_barrel')
-        .appearanceBlock(GTBlocks.TREATED_WOOD_PLANK)
-        .pattern((definition) =>
-            FactoryBlockPattern.start()
-                .aisle('DDD', 'PPP', 'PPP', 'PPP')
-                .aisle('DDD', 'P P', 'P P', 'P P')
-                .aisle('DDD', 'PCP', 'PPP', 'PPP')
-                .where('C', Predicates.controller(Predicates.blocks(definition.get())))
-                .where('P', Predicates.blocks(GTBlocks.TREATED_WOOD_PLANK.get())
-                        .or(Predicates.abilities(PartAbility.IMPORT_ITEMS).setMaxGlobalLimited(2).setPreviewCount(1))
-                        .or(Predicates.abilities(PartAbility.EXPORT_ITEMS).setMaxGlobalLimited(2).setPreviewCount(1))
-                        .or(Predicates.abilities(PartAbility.IMPORT_FLUIDS).setMaxGlobalLimited(2).setPreviewCount(1))
-                        .or(Predicates.abilities(PartAbility.EXPORT_FLUIDS).setMaxGlobalLimited(2).setPreviewCount(1))
-                    )
-                .where('D', Predicates.blocks(GTBlocks.CASING_PUMP_DECK.get()))
-                .where(' ', Predicates.air())
-                .build()
+		.appearanceBlock(() => Block.getBlock('create:copper_casing'))
+        .pattern(definition => FactoryBlockPattern.start()
+            .aisle('ABA', 'BBB', 'BBB', 'BBB', 'ABA') 
+            .aisle('BBB', 'B B', 'B B', 'B B', 'BBB') 
+            .aisle('ABA', 'BBB', 'B@B', 'BBB', 'ABA') 
+            .where('A', Predicates.blocks('gtceu:copper_frame'))
+            .where('B', Predicates.blocks('create:copper_casing')
+                /*.or(Predicates.abilities(PartAbility.PRIMITIVE_IO).setExactLimit(2))*/)
+            .where(' ', Predicates.any())
+            .where('@', Predicates.controller(Predicates.blocks(definition.get())))
+            .build()
         )
-        .workableCasingModel('gtceu:block/treated_wood_planks', 'gtceu:block/machines/brewery')
+        .workableCasingModel('create:block/copper_casing', 'kubejs:block/multiblock/primitive_blast_furnace')
         .editableUI(
             global.ui_builder({
                 group: 'primitive',
@@ -47,26 +42,14 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
                 inputs: [
                     { type: 'item', index: 0, pos: [42, 20], texture: GuiTextures.PRIMITIVE_SLOT },
                     { type: 'item', index: 1, pos: [42, 38], texture: GuiTextures.PRIMITIVE_SLOT },
-                    {
-                        type: 'fluid',
-                        index: 0,
-                        pos: [24, 29],
-                        texture: GuiTextureGroup(
-                            GuiTextures.PRIMITIVE_SLOT,
-                            GuiTextures.PRIMITIVE_LARGE_FLUID_TANK_OVERLAY.getSubTexture(0, 0.04, 1, 0.22)
-                        ),
+                    {type: 'fluid', index: 0, pos: [24, 29], texture: GuiTextureGroup(
+                        GuiTextures.PRIMITIVE_SLOT,GuiTextures.PRIMITIVE_LARGE_FLUID_TANK_OVERLAY.getSubTexture(0, 0.04, 1, 0.22)),
                     },
                 ],
                 outputs: [
                     { type: 'item', index: 0, pos: [114, 20], texture: GuiTextures.PRIMITIVE_SLOT },
-                    {
-                        type: 'fluid',
-                        index: 0,
-                        pos: [114, 38],
-                        texture: GuiTextureGroup(
-                            GuiTextures.PRIMITIVE_SLOT,
-                            GuiTextures.PRIMITIVE_LARGE_FLUID_TANK_OVERLAY.getSubTexture(0, 0.04, 1, 0.22)
-                        ),
+                    {type: 'fluid', index: 0, pos: [114, 38], texture: GuiTextureGroup(
+                        GuiTextures.PRIMITIVE_SLOT,GuiTextures.PRIMITIVE_LARGE_FLUID_TANK_OVERLAY.getSubTexture(0, 0.04, 1, 0.22)),
                     },
                 ],
             })

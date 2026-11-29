@@ -1,5 +1,4 @@
 {
-	always_invisible: true
 	default_hide_dependency_lines: false
 	default_quest_shape: "hexagon"
 	filename: "primitive_industry"
@@ -35,8 +34,8 @@
 				item: "gtceu:wrought_iron_ingot"
 				type: "item"
 			}]
-			x: -5.5d
-			y: -3.0d
+			x: -6.0d
+			y: -3.5d
 		}
 		{
 			dependencies: [
@@ -129,10 +128,7 @@
 			y: -5.0d
 		}
 		{
-			dependencies: [
-				"0091DD5DAE9FDF9C"
-				"40B1212619EC3444"
-			]
+			dependencies: ["0091DD5DAE9FDF9C"]
 			id: "7DC45B6F1A400CFF"
 			size: 1.0d
 			tasks: [
@@ -152,10 +148,7 @@
 			y: -1.0d
 		}
 		{
-			dependencies: [
-				"0091DD5DAE9FDF9C"
-				"40B1212619EC3444"
-			]
+			dependencies: ["0091DD5DAE9FDF9C"]
 			id: "6D262ABDB7EEC605"
 			size: 1.0d
 			tasks: [
@@ -217,7 +210,6 @@
 		}
 		{
 			dependencies: [
-				"40B1212619EC3444"
 				"59A805C314717BA0"
 				"3235C80BA953B772"
 			]
@@ -229,8 +221,8 @@
 				item: "gtceu:steam_ore_factory"
 				type: "item"
 			}]
-			x: -9.5d
-			y: 1.0d
+			x: -12.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["1645E2B5BEFA80A3"]
@@ -246,7 +238,6 @@
 			y: -1.0d
 		}
 		{
-			dependencies: ["40B1212619EC3444"]
 			hide_dependent_lines: true
 			id: "43A9AA9BB750AEA2"
 			size: 1.0d
@@ -255,8 +246,8 @@
 				item: "gtceu:high_pressure_steam_hammer"
 				type: "item"
 			}]
-			x: -11.5d
-			y: 1.0d
+			x: -8.5d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -299,8 +290,8 @@
 				item: "gtceu:industrial_steam_casing"
 				type: "item"
 			}]
-			x: -5.5d
-			y: 1.0d
+			x: -5.0d
+			y: -1.0d
 		}
 		{
 			dependencies: [
@@ -348,8 +339,8 @@
 			shape: "gear"
 			size: 1.0d
 			tasks: [{
-				id: "3B2609053CCD0541"
-				item: "gtceu:circuit_manufacturing_facility"
+				id: "2419F50EC90DB7E9"
+				item: "gtceu:circuit_assembler"
 				type: "item"
 			}]
 			x: 4.5d
@@ -434,7 +425,6 @@
 				"5F808C6A353FF66D"
 				"6C9CBCF4C1B1495E"
 			]
-			hide_dependent_lines: true
 			id: "40B1212619EC3444"
 			size: 1.0d
 			tasks: [{
@@ -777,7 +767,10 @@
 			y: -6.5d
 		}
 		{
-			dependencies: ["6E4E66851C359241"]
+			dependencies: [
+				"6E4E66851C359241"
+				"40B1212619EC3444"
+			]
 			id: "13E13EF9C548450F"
 			tasks: [{
 				id: "26A8719CE7C4042E"
@@ -836,8 +829,8 @@
 				item: "kubejs:primitive_heat_escape_casing"
 				type: "item"
 			}]
-			x: -16.5d
-			y: 7.5d
+			x: -13.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["13E13EF9C548450F"]
@@ -847,8 +840,8 @@
 				item: "gtceu:steam_assembler"
 				type: "item"
 			}]
-			x: -18.0d
-			y: 7.5d
+			x: -15.0d
+			y: 3.0d
 		}
 		{
 			id: "63D792EF5D75290F"
@@ -923,6 +916,98 @@
 			}]
 			x: -3.5d
 			y: -6.0d
+		}
+		{
+			id: "0A407F4063AE8191"
+			tasks: [{
+				id: "188B5474FE3BDC10"
+				item: "gtceu:deepslate_slurry_t1_bucket"
+				type: "item"
+			}]
+			x: -19.5d
+			y: -10.5d
+		}
+		{
+			id: "0BFCBCD1F7F3C839"
+			tasks: [{
+				id: "37558B16BE62CF34"
+				item: "gtceu:andesite_slurry_t1_bucket"
+				type: "item"
+			}]
+			x: -22.5d
+			y: -10.5d
+		}
+		{
+			id: "723BAA152BD3C20B"
+			tasks: [{
+				id: "6D5AFE78D85E113C"
+				item: "gtceu:basalt_slurry_t1_bucket"
+				type: "item"
+			}]
+			x: -21.5d
+			y: -10.5d
+		}
+		{
+			id: "180DC970098C3E29"
+			tasks: [{
+				id: "60D51B841E6E4A6D"
+				item: "gtceu:diorite_slurry_t1_bucket"
+				type: "item"
+			}]
+			x: -18.5d
+			y: -10.5d
+		}
+		{
+			id: "40AFC41129C0D331"
+			tasks: [{
+				id: "19DC217606E18C9C"
+				item: "gtceu:granite_slurry_t1_bucket"
+				type: "item"
+			}]
+			x: -17.5d
+			y: -10.5d
+		}
+		{
+			id: "6DF467AFD6DBCDB5"
+			tasks: [{
+				id: "43E5F9A19A06B8E5"
+				item: "gtceu:tuff_slurry_t1_bucket"
+				type: "item"
+			}]
+			x: -16.5d
+			y: -10.5d
+		}
+		{
+			id: "1B58BE89B97FD11A"
+			tasks: [{
+				id: "635F61B19033D946"
+				item: "gtceu:blackstone_slurry_t1_bucket"
+				type: "item"
+			}]
+			x: -20.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3235C80BA953B772"]
+			id: "318ADCE458113A8F"
+			tasks: [{
+				id: "1E0D6CC88C63762B"
+				item: "gtceu:mega_kiln"
+				type: "item"
+			}]
+			x: -13.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3235C80BA953B772"]
+			id: "0FB26475CEA124DA"
+			tasks: [{
+				id: "3062C5C2AEAB3C6B"
+				item: "gtceu:large_rugged_forge"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 4.0d
 		}
 	]
 	title: "Primitive Industry - WIP"

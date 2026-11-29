@@ -261,13 +261,13 @@ ServerEvents.recipes((event) => {
             .id(`insanity_skies:shaped/${log}_1_alt`);
     });
 
-    event.remove({ output: `minecraft:crafting_table` });
-    event.recipes.gtceu.assembler('crafting_table')
-        .itemInputs('#minecraft:logs','kubejs:canvas')
-        .itemOutputs('minecraft:crafting_table')
-        .circuit(0)
-        .duration(100)
-        .EUt(5);
+    // event.remove({ output: `minecraft:crafting_table` });
+    // event.recipes.gtceu.assembler('crafting_table')
+    //     .itemInputs('#minecraft:logs','kubejs:canvas')
+    //     .itemOutputs('minecraft:crafting_table')
+    //     .circuit(0)
+    //     .duration(100)
+    //     .EUt(5);
     event
         .shaped(Item.of('minecraft:crafting_table'), [
             'KCH', 
@@ -300,7 +300,7 @@ ServerEvents.recipes((event) => {
         .id('insanity_skies:shapeless/flint_and_steel');
 
     event
-        .shaped(Item.of('gtceu:rugged_alloyer'), [
+        .shaped(Item.of('gtceu:rugged_forge'), [
             'BPB', 
             'RFR', 
             'BPB'
@@ -310,7 +310,7 @@ ServerEvents.recipes((event) => {
             F: 'minecraft:furnace',
             P: 'gtceu:iron_plate',
         })
-        .id('insanity_skies:shaped/rugged_alloyer');
+        .id('insanity_skies:shaped/rugged_forge');
 
     event.remove({ output: 'minecraft:bowl' });
     event
@@ -458,12 +458,12 @@ ServerEvents.recipes((event) => {
     event.recipes.create.cutting(['2x kubejs:stone_brick'], 'minecraft:stone_slab').id('insanity_skies:cutting/stone_brick');
 
     event.remove({ id: /^gtceu:mixer\/concrete.*/ });
-    event.recipes.gtceu.mixer(id('concrete'))
-        .itemInputs('12x gtceu:stone_dust', 'gtceu:calcite_dust', 'gtceu:gypsum_dust')
-        .inputFluids('minecraft:water 4800')
-        .outputFluids('gtceu:concrete 6000')
-        .duration(240)
-        .EUt(6);
+    // event.recipes.gtceu.mixer(id('concrete'))
+    //     .itemInputs('12x gtceu:stone_dust', 'gtceu:calcite_dust', 'gtceu:gypsum_dust')
+    //     .inputFluids('minecraft:water 4800')
+    //     .outputFluids('gtceu:concrete 6000')
+    //     .duration(240)
+    //     .EUt(6);
 
     event
         .shaped('minecraft:bricks', [
@@ -514,19 +514,19 @@ ServerEvents.recipes((event) => {
         .replaceIngredient('minecraft:water_bucket', 'minecraft:air')
         .id('insanity_skies:shaped/liquid_concrete_iron_bucket');
 
-    ['stone', 'gypsum', 'calcite'].forEach((dust) => {
-        const pebble = dust == 'gypsum' ? 'dripstone' : dust;
+    // ['stone', 'gypsum', 'calcite'].forEach((dust) => {
+    //     const pebble = dust == 'gypsum' ? 'dripstone' : dust;
 
-        event
-            .shapeless(`gtceu:tiny_${dust}_dust`, ['#forge:tools/mortars', `exnihilosequentia:${pebble}_pebble`])
-            .id(`insanity_skies:shapeless/tiny_${dust}_dust`);
-        event.recipes.gtceu
-            .macerator(id(`small_${dust}_dust`))
-            .itemInputs(`exnihilosequentia:${pebble}_pebble`)
-            .itemOutputs(`gtceu:small_${dust}_dust`)
-            .duration(23)
-            .EUt(2);
-    });
+    //     event
+    //         .shapeless(`gtceu:tiny_${dust}_dust`, ['#forge:tools/mortars', `exnihilosequentia:${pebble}_pebble`])
+    //         .id(`insanity_skies:shapeless/tiny_${dust}_dust`);
+    //     event.recipes.gtceu
+    //         .macerator(id(`small_${dust}_dust`))
+    //         .itemInputs(`exnihilosequentia:${pebble}_pebble`)
+    //         .itemOutputs(`gtceu:small_${dust}_dust`)
+    //         .duration(23)
+    //         .EUt(2);
+    // });
 
     event.recipes.create
         .mixing(Fluid.of('gtceu:concrete', 1250), [

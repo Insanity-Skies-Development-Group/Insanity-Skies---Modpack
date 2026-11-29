@@ -26,30 +26,30 @@ ServerEvents.recipes((event) => {
         .mixing('2x gtceu:fireclay_dust', ['1x gtceu:clay_dust', '1x gtceu:brick_dust'])
         .id('insanity_skies:create_mixer/fireclay_dust');
 
-    event.recipes.gtceu
-        .mixer(id('fireclay'))
-        .itemInputs('1x gtceu:clay_dust', '1x gtceu:brick_dust')
-        .itemOutputs('2x gtceu:fireclay_dust')
-        .duration(80)
-        .EUt(6);
+    // event.recipes.gtceu
+    //     .mixer(id('fireclay'))
+    //     .itemInputs('1x gtceu:clay_dust', '1x gtceu:brick_dust')
+    //     .itemOutputs('2x gtceu:fireclay_dust')
+    //     .duration(80)
+    //     .EUt(6);
 
-    event.recipes.gtceu
-        .mixer(id('coke_clay'))
-        .itemInputs('4x gtceu:quartz_sand_dust', '4x gtceu:clay_dust')
-        .itemOutputs('4x gtceu:coke_clay_dust')
-        .duration(240)
-        .EUt(6);
+    // event.recipes.gtceu
+    //     .mixer(id('coke_clay'))
+    //     .itemInputs('4x gtceu:quartz_sand_dust', '4x gtceu:clay_dust')
+    //     .itemOutputs('4x gtceu:coke_clay_dust')
+    //     .duration(240)
+    //     .EUt(6);
 
     event.recipes.create
         .mixing('4x gtceu:coke_clay_dust', ['4x gtceu:quartz_sand_dust', '4x gtceu:clay_dust'])
         .id('insanity_skies:create_mixer/coke_clay_dust');
 
-    event.recipes.gtceu
-        .centrifuge(id('coke_clay'))
-        .itemInputs('4x gtceu:coke_clay_dust')
-        .itemOutputs('4x gtceu:quartz_sand_dust', '4x gtceu:clay_dust')
-        .duration(168)
-        .EUt(30);
+    // event.recipes.gtceu
+    //     .centrifuge(id('coke_clay'))
+    //     .itemInputs('4x gtceu:coke_clay_dust')
+    //     .itemOutputs('4x gtceu:quartz_sand_dust', '4x gtceu:clay_dust')
+    //     .duration(168)
+    //     .EUt(30);
 
     event.recipes.create.milling(['gtceu:charcoal_dust'], 'minecraft:charcoal');
     event.recipes.create.milling(['minecraft:sand'], 'minecraft:gravel');
@@ -248,80 +248,80 @@ ServerEvents.recipes((event) => {
         )
         .id('insanity_skies:compacting/unfired_ingot_ceramic_casting_mold');
 
-    ['coals', 'poor_coals'].forEach((fuelType) => {
-        let boost = fuelType == 'coals' ? 0.6 : 1;
-        // event.recipes.gtceu.auto_scavenger(id(`coarse_dirt_${fuelType}`))
-        // 	.notConsumable('minecraft:coarse_dirt')
-        // 	.chancedInput(`#minecraft:${fuelType}`, 2500, 0)
-        // 	.chancedOutput('1x minecraft:flint', 9500, 0)
-        // 	.chancedOutput('1x minecraft:flint', 8000, 0)
-        // 	.chancedOutput('1x minecraft:flint', 6500, 0)
-        // 	.duration(480);
-        event.recipes.gtceu
-            .auto_scavenger(id(`coarse_dirt_1_${fuelType}`))
-            .notConsumable('minecraft:coarse_dirt')
-            .chancedInput('kubejs:basic_scavenging_rod', 40, 0)
-            .chancedInput(`#minecraft:${fuelType}`, 2500, 0)
-            .chancedOutput('4x minecraft:flint', 8000, 0)
-            .chancedOutput('4x minecraft:flint', 6400, 0)
-            .chancedOutput('4x minecraft:flint', 4800, 0)
-            .chancedOutput('4x minecraft:flint', 3200, 0)
-            .chancedOutput('4x minecraft:flint', 1600, 0)
-            .chancedOutput('2x minecraft:flint', 8000, 0)
-            .chancedOutput('2x minecraft:flint', 6400, 0)
-            .chancedOutput('2x minecraft:flint', 4800, 0)
-            .chancedOutput('2x minecraft:flint', 3200, 0)
-            .chancedOutput('2x minecraft:flint', 1600, 0)
-            .duration(600 * boost);
-        event.recipes.gtceu
-            .auto_scavenger(id(`coarse_dirt_2_${fuelType}`))
-            .notConsumable('minecraft:coarse_dirt')
-            .chancedInput('kubejs:scavenging_rod', 20, 0)
-            .chancedInput(`#minecraft:${fuelType}`, 2500, 0)
-            .chancedOutput('4x exnihilosequentia:stone_pebble', 5000, 0)
-            .chancedOutput('4x minecraft:flint', 9000, 0)
-            .chancedOutput('4x minecraft:flint', 8000, 0)
-            .chancedOutput('4x minecraft:flint', 7000, 0)
-            .chancedOutput('3x minecraft:flint', 6000, 0)
-            .chancedOutput('3x minecraft:flint', 5000, 0)
-            .chancedOutput('3x minecraft:flint', 4000, 0)
-            .chancedOutput('2x minecraft:flint', 3000, 0)
-            .chancedOutput('2x minecraft:flint', 2000, 0)
-            .chancedOutput('2x minecraft:flint', 1000, 0)
-            .duration(600 * boost);
-        event.recipes.gtceu
-            .auto_scavenger(id(`grass_1_${fuelType}`))
-            .notConsumable('minecraft:grass_block')
-            .chancedInput('kubejs:basic_scavenging_rod', 60, 0)
-            .chancedInput(`#minecraft:${fuelType}`, 4000, 0)
-            .chancedOutput('4x exnihilosequentia:stone_pebble', 400, 0)
-            .chancedOutput('4x exnihilosequentia:andesite_pebble', 1200, 0)
-            .chancedOutput('4x exnihilosequentia:basalt_pebble', 1200, 0)
-            .chancedOutput('4x exnihilosequentia:blackstone_pebble', 1200, 0)
-            .chancedOutput('4x exnihilosequentia:deepslate_pebble', 1200, 0)
-            .chancedOutput('4x exnihilosequentia:diorite_pebble', 1200, 0)
-            .chancedOutput('4x exnihilosequentia:granite_pebble', 1200, 0)
-            .chancedOutput('4x exnihilosequentia:tuff_pebble', 1200, 0)
-            .chancedOutput('4x exnihilosequentia:calcite_pebble', 1200, 0)
-            .chancedOutput('4x exnihilosequentia:dripstone_pebble', 1200, 0)
-            .duration(960 * boost);
-        event.recipes.gtceu
-            .auto_scavenger(id(`grass_2_${fuelType}`))
-            .notConsumable('minecraft:grass_block')
-            .chancedInput('kubejs:scavenging_rod', 30, 0)
-            .chancedInput(`#minecraft:${fuelType}`, 4000, 0)
-            .chancedOutput('4x exnihilosequentia:stone_pebble', 750, 0)
-            .chancedOutput('4x exnihilosequentia:andesite_pebble', 1750, 0)
-            .chancedOutput('4x exnihilosequentia:basalt_pebble', 1750, 0)
-            .chancedOutput('4x exnihilosequentia:blackstone_pebble', 1750, 0)
-            .chancedOutput('4x exnihilosequentia:deepslate_pebble', 1750, 0)
-            .chancedOutput('4x exnihilosequentia:diorite_pebble', 1750, 0)
-            .chancedOutput('4x exnihilosequentia:granite_pebble', 1750, 0)
-            .chancedOutput('4x exnihilosequentia:tuff_pebble', 1750, 0)
-            .chancedOutput('4x exnihilosequentia:calcite_pebble', 1750, 0)
-            .chancedOutput('4x exnihilosequentia:dripstone_pebble', 1750, 0)
-            .duration(960 * boost);
-    });
+    // ['coals', 'poor_coals'].forEach((fuelType) => {
+    //     let boost = fuelType == 'coals' ? 0.6 : 1;
+    //     // event.recipes.gtceu.auto_scavenger(id(`coarse_dirt_${fuelType}`))
+    //     // 	.notConsumable('minecraft:coarse_dirt')
+    //     // 	.chancedInput(`#minecraft:${fuelType}`, 2500, 0)
+    //     // 	.chancedOutput('1x minecraft:flint', 9500, 0)
+    //     // 	.chancedOutput('1x minecraft:flint', 8000, 0)
+    //     // 	.chancedOutput('1x minecraft:flint', 6500, 0)
+    //     // 	.duration(480);
+    //     event.recipes.gtceu
+    //         .auto_scavenger(id(`coarse_dirt_1_${fuelType}`))
+    //         .notConsumable('minecraft:coarse_dirt')
+    //         .chancedInput('kubejs:basic_scavenging_rod', 40, 0)
+    //         .chancedInput(`#minecraft:${fuelType}`, 2500, 0)
+    //         .chancedOutput('4x minecraft:flint', 8000, 0)
+    //         .chancedOutput('4x minecraft:flint', 6400, 0)
+    //         .chancedOutput('4x minecraft:flint', 4800, 0)
+    //         .chancedOutput('4x minecraft:flint', 3200, 0)
+    //         .chancedOutput('4x minecraft:flint', 1600, 0)
+    //         .chancedOutput('2x minecraft:flint', 8000, 0)
+    //         .chancedOutput('2x minecraft:flint', 6400, 0)
+    //         .chancedOutput('2x minecraft:flint', 4800, 0)
+    //         .chancedOutput('2x minecraft:flint', 3200, 0)
+    //         .chancedOutput('2x minecraft:flint', 1600, 0)
+    //         .duration(600 * boost);
+    //     event.recipes.gtceu
+    //         .auto_scavenger(id(`coarse_dirt_2_${fuelType}`))
+    //         .notConsumable('minecraft:coarse_dirt')
+    //         .chancedInput('kubejs:scavenging_rod', 20, 0)
+    //         .chancedInput(`#minecraft:${fuelType}`, 2500, 0)
+    //         .chancedOutput('4x exnihilosequentia:stone_pebble', 5000, 0)
+    //         .chancedOutput('4x minecraft:flint', 9000, 0)
+    //         .chancedOutput('4x minecraft:flint', 8000, 0)
+    //         .chancedOutput('4x minecraft:flint', 7000, 0)
+    //         .chancedOutput('3x minecraft:flint', 6000, 0)
+    //         .chancedOutput('3x minecraft:flint', 5000, 0)
+    //         .chancedOutput('3x minecraft:flint', 4000, 0)
+    //         .chancedOutput('2x minecraft:flint', 3000, 0)
+    //         .chancedOutput('2x minecraft:flint', 2000, 0)
+    //         .chancedOutput('2x minecraft:flint', 1000, 0)
+    //         .duration(600 * boost);
+    //     event.recipes.gtceu
+    //         .auto_scavenger(id(`grass_1_${fuelType}`))
+    //         .notConsumable('minecraft:grass_block')
+    //         .chancedInput('kubejs:basic_scavenging_rod', 60, 0)
+    //         .chancedInput(`#minecraft:${fuelType}`, 4000, 0)
+    //         .chancedOutput('4x exnihilosequentia:stone_pebble', 400, 0)
+    //         .chancedOutput('4x exnihilosequentia:andesite_pebble', 1200, 0)
+    //         .chancedOutput('4x exnihilosequentia:basalt_pebble', 1200, 0)
+    //         .chancedOutput('4x exnihilosequentia:blackstone_pebble', 1200, 0)
+    //         .chancedOutput('4x exnihilosequentia:deepslate_pebble', 1200, 0)
+    //         .chancedOutput('4x exnihilosequentia:diorite_pebble', 1200, 0)
+    //         .chancedOutput('4x exnihilosequentia:granite_pebble', 1200, 0)
+    //         .chancedOutput('4x exnihilosequentia:tuff_pebble', 1200, 0)
+    //         .chancedOutput('4x exnihilosequentia:calcite_pebble', 1200, 0)
+    //         .chancedOutput('4x exnihilosequentia:dripstone_pebble', 1200, 0)
+    //         .duration(960 * boost);
+    //     event.recipes.gtceu
+    //         .auto_scavenger(id(`grass_2_${fuelType}`))
+    //         .notConsumable('minecraft:grass_block')
+    //         .chancedInput('kubejs:scavenging_rod', 30, 0)
+    //         .chancedInput(`#minecraft:${fuelType}`, 4000, 0)
+    //         .chancedOutput('4x exnihilosequentia:stone_pebble', 750, 0)
+    //         .chancedOutput('4x exnihilosequentia:andesite_pebble', 1750, 0)
+    //         .chancedOutput('4x exnihilosequentia:basalt_pebble', 1750, 0)
+    //         .chancedOutput('4x exnihilosequentia:blackstone_pebble', 1750, 0)
+    //         .chancedOutput('4x exnihilosequentia:deepslate_pebble', 1750, 0)
+    //         .chancedOutput('4x exnihilosequentia:diorite_pebble', 1750, 0)
+    //         .chancedOutput('4x exnihilosequentia:granite_pebble', 1750, 0)
+    //         .chancedOutput('4x exnihilosequentia:tuff_pebble', 1750, 0)
+    //         .chancedOutput('4x exnihilosequentia:calcite_pebble', 1750, 0)
+    //         .chancedOutput('4x exnihilosequentia:dripstone_pebble', 1750, 0)
+    //         .duration(960 * boost);
+    // });
 
     event
         .shapeless(Item.of('3x kubejs:flint_shard'), ['minecraft:flint', '#forge:tools/hammers'])

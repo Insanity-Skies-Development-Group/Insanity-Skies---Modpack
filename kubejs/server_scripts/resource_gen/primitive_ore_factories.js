@@ -3,13 +3,13 @@ ServerEvents.recipes((event) => {
     const id = global.id;
 
     const primitive_processing = [
-        { primary: 'hematite', secondary: 'magnetite', tertiary: 'nickel' },
-        { primary: 'chalcopyrite', secondary: 'pyrite', tertiary: 'lead' },
-        { primary: 'sphalerite', secondary: 'zinc', tertiary: 'gallium' },
-        { primary: 'cassiterite', secondary: 'tin', tertiary: 'bismuth' },
-        { primary: 'chalcocite', secondary: 'sulfur', tertiary: 'silver' },
-        { primary: 'magnetite', secondary: 'gold', tertiary: 'iron' },
-        { primary: 'pyrite', secondary: 'sulfur', tertiary: 'antimony' },
+        { primary: 'hematite', secondary: 'magnetite', tertiary: 'nickel' }, //tuff
+        { primary: 'chalcopyrite', secondary: 'pyrite', tertiary: 'lead' }, //diorite
+        { primary: 'sphalerite', secondary: 'zinc', tertiary: 'gallium' }, //andesite
+        { primary: 'cassiterite', secondary: 'tin', tertiary: 'bismuth' }, //granite
+        { primary: 'chalcocite', secondary: 'sulfur', tertiary: 'silver' }, //deepslate
+        { primary: 'magnetite', secondary: 'gold', tertiary: 'iron' }, //blackstone
+        { primary: 'pyrite', secondary: 'sulfur', tertiary: 'antimony' }, //basalt
     ];
 
     primitive_processing.forEach((material) => {

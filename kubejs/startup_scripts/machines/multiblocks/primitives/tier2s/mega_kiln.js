@@ -1,9 +1,19 @@
+GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
+    
+    event
+        .create('mega_kiln')
+        .category('primitive')
+        .setMaxIOSize(2, 1, 0, 0)
+        .setSound(GTSoundEntries.FURNACE);
+
+});
+
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {
 
     event
         .create('mega_kiln', 'multiblock')
         .rotationState(RotationState.ALL)
-        .recipeType('dummy')
+        .recipeType('mega_kiln')
 		.appearanceBlock(() => Block.getBlock('minecraft:mud_bricks'))
         .pattern(definition => FactoryBlockPattern.start()
             .aisle('    B B B    ', '    B   B    ', '     BBB     ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ') 
@@ -21,7 +31,9 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .aisle('    B B B    ', '    B B B    ', '     BBB     ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ') 
             .where(' ', Predicates.any())
             .where('B', Predicates.blocks('gtceu:wrought_iron_frame'))
-            .where('C', Predicates.blocks('minecraft:mud_bricks'))
+            .where('C', Predicates.blocks('minecraft:mud_bricks')
+                .or(Predicates.abilities(PartAbility.IMPORT_ITEMS).setMaxGlobalLimited(3).setPreviewCount(1))
+                .or(Predicates.abilities(PartAbility.EXPORT_ITEMS).setMaxGlobalLimited(3).setPreviewCount(1)))
             .where('D', Predicates.blocks('create:andesite_encased_shaft'))
             .where('E', Predicates.blocks('kubejs:primitive_heat_escape_casing'))
             .where('F', Predicates.blocks('gtceu:bronze_gearbox'))
@@ -29,5 +41,6 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .where('@', Predicates.controller(Predicates.blocks(definition.get())))        
             .build()
         )
-        .workableCasingModel('minecraft:block/stone', 'gtceu:block/multiblock/primitive_blast_furnace');
+        .workableCasingModel('minecraft:block/mud_bricks', 'gtceu:block/multiblock/primitive_blast_furnace')
+        
 });

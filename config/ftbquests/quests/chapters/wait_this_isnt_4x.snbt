@@ -20,8 +20,8 @@
 				item: "gtceu:refractory_heat_clay_dust"
 				type: "item"
 			}]
-			x: -1.5d
-			y: 2.0d
+			x: 2.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["3581C6085F49578E"]
@@ -31,8 +31,8 @@
 				item: "gtceu:mica_dust"
 				type: "item"
 			}]
-			x: -1.0d
-			y: 1.0d
+			x: 2.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["189A316A2CE0B6CA"]
@@ -42,8 +42,8 @@
 				item: "gtceu:magnesia_dust"
 				type: "item"
 			}]
-			x: -0.5d
-			y: 2.0d
+			x: 3.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
@@ -66,8 +66,8 @@
 				item: "gtceu:fireclay_dust"
 				type: "item"
 			}]
-			x: -2.5d
-			y: 2.0d
+			x: 1.5d
+			y: 0.5d
 		}
 		{
 			id: "189A316A2CE0B6CA"
@@ -76,8 +76,8 @@
 				item: "create:limestone"
 				type: "item"
 			}]
-			x: 0.5d
-			y: 2.0d
+			x: 4.0d
+			y: 1.5d
 		}
 		{
 			id: "3581C6085F49578E"
@@ -87,8 +87,8 @@
 				type: "item"
 			}]
 			title: "t2 slurry"
-			x: -0.5d
-			y: 0.0d
+			x: 3.0d
+			y: -0.5d
 		}
 		{
 			id: "04D68FFA1A76F9B7"
@@ -109,16 +109,6 @@
 			}]
 			x: 4.0d
 			y: 2.5d
-		}
-		{
-			id: "318ADCE458113A8F"
-			tasks: [{
-				id: "1E0D6CC88C63762B"
-				item: "gtceu:mega_kiln"
-				type: "item"
-			}]
-			x: 1.5d
-			y: 3.5d
 		}
 		{
 			dependencies: [
@@ -204,8 +194,8 @@
 				item: "gtceu:ulv_assembler"
 				type: "item"
 			}]
-			x: -0.5d
-			y: 6.5d
+			x: -4.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["116619F4BF0F7EC8"]
@@ -216,8 +206,8 @@
 				item: "gtceu:reinforced_blast_furnace"
 				type: "item"
 			}]
-			x: 1.5d
-			y: 6.5d
+			x: -4.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["6974D4ADDEA9535F"]
@@ -229,19 +219,19 @@
 				item: "gtceu:steel_ingot"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 7.5d
+			x: -5.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["301FF7F900A30DC7"]
 			id: "18E1EF89DABE22A1"
 			tasks: [{
-				id: "19FA34794A3594F2"
-				item: "gtceu:mega_coker"
+				id: "6E25F51494CC6289"
+				item: "gtceu:mega_coke_oven"
 				type: "item"
 			}]
-			x: 3.5d
-			y: 6.0d
+			x: -6.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["18E1EF89DABE22A1"]
@@ -252,7 +242,7 @@
 				item: "gtceu:coke_gem"
 				type: "item"
 			}]
-			x: 5.0d
+			x: -6.5d
 			y: 6.5d
 		}
 		{
@@ -266,29 +256,19 @@
 				item: "gtceu:damascus_steel_ingot"
 				type: "item"
 			}]
-			x: 6.5d
-			y: 6.5d
+			x: -5.5d
+			y: 7.5d
 		}
 		{
+			dependencies: ["6974D4ADDEA9535F"]
 			id: "4048F116069786BF"
 			tasks: [{
 				id: "60B87F0862B6639E"
 				item: "gtceu:mega_bloomery"
 				type: "item"
 			}]
-			x: 8.0d
+			x: -4.5d
 			y: 6.5d
-		}
-		{
-			dependencies: ["7AA107CB16AC7232"]
-			id: "269F858179EC1807"
-			tasks: [{
-				id: "10878100F2206F3E"
-				title: "LV"
-				type: "checkmark"
-			}]
-			x: 6.5d
-			y: 8.0d
 		}
 		{
 			dependencies: [
@@ -421,43 +401,47 @@
 		{
 			id: "1AF5ABF5D4FB1244"
 			tasks: [{
-				id: "0AAC56FFB3EF0672"
-				title: "ULV-1"
-				type: "checkmark"
+				id: "0907604E2590677E"
+				item: "kubejs:ulv_circuit_1"
+				type: "item"
 			}]
 			x: -7.5d
-			y: -3.5d
+			y: -4.5d
 		}
 		{
 			id: "4C9BF86B532F48A1"
 			tasks: [{
-				id: "154E18B88FA3E873"
-				title: "ULV-2"
-				type: "checkmark"
+				id: "135CE8C7E7434D11"
+				item: "kubejs:ulv_circuit_2"
+				type: "item"
 			}]
 			x: -7.5d
 			y: -0.5d
 		}
 		{
-			dependencies: ["6BE934F78E8CEC85"]
+			dependencies: [
+				"6BE934F78E8CEC85"
+				"301FF7F900A30DC7"
+			]
 			id: "2D0DE63B5BC03678"
 			tasks: [{
-				id: "7CE3449579C8C189"
-				title: "ULV-3"
-				type: "checkmark"
+				id: "18140B0CFDB9D848"
+				item: "kubejs:ulv_circuit_3"
+				type: "item"
 			}]
 			x: -7.5d
-			y: 2.5d
+			y: 3.5d
 		}
 		{
+			dependencies: ["7AA107CB16AC7232"]
 			id: "117735789BF10989"
 			tasks: [{
-				id: "174630546305440C"
-				title: "LV-1"
-				type: "checkmark"
+				id: "022E783D6089CADE"
+				item: "kubejs:ulv_circuit_4"
+				type: "item"
 			}]
 			x: -7.5d
-			y: 5.5d
+			y: 7.5d
 		}
 		{
 			id: "6BE934F78E8CEC85"
@@ -467,7 +451,7 @@
 				type: "item"
 			}]
 			x: -7.5d
-			y: 1.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["2D0DE63B5BC03678"]
@@ -477,8 +461,8 @@
 				item: "gtceu:terminal"
 				type: "item"
 			}]
-			x: -6.5d
-			y: 4.0d
+			x: -9.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["4002DDFC6025B01D"]
@@ -490,8 +474,8 @@
 				item: "create:electron_tube"
 				type: "item"
 			}]
-			x: -5.0d
-			y: -3.0d
+			x: 2.5d
+			y: -4.5d
 		}
 		{
 			dependencies: [
@@ -512,8 +496,8 @@
 				type: "item"
 			}]
 			title: "Polishing"
-			x: -5.0d
-			y: -1.5d
+			x: 2.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["0D18A28F0FF10EEA"]
@@ -561,8 +545,8 @@
 					type: "item"
 				}
 			]
-			x: -0.5d
-			y: 4.0d
+			x: -3.5d
+			y: 1.5d
 		}
 		{
 			dependencies: [
@@ -576,8 +560,8 @@
 				item: "kubejs:refractory_heat_bricks"
 				type: "item"
 			}]
-			x: 0.5d
-			y: 5.5d
+			x: -4.5d
+			y: 2.5d
 		}
 	]
 	title: "Wait... this isn't 4x"

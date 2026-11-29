@@ -21,14 +21,14 @@ ServerEvents.recipes((event) => {
 
     //mega
     event.recipes.gtceu
-        .coke_oven(id('mega_log_to_charcoal'))
+        .mega_coke_oven(id('log_to_charcoal'))
         .itemInputs('16x #minecraft:logs_that_burn')
         .itemOutputs('16x minecraft:charcoal')
         .outputFluids('gtceu:creosote 1000')
         .duration(9 * 600);
 
     event.recipes.gtceu
-        .coke_oven(id('mega_charcoal_enrichment'))
+        .mega_coke_oven(id('charcoal_enrichment'))
         .itemInputs('16x #minecraft:coals')
         .itemOutputs('16x gtceu:coke_gem')
         .outputFluids('gtceu:coal_tar 100')

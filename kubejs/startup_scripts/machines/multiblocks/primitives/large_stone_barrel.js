@@ -15,24 +15,21 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
         .create('large_stone_barrel', 'primitive')
         .rotationState(RotationState.ALL)
         .recipeType('large_stone_barrel')
-        .appearanceBlock(GTBlocks.TREATED_WOOD_PLANK)
-        .pattern((definition) =>
-            FactoryBlockPattern.start()
-                .aisle('DDD', 'PPP', 'PPP', 'PPP')
-                .aisle('DDD', 'P P', 'P P', 'P P')
-                .aisle('DDD', 'PCP', 'PPP', 'PPP')
-                .where('C', Predicates.controller(Predicates.blocks(definition.get())))
-                .where('P', Predicates.blocks('minecraft:stone')
-                        .or(Predicates.abilities(PartAbility.IMPORT_ITEMS).setMaxGlobalLimited(2).setPreviewCount(1))
-                        .or(Predicates.abilities(PartAbility.EXPORT_ITEMS).setMaxGlobalLimited(2).setPreviewCount(1))
-                        .or(Predicates.abilities(PartAbility.IMPORT_FLUIDS).setMaxGlobalLimited(2).setPreviewCount(1))
-                        .or(Predicates.abilities(PartAbility.EXPORT_FLUIDS).setMaxGlobalLimited(2).setPreviewCount(1))
-                    )
-                .where('D', Predicates.blocks('minecraft:stone_bricks'))
-                .where(' ', Predicates.air())
-                .build()
+		.appearanceBlock(() => Block.getBlock('kubejs:reinforced_stone_bricks'))
+        .pattern(definition => FactoryBlockPattern.start()
+            .aisle('ABBBA', 'ABBBA', 'ABBBA', ' BBB ') 
+            .aisle('BBBBB', 'B   B', 'B   B', 'B A B') 
+            .aisle('BBBBB', 'B   B', 'B   B', 'BAAAB') 
+            .aisle('BBBBB', 'B   B', 'B   B', 'B A B') 
+            .aisle('ABBBA', 'AB@BA', 'ABBBA', ' BBB ') 
+            .where('A', Predicates.blocks('gtceu:iron_frame'))
+            .where('B', Predicates.blocks('kubejs:reinforced_stone_bricks')
+                /*.or(Predicates.abilities(PartAbility.PRIMITIVE_IO).setExactLimit(2))*/)
+            .where(' ', Predicates.any())
+            .where('@', Predicates.controller(Predicates.blocks(definition.get())))
+            .build()
         )
-        .workableCasingModel('minecraft:block/stone', 'kubejs:block/multiblock/primitive_blast_furnace')
+		.workableCasingModel('kubejs:block/hardmode/reinforced_stone_bricks', 'kubejs:block/multiblock/primitive_blast_furnace')
         .editableUI(
             global.ui_builder({
                 group: 'primitive',
@@ -47,35 +44,17 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
                 inputs: [
                     { type: 'item', index: 0, pos: [42, 20], texture: GuiTextures.PRIMITIVE_SLOT },
                     { type: 'item', index: 1, pos: [42, 38], texture: GuiTextures.PRIMITIVE_SLOT },
-                    {
-                        type: 'fluid',
-                        index: 0,
-                        pos: [24, 20],
-                        texture: GuiTextureGroup(
-                            GuiTextures.PRIMITIVE_SLOT,
-                            GuiTextures.PRIMITIVE_LARGE_FLUID_TANK_OVERLAY.getSubTexture(0, 0.04, 1, 0.22)
-                        ),
+                    { type: 'fluid', index: 0, pos: [24, 20], texture: GuiTextureGroup(
+                        GuiTextures.PRIMITIVE_SLOT,GuiTextures.PRIMITIVE_LARGE_FLUID_TANK_OVERLAY.getSubTexture(0, 0.04, 1, 0.22)),
                     },
-                    {
-                        type: 'fluid',
-                        index: 1,
-                        pos: [24, 38],
-                        texture: GuiTextureGroup(
-                            GuiTextures.PRIMITIVE_SLOT,
-                            GuiTextures.PRIMITIVE_LARGE_FLUID_TANK_OVERLAY.getSubTexture(0, 0.04, 1, 0.22)
-                        ),
+                    { type: 'fluid', index: 1, pos: [24, 38], texture: GuiTextureGroup(
+                            GuiTextures.PRIMITIVE_SLOT,GuiTextures.PRIMITIVE_LARGE_FLUID_TANK_OVERLAY.getSubTexture(0, 0.04, 1, 0.22)),
                     },
                 ],
                 outputs: [
                     { type: 'item', index: 0, pos: [114, 20], texture: GuiTextures.PRIMITIVE_SLOT },
-                    {
-                        type: 'fluid',
-                        index: 0,
-                        pos: [114, 38],
-                        texture: GuiTextureGroup(
-                            GuiTextures.PRIMITIVE_SLOT,
-                            GuiTextures.PRIMITIVE_LARGE_FLUID_TANK_OVERLAY.getSubTexture(0, 0.04, 1, 0.22)
-                        ),
+                    {type: 'fluid', index: 0, pos: [114, 38], texture: GuiTextureGroup(
+                            GuiTextures.PRIMITIVE_SLOT,GuiTextures.PRIMITIVE_LARGE_FLUID_TANK_OVERLAY.getSubTexture(0, 0.04, 1, 0.22)),
                     },
                 ],
             })
