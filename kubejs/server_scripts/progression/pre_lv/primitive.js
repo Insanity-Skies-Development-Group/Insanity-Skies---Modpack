@@ -535,7 +535,14 @@ ServerEvents.recipes((event) => {
             '2x gtceu:small_calcite_dust',
             '2x gtceu:small_gypsum_dust',
         ])
-        .id('insanity_skies:create_mixer/liquid_concrete');
+        .id('insanity_skies:create_mixer/concrete');
+
+    event.recipes.create
+        .mixing(Fluid.of('gtceu:concrete', 1500), [
+            Fluid.of('gtceu:grout', 1000),
+            '1x gtceu:stone_dust'
+        ])
+        .id('insanity_skies:create_mixer/concrete_via_grout');
 
     event
         .shaped(Item.of('minecraft:furnace'), [

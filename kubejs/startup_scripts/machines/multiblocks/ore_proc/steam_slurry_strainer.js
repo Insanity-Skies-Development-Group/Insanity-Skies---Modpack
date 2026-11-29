@@ -2,7 +2,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
     event
         .create('steam_slurry_strainer')
         .category('ore_processing')
-        .setMaxIOSize(1, 4, 1, 0)
+        .setMaxIOSize(1, 4, 1, 1)
         .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT)
         .setSound(GTSoundEntries.FURNACE);
 });

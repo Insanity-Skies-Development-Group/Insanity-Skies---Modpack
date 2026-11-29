@@ -1,0 +1,442 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "sieving"
+	group: "5845172B1FC7A6FF"
+	icon: "kubejs:meshblock"
+	id: "01DD4F680D16D692"
+	order_index: 0
+	quest_links: [{
+		id: "623AADC3C3D72C81"
+		linked_quest: "1E9A3E0369CE7901"
+		shape: "gear"
+		size: 1.5d
+		x: -0.5d
+		y: -2.0d
+	}]
+	quests: [
+		{
+			dependencies: ["1E9A3E0369CE7901"]
+			id: "6463F5471CC19EFA"
+			tasks: [{
+				id: "2EAED2B3E496DD54"
+				item: "minecraft:gravel"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1E9A3E0369CE7901"]
+			id: "12AB9F18A8154B66"
+			tasks: [{
+				id: "4F31C714694B162A"
+				item: "minecraft:sand"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1E9A3E0369CE7901"]
+			id: "19DD7D62BD41AF7A"
+			tasks: [{
+				id: "4E97ECF2BBA4C8E4"
+				item: "exnihilosequentia:dust"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["19DD7D62BD41AF7A"]
+			id: "1599A94CC9B0B415"
+			tasks: [{
+				id: "63BDD7379AF701F8"
+				item: "minecraft:quartz"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["19DD7D62BD41AF7A"]
+			id: "5C7CF07F9B8FB6DF"
+			tasks: [{
+				id: "004422826A2B77B0"
+				item: "gtceu:quartzite_gem"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6463F5471CC19EFA"]
+			id: "2DC49806050D4D8D"
+			tasks: [
+				{
+					id: "19A8A11B64F65305"
+					item: "exnihilosequentia:crushed_andesite"
+					type: "item"
+				}
+				{
+					id: "640AD2A7E0BF0D20"
+					item: "exnihilosequentia:andesite_pebble"
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6463F5471CC19EFA"]
+			id: "6A5E3011C3E15BA6"
+			tasks: [
+				{
+					id: "557DE7A2D7339D8E"
+					item: "exnihilosequentia:crushed_basalt"
+					type: "item"
+				}
+				{
+					id: "74DE8C291F34A636"
+					item: "exnihilosequentia:basalt_pebble"
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6463F5471CC19EFA"]
+			id: "2CDF48992E6AD75B"
+			tasks: [
+				{
+					id: "7DE4BEB539C7ABF6"
+					item: "exnihilosequentia:crushed_blackstone"
+					type: "item"
+				}
+				{
+					id: "6E5C6BC3B5C60F58"
+					item: "exnihilosequentia:blackstone_pebble"
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6463F5471CC19EFA"]
+			id: "2F4154EB43FB1C71"
+			tasks: [
+				{
+					id: "4386EC7FEF32CB67"
+					item: "exnihilosequentia:crushed_deepslate"
+					type: "item"
+				}
+				{
+					id: "60829CD4B3F239C8"
+					item: "exnihilosequentia:deepslate_pebble"
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6463F5471CC19EFA"]
+			id: "1F1C48C6C553DCDF"
+			tasks: [
+				{
+					id: "505C3029A2DBA58F"
+					item: "exnihilosequentia:crushed_diorite"
+					type: "item"
+				}
+				{
+					id: "048E819B32B2252A"
+					item: "exnihilosequentia:diorite_pebble"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6463F5471CC19EFA"]
+			id: "13178EB37A34B126"
+			tasks: [
+				{
+					id: "7A43C1E6D874BCD3"
+					item: "exnihilosequentia:crushed_granite"
+					type: "item"
+				}
+				{
+					id: "742C8FB39E3A0E0A"
+					item: "exnihilosequentia:granite_pebble"
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6463F5471CC19EFA"]
+			id: "0F83D4D3CE549BD2"
+			tasks: [
+				{
+					id: "00F419EF7267C188"
+					item: "exnihilosequentia:crushed_tuff"
+					type: "item"
+				}
+				{
+					id: "271DCA51B5F7ABFE"
+					item: "exnihilosequentia:tuff_pebble"
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["12AB9F18A8154B66"]
+			id: "55E18959BEBC607E"
+			tasks: [
+				{
+					id: "19A293CCF136269F"
+					item: "exnihilosequentia:crushed_dripstone"
+					type: "item"
+				}
+				{
+					id: "4C664EC413CE9A61"
+					item: "exnihilosequentia:dripstone_pebble"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["12AB9F18A8154B66"]
+			id: "39A26581F7BDF446"
+			tasks: [
+				{
+					id: "3134754E26A3CE08"
+					item: "exnihilosequentia:crushed_calcite"
+					type: "item"
+				}
+				{
+					id: "7BF1BC3E2B108319"
+					item: "exnihilosequentia:calcite_pebble"
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["39A26581F7BDF446"]
+			id: "12F6C1086635F898"
+			tasks: [{
+				id: "4971A254030C4D3E"
+				item: "gtceu:calcite_dust"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["39A26581F7BDF446"]
+			id: "0FEE46F7B34F1C66"
+			tasks: [{
+				id: "4AD653CC201AD127"
+				item: "gtceu:sulfur_dust"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["55E18959BEBC607E"]
+			id: "332648D6F7E0FEF9"
+			tasks: [{
+				id: "3C43177CE93FCB4D"
+				item: "minecraft:clay_ball"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["55E18959BEBC607E"]
+			id: "642D9AD4E4E00F32"
+			tasks: [{
+				id: "23340E5C734E29E2"
+				item: "gtceu:gypsum_dust"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0F83D4D3CE549BD2"]
+			id: "574567C6A7B25E91"
+			tasks: [
+				{
+					id: "756128B7E4873D6A"
+					item: "gtceu:crushed_hematite_ore"
+					type: "item"
+				}
+				{
+					id: "5F4A7AB2161C53ED"
+					item: "kubejs:hematite_crushed_ore_chunk"
+					type: "item"
+				}
+				{
+					id: "5F23F7FCAC38FEEB"
+					item: "gtceu:stone_dust"
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2CDF48992E6AD75B"]
+			id: "51FC2FAE260D1C79"
+			tasks: [
+				{
+					id: "100E4100ABFB3C4F"
+					item: "gtceu:crushed_goethite_ore"
+					type: "item"
+				}
+				{
+					id: "7088CEC1A5DA0725"
+					item: "kubejs:goethite_crushed_ore_chunk"
+					type: "item"
+				}
+				{
+					id: "5275F43DA2576695"
+					item: "gtceu:stone_dust"
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6A5E3011C3E15BA6"]
+			id: "76F8177846F5D8C4"
+			tasks: [
+				{
+					id: "2B7048FFBC903B43"
+					item: "gtceu:crushed_pyrite_ore"
+					type: "item"
+				}
+				{
+					id: "1D9EC16896049ECA"
+					item: "kubejs:pyrite_crushed_ore_chunk"
+					type: "item"
+				}
+				{
+					id: "3ACF0567A033A064"
+					item: "gtceu:stone_dust"
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2DC49806050D4D8D"]
+			id: "1F8BF89F9A0EC32F"
+			tasks: [
+				{
+					id: "2E60BD7F2CE030C6"
+					item: "gtceu:crushed_sphalerite_ore"
+					type: "item"
+				}
+				{
+					id: "2079084AADFA75B8"
+					item: "kubejs:sphalerite_crushed_ore_chunk"
+					type: "item"
+				}
+				{
+					id: "772DAE34E7AF80D9"
+					item: "gtceu:stone_dust"
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["13178EB37A34B126"]
+			id: "58F0E08F4D61A6C4"
+			tasks: [
+				{
+					id: "1878F3DA9583FB4C"
+					item: "gtceu:crushed_cassiterite_ore"
+					type: "item"
+				}
+				{
+					id: "1E86E50A87631413"
+					item: "kubejs:cassiterite_crushed_ore_chunk"
+					type: "item"
+				}
+				{
+					id: "34067091069DE422"
+					item: "gtceu:stone_dust"
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1F1C48C6C553DCDF"]
+			id: "57A98CB58B455797"
+			tasks: [
+				{
+					id: "6216646F00ADE22C"
+					item: "gtceu:crushed_chalcopyrite_ore"
+					type: "item"
+				}
+				{
+					id: "1765C9F6F1E9AB80"
+					item: "kubejs:chalcopyrite_crushed_ore_chunk"
+					type: "item"
+				}
+				{
+					id: "62806107CFCB21FD"
+					item: "gtceu:stone_dust"
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2F4154EB43FB1C71"]
+			id: "0F56AD35F659953D"
+			tasks: [
+				{
+					id: "7D015C484A4EA739"
+					item: "gtceu:crushed_chalcocite_ore"
+					type: "item"
+				}
+				{
+					id: "50D0EB250212382F"
+					item: "kubejs:chalcocite_crushed_ore_chunk"
+					type: "item"
+				}
+				{
+					id: "0A9ABC4E0B59FB19"
+					item: "gtceu:stone_dust"
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -1.0d
+		}
+	]
+	title: "Sieving"
+}

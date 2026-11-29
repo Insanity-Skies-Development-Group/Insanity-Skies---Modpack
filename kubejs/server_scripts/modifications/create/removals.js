@@ -24,12 +24,5 @@ ServerEvents.recipes((event) => {
     CreateIDRemoval.forEach((item) => {
         event.remove({ id: `create:${item}` });
     });
-    const CNA = [
-        'layered_magnet','fluxuated_magnetite','basic_energiser','advanced_energiser','reinforced_energiser',
-        'electrical_connector','generator_coil','basic_motor','advanced_motor','reinforced_motor',
-    ];
-    CNA.forEach((removal) => {
-        event.remove({ output: `create_new_age:${removal}` });
-    });
     
 });

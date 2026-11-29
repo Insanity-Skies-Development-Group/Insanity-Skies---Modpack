@@ -2,7 +2,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
     event
         .create('primitive_slurry_strainer')
         .category('ore_processing')
-        .setMaxIOSize(1, 4, 1, 2)
+        .setMaxIOSize(1, 4, 1, 1)
         .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT)
 		.setSound(GTSoundEntries.FURNACE)
 });
@@ -60,11 +60,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
                     { type: 'item', index: 2, pos: [82, 47], texture: GuiTextures.PRIMITIVE_SLOT },
                     { type: 'item', index: 3, pos: [100, 47], texture: GuiTextures.PRIMITIVE_SLOT },
                     { 
-                        type: 'fluid', index: 0, pos: [118, 29], 
-                        texture: GuiTextureGroup(GuiTextures.PRIMITIVE_SLOT,GuiTextures.PRIMITIVE_LARGE_FLUID_TANK_OVERLAY.getSubTexture(0, 0.04, 1, 0.22))
-                    },
-                    { 
-                        type: 'fluid', index: 1, pos: [118, 47], 
+                        type: 'fluid', index: 0, pos: [118, 38], 
                         texture: GuiTextureGroup(GuiTextures.PRIMITIVE_SLOT,GuiTextures.PRIMITIVE_LARGE_FLUID_TANK_OVERLAY.getSubTexture(0, 0.04, 1, 0.22))
                     }
                 ]

@@ -292,6 +292,14 @@ GTCEuStartupEvents.registry('gtceu:material', event => {
         'andesite','basalt','blackstone','deepslate','diorite','granite','tuff'
     ].forEach(stone => {
         event.create(`${stone}_slurry_t1`).liquid().color(0xffffff);
+        event.create(`${stone}_residue`).dust().color(0xffffff);
+    });
+
+    [
+        'asurine','scoria','veridium','scorchia','ochrum','limestone','crimsite'
+    ].forEach(stone => {
+        event.create(`${stone}`).dust().color(0xffffff);
+        event.create(`${stone}_slurry_t2`).liquid().color(0xffffff);
     });
 
     compIngot('pig_iron','1x iron',0x8e8385,DULL,[],[no_decomp, no_smelt]);
@@ -323,14 +331,7 @@ GTCEuStartupEvents.registry('gtceu:material', event => {
         .iconSet(ROUGH)
         .flags(no_decomp, no_smelt);
 
-    compIngotLiquidSecColor(
-        'leaded_bronze', 
-        ['16x copper', '3x tin', '1x lead'], 
-        0xc99c5d, 0x3a2a3f, 
-        METALLIC,
-        [1125, 'low', VA('lv'), 120], 
-        [not_alloy,long_rod,plates,rod,frame,bolt_and_screw,no_decomp, no_smelt]
-    );
+    event.create(`grout`).liquid().color(0xffffff);
 
     event
         .create('gray_iron')
@@ -350,7 +351,7 @@ GTCEuStartupEvents.registry('gtceu:material', event => {
         .create('nickeled_gray_iron')
         .ingot(1)
         .liquid()
-        .components('1x iron')
+        .components('7x gray_iron', '1x nickel')
         .color(0xb4b2b8)
         .secondaryColor(0x4c5052)
         .iconSet(METALLIC)

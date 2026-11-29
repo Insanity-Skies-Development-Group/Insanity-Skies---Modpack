@@ -571,19 +571,7 @@
 		}
 		{
 			dependencies: ["0FB21B977F0C0843"]
-			description: [
-				"Each Ore Chunk Smelts to 2 Nuggets"
-				""
-				"You Get Regular Crushed Ore from the Advanced Mesh \"Flint Mesh\""
-				""
-				"Tuff - Hematite"
-				"Granite - Cassiterite"
-				"Diorite - Chalcopyrite"
-				"Andesite - Sphalerite"
-				"Basalt - Pyrite"
-				"Blackstone - Magnetite"
-				"Deepslate - Chalcocite"
-			]
+			description: ["Each Ore Chunk Smelts to 2 Nuggets"]
 			id: "299F2383569EEFA4"
 			size: 1.0d
 			tasks: [
@@ -624,14 +612,13 @@
 					type: "item"
 				}
 				{
-					id: "43EADF57FE324C9E"
-					item: "kubejs:magnetite_crushed_ore_chunk"
-					optional_task: true
+					id: "24F40B7B951A45E1"
+					item: "kubejs:chalcocite_crushed_ore_chunk"
 					type: "item"
 				}
 				{
-					id: "24F40B7B951A45E1"
-					item: "kubejs:chalcocite_crushed_ore_chunk"
+					id: "2FDEFE1B27B1DECB"
+					item: "kubejs:goethite_crushed_ore_chunk"
 					type: "item"
 				}
 			]

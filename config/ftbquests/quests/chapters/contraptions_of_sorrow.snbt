@@ -61,7 +61,7 @@
 				}
 			]
 			title: "Coke Clay"
-			x: -14.0d
+			x: -12.0d
 			y: -5.0d
 		}
 		{
@@ -85,7 +85,7 @@
 					type: "item"
 				}
 			]
-			x: -14.0d
+			x: -12.0d
 			y: -7.0d
 		}
 		{
@@ -103,7 +103,7 @@
 				type: "item"
 			}]
 			x: -18.0d
-			y: -5.0d
+			y: -7.0d
 		}
 		{
 			dependencies: [
@@ -124,7 +124,7 @@
 					type: "item"
 				}
 			]
-			x: -12.0d
+			x: -10.0d
 			y: -5.0d
 		}
 		{
@@ -193,7 +193,7 @@
 					type: "item"
 				}
 			]
-			x: -16.0d
+			x: -14.0d
 			y: -7.0d
 		}
 		{
@@ -305,7 +305,7 @@
 					type: "item"
 				}
 			]
-			x: -16.0d
+			x: -14.0d
 			y: -5.0d
 		}
 		{
@@ -354,8 +354,8 @@
 				item: "create:precision_mechanism"
 				type: "item"
 			}]
-			x: -8.0d
-			y: -7.0d
+			x: -6.0d
+			y: -9.0d
 		}
 		{
 			dependencies: [
@@ -407,7 +407,7 @@
 				item: "minecraft:soul_sand"
 				type: "item"
 			}]
-			x: -2.0d
+			x: 0.0d
 			y: -13.0d
 		}
 		{
@@ -484,7 +484,7 @@
 				}
 			]
 			title: "All the Trees"
-			x: 0.0d
+			x: 2.0d
 			y: -13.0d
 		}
 		{
@@ -538,8 +538,8 @@
 				item: "gtceu:latex_plantation"
 				type: "item"
 			}]
-			x: -7.0d
-			y: -6.0d
+			x: -4.0d
+			y: -11.0d
 		}
 		{
 			dependencies: [
@@ -553,7 +553,7 @@
 				item: "gtceu:primitive_ore_factory"
 				type: "item"
 			}]
-			x: -10.0d
+			x: -8.0d
 			y: -7.0d
 		}
 		{
@@ -577,8 +577,8 @@
 				item: "minecraft:charcoal"
 				type: "item"
 			}]
-			x: -12.0d
-			y: -3.0d
+			x: -8.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["4F13AF131EC84DAA"]
@@ -725,7 +725,7 @@
 					type: "item"
 				}
 			]
-			x: -4.0d
+			x: -2.0d
 			y: -13.0d
 		}
 		{
@@ -737,7 +737,7 @@
 				item: "minecraft:rooted_dirt"
 				type: "item"
 			}]
-			x: -6.0d
+			x: -4.0d
 			y: -13.0d
 		}
 		{
@@ -766,7 +766,7 @@
 					type: "item"
 				}
 			]
-			x: -4.0d
+			x: -2.0d
 			y: -11.0d
 		}
 		{
@@ -778,14 +778,11 @@
 				item: "exnihilosequentia:flint_mesh"
 				type: "item"
 			}]
-			x: -4.0d
+			x: -2.0d
 			y: -9.0d
 		}
 		{
-			dependencies: [
-				"3ACDDC1DEF389851"
-				"3FCB8FD519CECE59"
-			]
+			dependencies: ["3ACDDC1DEF389851"]
 			id: "2E27CCDF1CEBFE28"
 			size: 1.0d
 			tasks: [{
@@ -793,7 +790,7 @@
 				item: "exnihilosequentia:witch_water_bucket"
 				type: "item"
 			}]
-			x: -2.0d
+			x: 0.0d
 			y: -11.0d
 		}
 		{
@@ -813,7 +810,7 @@
 				}
 			]
 			x: -6.0d
-			y: -9.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["3DCE9199510A9223"]
@@ -824,7 +821,7 @@
 				item: "gtceu:iron_buzz_saw_blade"
 				type: "item"
 			}]
-			x: -20.0d
+			x: -18.0d
 			y: -5.0d
 		}
 		{
@@ -872,7 +869,7 @@
 					type: "item"
 				}
 			]
-			x: -12.0d
+			x: -10.0d
 			y: -7.0d
 		}
 		{
@@ -942,7 +939,7 @@
 				item: "kubejs:kinetic_contraption"
 				type: "item"
 			}]
-			x: -18.0d
+			x: -16.0d
 			y: -7.0d
 		}
 		{
@@ -960,15 +957,150 @@
 			y: -11.0d
 		}
 		{
-			dependencies: ["684FAA520167CC51"]
-			id: "3FCB8FD519CECE59"
+			dependencies: ["3C6038E492F65DC0"]
+			id: "5FB3F7B86F72331C"
 			tasks: [{
-				id: "0CEE25AFEA73621F"
-				item: "gtceu:barrel_multi"
+				id: "76158B0B02CA7B4E"
+				item: "gtceu:primitive_slurry_strainer"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["26B8FCAD39A84649"]
+			id: "3C6038E492F65DC0"
+			tasks: [{
+				id: "056CA78EF52CE11F"
+				item: "kubejs:meshblock"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["3C6038E492F65DC0"]
+			id: "3BE2E80A89E4B2A6"
+			tasks: [{
+				id: "17CA8BF9A98744A2"
+				item: "gtceu:large_auto_scavenger"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["684FAA520167CC51"]
+			id: "31637A21B6367F1C"
+			tasks: [{
+				id: "46B9360F5E7C1B91"
+				item: "gtceu:large_stone_barrel"
 				type: "item"
 			}]
 			x: -2.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["684FAA520167CC51"]
+			id: "187666B801DD7EA5"
+			tasks: [{
+				id: "2E3AB5A117665DAA"
+				item: "gtceu:large_barrel"
+				type: "item"
+			}]
+			x: -4.0d
 			y: -9.0d
+		}
+		{
+			dependencies: ["31637A21B6367F1C"]
+			id: "5C46390C88D38F66"
+			tasks: [
+				{
+					id: "7EABF4618B0967DD"
+					item: "gtceu:andesite_slurry_t1_bucket"
+					type: "item"
+				}
+				{
+					id: "666AD28CDADC7B56"
+					item: "gtceu:basalt_slurry_t1_bucket"
+					type: "item"
+				}
+				{
+					id: "33A0F282190A8B87"
+					item: "gtceu:blackstone_slurry_t1_bucket"
+					type: "item"
+				}
+				{
+					id: "4902744489DBB5CB"
+					item: "gtceu:deepslate_slurry_t1_bucket"
+					type: "item"
+				}
+				{
+					id: "528DCEECDCE54E21"
+					item: "gtceu:diorite_slurry_t1_bucket"
+					type: "item"
+				}
+				{
+					id: "38CE1BBF98F84C5D"
+					item: "gtceu:granite_slurry_t1_bucket"
+					type: "item"
+				}
+				{
+					id: "57D325D7EA78C85B"
+					item: "gtceu:tuff_slurry_t1_bucket"
+					type: "item"
+				}
+			]
+			title: "Basic Slurries"
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"5FB3F7B86F72331C"
+				"5C46390C88D38F66"
+			]
+			id: "18EFD38E5186D9AA"
+			tasks: [
+				{
+					id: "27C6321A4B509256"
+					item: "gtceu:cadmium_dust"
+					type: "item"
+				}
+				{
+					id: "4787FB5C53836476"
+					item: "gtceu:antimony_dust"
+					type: "item"
+				}
+				{
+					id: "6AE2EDDF6DA35E29"
+					item: "gtceu:nickel_dust"
+					type: "item"
+				}
+				{
+					id: "0988242F4463758D"
+					item: "gtceu:silver_dust"
+					type: "item"
+				}
+				{
+					id: "56A531C9E095568D"
+					item: "gtceu:cobalt_dust"
+					type: "item"
+				}
+				{
+					id: "4359CA06988AA36D"
+					item: "gtceu:bismuth_dust"
+					type: "item"
+				}
+				{
+					id: "47F42184B19A0C2A"
+					item: "gtceu:calcium_dust"
+					type: "item"
+				}
+			]
+			title: "Slurry Byproducts"
+			x: 2.0d
+			y: -7.0d
 		}
 	]
 	title: "Contraptions of Sorrow"

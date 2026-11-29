@@ -26,7 +26,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .aisle('   BBB   ', '   B@B   ', '    B    ', '         ', '         ', '         ', '         ', '         ', '         ', '         ', '         ') 
             .where(' ', Predicates.any())
             .where('B', Predicates.blocks('gtceu:firebricks')
-                /*.or(Predicates.abilities(PartAbility.PRIMITIVE_IO).setExactLimit(2))*/)
+                /*.or(Predicates.abilities(PartAbility.PRIMITIVE_IO).setMaxGlobalLimited(2))*/)
             .where('C', Predicates.blocks('kubejs:primitive_heat_escape_casing'))
             .where('@', Predicates.controller(Predicates.blocks(definition.get())))
             .build()

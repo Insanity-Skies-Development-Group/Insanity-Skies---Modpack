@@ -22,7 +22,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .aisle('ABA', 'BBB', 'B@B', 'BBB', 'ABA') 
             .where('A', Predicates.blocks('gtceu:copper_frame'))
             .where('B', Predicates.blocks('create:copper_casing')
-                /*.or(Predicates.abilities(PartAbility.PRIMITIVE_IO).setExactLimit(2))*/)
+                /*.or(Predicates.abilities(PartAbility.PRIMITIVE_IO).setMaxGlobalLimited(2))*/)
             .where(' ', Predicates.any())
             .where('@', Predicates.controller(Predicates.blocks(definition.get())))
             .build()

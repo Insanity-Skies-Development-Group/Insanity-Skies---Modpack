@@ -16,7 +16,7 @@ StartupEvents.registry('item', (event) => {
         { type: 'chalcopyrite', composition: 'CuFeS₂' },
         { type: 'sphalerite', composition: 'ZnS' },
         { type: 'pyrite', composition: 'FeS₂' },
-        { type: 'magnetite', composition: 'Fe₃O₄' },
+        { type: 'goethite', composition: 'FeHO₂' },
         { type: 'chalcocite', composition: 'Cu₂S' },
     ].forEach((ore) => {
         const { type, composition } = ore;

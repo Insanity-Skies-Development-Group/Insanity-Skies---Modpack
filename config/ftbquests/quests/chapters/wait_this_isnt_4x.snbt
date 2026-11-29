@@ -446,8 +446,8 @@
 		{
 			id: "6BE934F78E8CEC85"
 			tasks: [{
-				id: "01F96FA8BB23404C"
-				item: "gtceu:circuit_assembler"
+				id: "6F307E72A6ACFA9B"
+				item: "gtceu:basic_circuit_assembly"
 				type: "item"
 			}]
 			x: -7.5d

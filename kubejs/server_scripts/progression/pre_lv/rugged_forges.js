@@ -44,7 +44,7 @@ ServerEvents.recipes((event) => {
 
         RuggedRecipe('hematite','iron',200,1);
         RuggedRecipe('pyrite','iron',200,1);
-        RuggedRecipe('magnetite','iron',200,1);
+        RuggedRecipe('goethite','iron',200,1);
         RuggedRecipe('cassiterite','tin',200,1);
         RuggedRecipe('sphalerite','zinc',200,1);
         RuggedRecipe('chalcopyrite','copper',200,1);
@@ -82,7 +82,7 @@ ServerEvents.recipes((event) => {
 
     chunkSmelt('hematite','iron');
     chunkSmelt('pyrite','iron');
-    chunkSmelt('magnetite','iron');
+    chunkSmelt('goethite','iron');
     chunkSmelt('cassiterite','tin');
     chunkSmelt('sphalerite','zinc');
     chunkSmelt('chalcopyrite','copper');

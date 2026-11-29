@@ -2,5 +2,6 @@
 	chapter_groups: [
 		{ id: "5829B93DCAFAD4B8", title: "Through the Ages" }
 		{ id: "09BCC84318EF0F4A", title: "Logistics Hell" }
+		{ id: "5845172B1FC7A6FF", title: "Resource Generation" }
 	]
 }

@@ -6,7 +6,7 @@
 	group: "09BCC84318EF0F4A"
 	icon: "gtceu:tin_normal_item_pipe"
 	id: "5CB5377EEF519CFA"
-	order_index: 0
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{

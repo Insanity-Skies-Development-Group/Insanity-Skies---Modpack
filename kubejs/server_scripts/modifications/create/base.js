@@ -498,21 +498,20 @@ ServerEvents.recipes((event) => {
         })
         .id('insanity_skies:shaped/whisk');
 
+    event.remove({ id: 'create:deploying/cogwheel' });
     event
-        .shaped(Item.of('create:cogwheel', 2), [
-            ' SM', 
-            'PGP', 
-            ' S '
+        .shaped('create:cogwheel', [
+            'S', 
+            'G', 
+            'S'
         ], {
             S: 'create:shaft',
-            G: 'gtceu:wood_gear',
-            P: 'gtceu:wood_plate',
-            M: '#forge:tools/mallets',
+            G: 'gtceu:wood_gear'
         })
         .id('insanity_skies:shaped/cogwheel');
 
     event.recipes.create
-        .deploying(Item.of('create:cogwheel',2), ['gtceu:wood_gear', 'create:shaft'])
+        .deploying('2x create:cogwheel', ['gtceu:wood_gear', 'create:shaft'])
         .id('insanity_skies:deploying/cogwheel');
 
     event

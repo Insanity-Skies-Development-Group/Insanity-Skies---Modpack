@@ -29,7 +29,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .aisle('BBBBBBB', 'ABB@BBA', 'A     A', 'A     A', 'A     A', ' A   A ', '  AAA  ') 
             .where('A', Predicates.blocks('gtceu:treated_wood_frame'))
             .where('B', Predicates.blocks('gtceu:treated_wood_planks')
-                /*.or(Predicates.abilities(PartAbility.PRIMITIVE_IO).setExactLimit(2))*/)
+                /*.or(Predicates.abilities(PartAbility.PRIMITIVE_IO).setMaxGlobalLimited(2))*/)
             .where(' ', Predicates.any())
             .where('C', Predicates.blocks('create:tiled_glass'))
             .where('D', Predicates.blocks('minecraft:farmland'))
@@ -42,10 +42,10 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             global.ui_builder({
                 group: 'primitive',
                 name: 'large_farm',
-                size: [176, 166],
+                size: [176, 84],
                 background: GuiTextures.PRIMITIVE_BACKGROUND,
                 progress: {
-                    pos: [77, 39],
+                    pos: [77, 38],
                     size: [20, 15],
                     texture: GuiTextures.PROGRESS_BAR_ARROW,
                 },

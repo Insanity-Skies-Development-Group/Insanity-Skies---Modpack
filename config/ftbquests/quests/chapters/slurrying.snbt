@@ -1,0 +1,668 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "slurrying"
+	group: "5845172B1FC7A6FF"
+	icon: "gtceu:primitive_slurry_strainer"
+	id: "4495DEF6E49D4B60"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4FB884D70D321D54"]
+			id: "5E6AED7BDC9D9482"
+			tasks: [{
+				id: "73AE8DAA69151B0E"
+				item: "gtceu:tuff_slurry_t1_bucket"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4FB884D70D321D54"]
+			id: "775AABF58090B1D4"
+			tasks: [{
+				id: "28AC785922BCE0E6"
+				item: "gtceu:blackstone_slurry_t1_bucket"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4FB884D70D321D54"]
+			id: "73A44CC50F3085B9"
+			tasks: [{
+				id: "0CC0AC6440F7D3B0"
+				item: "gtceu:granite_slurry_t1_bucket"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4FB884D70D321D54"]
+			id: "257185EE79AF13B5"
+			tasks: [{
+				id: "39E5F8B21FB4F6FF"
+				item: "gtceu:deepslate_slurry_t1_bucket"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2BCA8AEA89D278E8"]
+			id: "07D8CD67ECAE6927"
+			tasks: [
+				{
+					id: "4AAF4C5C6CD179BB"
+					item: "create:asurine"
+					type: "item"
+				}
+				{
+					id: "5F77EA450B02BDDE"
+					item: "gtceu:asurine_dust"
+					type: "item"
+				}
+				{
+					id: "42DFA76A2F4B6936"
+					item: "gtceu:asurine_slurry_t2_bucket"
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4FB884D70D321D54"]
+			id: "759B7BFE91EC32F0"
+			tasks: [{
+				id: "1D96454B27177812"
+				item: "gtceu:diorite_slurry_t1_bucket"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["727FE5D01A4C9892"]
+			id: "5901B30CEC19C51E"
+			tasks: [
+				{
+					id: "0E9FEB7AB229F0E2"
+					item: "create:scoria"
+					type: "item"
+				}
+				{
+					id: "7A6096ED85A78587"
+					item: "gtceu:scoria_dust"
+					type: "item"
+				}
+				{
+					id: "7B9D71D5D5FC3353"
+					item: "gtceu:scoria_slurry_t2_bucket"
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4EBE664164A3881C"]
+			id: "5754BB4F28E1CFE7"
+			tasks: [
+				{
+					id: "3BC3FAE6FEEDDE2B"
+					item: "create:crimsite"
+					type: "item"
+				}
+				{
+					id: "4B68E6C147A0BE61"
+					item: "gtceu:crimsite_dust"
+					type: "item"
+				}
+				{
+					id: "4EE53B1B3BE19A11"
+					item: "gtceu:crimsite_slurry_t2_bucket"
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["17403175F40C4882"]
+			id: "4AB75909E9A204F2"
+			tasks: [
+				{
+					id: "036D816260055357"
+					item: "create:ochrum"
+					type: "item"
+				}
+				{
+					id: "69DA98CB37A78718"
+					item: "gtceu:ochrum_dust"
+					type: "item"
+				}
+				{
+					id: "2F9255AD5EAE8E5C"
+					item: "gtceu:ochrum_slurry_t2_bucket"
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["181FF383BA628F8F"]
+			id: "29BD042046948D5A"
+			tasks: [
+				{
+					id: "34580B1C813014B7"
+					item: "create:scorchia"
+					type: "item"
+				}
+				{
+					id: "4EF9B8A394B392E0"
+					item: "gtceu:scorchia_dust"
+					type: "item"
+				}
+				{
+					id: "723B4933DBC6D14E"
+					item: "gtceu:scorchia_slurry_t2_bucket"
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4FB884D70D321D54"]
+			id: "57C05BEF50B2E7C8"
+			tasks: [{
+				id: "439487C764C977F3"
+				item: "gtceu:basalt_slurry_t1_bucket"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3BDC4C680EDFA3AB"]
+			id: "22718010CCBF3465"
+			tasks: [
+				{
+					id: "4C1AC904E61BF53E"
+					item: "create:limestone"
+					type: "item"
+				}
+				{
+					id: "5B9E335D96F2B5AF"
+					item: "gtceu:limestone_dust"
+					type: "item"
+				}
+				{
+					id: "4BBB2B4F36FB6DFA"
+					item: "gtceu:limestone_slurry_t2_bucket"
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["51806BAD9B9B8025"]
+			id: "2843EC03DCA3043E"
+			tasks: [
+				{
+					id: "6ECCCD50B50FA64F"
+					item: "create:veridium"
+					type: "item"
+				}
+				{
+					id: "58588488B4F9B962"
+					item: "gtceu:veridium_dust"
+					type: "item"
+				}
+				{
+					id: "0D4F95F0C9D26F9A"
+					item: "gtceu:veridium_slurry_t2_bucket"
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4FB884D70D321D54"]
+			id: "513D841A55463908"
+			tasks: [{
+				id: "1AD12D0C98C36A65"
+				item: "gtceu:andesite_slurry_t1_bucket"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["31637A21B6367F1C"]
+			id: "4FB884D70D321D54"
+			tasks: [{
+				id: "53243A2DA9DAF53F"
+				item: "gtceu:grout_bucket"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["513D841A55463908"]
+			id: "4D6EE26E18852760"
+			tasks: [{
+				id: "28C24CFB4DBC0EC0"
+				item: "gtceu:sphalerite_dust"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["513D841A55463908"]
+			id: "0ED31E89E144093B"
+			tasks: [{
+				id: "1BAF5BFBD1E705A1"
+				item: "gtceu:cadmium_dust"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"513D841A55463908"
+				"5FB3F7B86F72331C"
+			]
+			id: "2BCA8AEA89D278E8"
+			tasks: [{
+				id: "257E1F3DDCEC5F69"
+				item: "gtceu:andesite_residue_dust"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"57C05BEF50B2E7C8"
+				"5FB3F7B86F72331C"
+			]
+			id: "727FE5D01A4C9892"
+			tasks: [{
+				id: "3778C3AA79D9D1DD"
+				item: "gtceu:basalt_residue_dust"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["57C05BEF50B2E7C8"]
+			id: "68920D0E5086E935"
+			tasks: [{
+				id: "07675159E93B72AF"
+				item: "gtceu:pyrite_dust"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["57C05BEF50B2E7C8"]
+			id: "66FD4AC5333E17BF"
+			tasks: [{
+				id: "2DFCEFDE63F07A20"
+				item: "gtceu:antimony_dust"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"775AABF58090B1D4"
+				"5FB3F7B86F72331C"
+			]
+			id: "51806BAD9B9B8025"
+			tasks: [{
+				id: "5C525B3AF1B88524"
+				item: "gtceu:blackstone_residue_dust"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["775AABF58090B1D4"]
+			id: "252700D29CD5BD3C"
+			tasks: [{
+				id: "147DD2395025C9A5"
+				item: "gtceu:goethite_dust"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["775AABF58090B1D4"]
+			id: "7E24650FBC053BD9"
+			tasks: [{
+				id: "12BC218BC6A4099D"
+				item: "gtceu:nickel_dust"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"257185EE79AF13B5"
+				"5FB3F7B86F72331C"
+			]
+			id: "181FF383BA628F8F"
+			tasks: [{
+				id: "0BCBE2904F4833F7"
+				item: "gtceu:deepslate_residue_dust"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["257185EE79AF13B5"]
+			id: "1E18DDF1C964D9CE"
+			tasks: [{
+				id: "4820EFB3FCE53B4E"
+				item: "gtceu:chalcocite_dust"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["257185EE79AF13B5"]
+			id: "2A96B520647F84D2"
+			tasks: [{
+				id: "7ACACFF07F6FC5F6"
+				item: "gtceu:silver_dust"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"759B7BFE91EC32F0"
+				"5FB3F7B86F72331C"
+			]
+			id: "17403175F40C4882"
+			tasks: [{
+				id: "76F17B2E24E37B8A"
+				item: "gtceu:diorite_residue_dust"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["759B7BFE91EC32F0"]
+			id: "18CE96C3BE4B14CC"
+			tasks: [{
+				id: "3063A9962C9B36F6"
+				item: "gtceu:chalcopyrite_dust"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["759B7BFE91EC32F0"]
+			id: "70BBA39E1D17FF02"
+			tasks: [{
+				id: "08604F43D5BDD3E0"
+				item: "gtceu:cobalt_dust"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"73A44CC50F3085B9"
+				"5FB3F7B86F72331C"
+			]
+			id: "3BDC4C680EDFA3AB"
+			tasks: [{
+				id: "58640A52D1E10CD6"
+				item: "gtceu:granite_residue_dust"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["73A44CC50F3085B9"]
+			id: "5D1C904046CFB3D3"
+			tasks: [{
+				id: "40779822C5102264"
+				item: "gtceu:cassiterite_dust"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["73A44CC50F3085B9"]
+			id: "470017A9C1E6E155"
+			tasks: [{
+				id: "248FB604C6521280"
+				item: "gtceu:bismuth_dust"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"5E6AED7BDC9D9482"
+				"5FB3F7B86F72331C"
+			]
+			id: "4EBE664164A3881C"
+			tasks: [{
+				id: "67FD9EC35A882864"
+				item: "gtceu:tuff_residue_dust"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5E6AED7BDC9D9482"]
+			id: "2C2B7867D3C7214A"
+			tasks: [{
+				id: "3254DA436B29C532"
+				item: "gtceu:hematite_dust"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5E6AED7BDC9D9482"]
+			id: "728F5ED06C383F18"
+			tasks: [{
+				id: "78825BC9AC4BBCAE"
+				item: "gtceu:calcium_dust"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["07D8CD67ECAE6927"]
+			id: "3E297D277E726FC7"
+			tasks: [{
+				id: "6E4B443ADD887CBC"
+				item: "gtceu:gallium_dust"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["07D8CD67ECAE6927"]
+			id: "7CD57B08BF42A5EC"
+			tasks: [{
+				id: "18E4E6C839AF8B27"
+				item: "gtceu:zinc_dust"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5901B30CEC19C51E"]
+			id: "3417686046E7DB11"
+			tasks: [{
+				id: "2DC618BAA11E8808"
+				item: "gtceu:magnesia_dust"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5901B30CEC19C51E"]
+			id: "4401779A62808832"
+			tasks: [{
+				id: "1249727DDB2DE815"
+				item: "gtceu:obsidian_dust"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2843EC03DCA3043E"]
+			id: "19BC93931B9DE402"
+			tasks: [{
+				id: "116153DBE4C7A89B"
+				item: "gtceu:lead_dust"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["2843EC03DCA3043E"]
+			id: "35C3D87D0698583D"
+			tasks: [{
+				id: "5B7E7C5702EB88CE"
+				item: "gtceu:malachite_dust"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["29BD042046948D5A"]
+			id: "4816CB906F1281C1"
+			tasks: [{
+				id: "1EB6E424778D8399"
+				item: "gtceu:biotite_dust"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["29BD042046948D5A"]
+			id: "304DB4436537FDD1"
+			tasks: [{
+				id: "39E6443E085C519B"
+				item: "gtceu:mica_dust"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["4AB75909E9A204F2"]
+			id: "50EE38ED6A1CF318"
+			tasks: [{
+				id: "1E116EE69AF6DAA2"
+				item: "gtceu:gold_dust"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4AB75909E9A204F2"]
+			id: "227E18AC207D1F56"
+			tasks: [{
+				id: "3D3A957D48A84051"
+				item: "gtceu:electrum_dust"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["22718010CCBF3465"]
+			id: "4776FB33DDAB1485"
+			tasks: [{
+				id: "1F938E2B562887CC"
+				item: "gtceu:potassium_feldspar_dust"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["22718010CCBF3465"]
+			id: "796E12977A559A81"
+			tasks: [{
+				id: "1B66CB9FCB2F2D74"
+				item: "gtceu:quartz_sand_dust"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5754BB4F28E1CFE7"]
+			id: "67B9F457BF0B8372"
+			tasks: [{
+				id: "349CE14D76B31332"
+				item: "minecraft:redstone"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5754BB4F28E1CFE7"]
+			id: "2FD6D5B8A5BAFC2E"
+			tasks: [{
+				id: "58148FE448AB3CF1"
+				item: "gtceu:iron_dust"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 5.0d
+		}
+	]
+	title: "Slurrying"
+}

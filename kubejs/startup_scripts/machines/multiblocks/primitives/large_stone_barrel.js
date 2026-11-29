@@ -24,7 +24,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .aisle('ABBBA', 'AB@BA', 'ABBBA', ' BBB ') 
             .where('A', Predicates.blocks('gtceu:iron_frame'))
             .where('B', Predicates.blocks('kubejs:reinforced_stone_bricks')
-                /*.or(Predicates.abilities(PartAbility.PRIMITIVE_IO).setExactLimit(2))*/)
+                /*.or(Predicates.abilities(PartAbility.PRIMITIVE_IO).setMaxGlobalLimited(2))*/)
             .where(' ', Predicates.any())
             .where('@', Predicates.controller(Predicates.blocks(definition.get())))
             .build()

@@ -5,7 +5,7 @@
 	group: "09BCC84318EF0F4A"
 	icon: "create:stock_ticker"
 	id: "5B9688A365AAFEBC"
-	order_index: 2
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{

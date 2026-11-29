@@ -41,7 +41,7 @@ ServerEvents.recipes((event) => {
     //     .EUt(6);
 
     event.recipes.create
-        .mixing('4x gtceu:coke_clay_dust', ['4x gtceu:quartz_sand_dust', '4x gtceu:clay_dust'])
+        .mixing('1x gtceu:coke_clay_dust', ['2x gtceu:quartz_sand_dust', '2x gtceu:clay_dust'])
         .id('insanity_skies:create_mixer/coke_clay_dust');
 
     // event.recipes.gtceu
@@ -99,21 +99,6 @@ ServerEvents.recipes((event) => {
         .cutting(['gtceu:treated_wood_plate'], '#forge:treated_wood')
         .id('insanity_skies:cutting/treated_wood_plate');
 
-    event
-        .shaped(Item.of('gtceu:iron_buzz_saw_blade'), [
-            'HPS', 
-            'PRP', 
-            'WPF'
-        ], {
-            M: '#forge:tools/saws',
-            W: '#gtceu:tools/crafting_wrenches',
-            F: '#forge:tools/files',
-            H: '#forge:tools/hammers',
-            P: 'gtceu:iron_plate',
-            R: 'gtceu:iron_ring'
-        })
-        .id('insanity_skies:shaped/iron_buzz_saw_blade');
-
     // event.recipes.create
     //     .mechanical_crafting('kubejs:servo_temp', [
     //         'TPT', 
@@ -126,32 +111,32 @@ ServerEvents.recipes((event) => {
     //     })
     //     .id('insanity_skies:mechanical_crafting/redstone_servo');
 
-    event.recipes.create
-        .mechanical_crafting('gtceu:ulv_stone_barrel', [
-            'PN NP', 
-            'NSRSN', 
-            ' SCS ', 
-            'NSTSN', 
-            'PN NP'
-        ], {
-            R: 'gtceu:iron_rotor',
-            S: 'minecraft:stone',
-            P: 'gtceu:nickel_plate',
-            T: 'create:precision_mechanism',
-            C: 'minecraft:cauldron',
-            N: 'gtceu:iron_plate',
-        })
-        .id('insanity_skies:mechanical_crafting/ulv_stone_barrel');
+    // event.recipes.create
+    //     .mechanical_crafting('gtceu:ulv_stone_barrel', [
+    //         'PN NP', 
+    //         'NSRSN', 
+    //         ' SCS ', 
+    //         'NSTSN', 
+    //         'PN NP'
+    //     ], {
+    //         R: 'gtceu:iron_rotor',
+    //         S: 'minecraft:stone',
+    //         P: 'gtceu:nickel_plate',
+    //         T: 'create:precision_mechanism',
+    //         C: 'minecraft:cauldron',
+    //         N: 'gtceu:iron_plate',
+    //     })
+    //     .id('insanity_skies:mechanical_crafting/ulv_stone_barrel');
 
-    event.recipes.create
-        .mechanical_crafting('gtceu:primitive_ore_factory', [
+    event
+        .shaped('gtceu:primitive_ore_factory', [
             'BPB', 
-            'RSR', 
+            'SGS', 
             'BFB'
         ], {
-            R: 'gtceu:brass_rod',
+            G: 'gtceu:bronze_gear',
             S: 'create:precision_mechanism',
-            P: 'gtceu:brass_plate',
+            P: 'gtceu:bronze_plate',
             B: 'gtceu:firebricks',
             F: 'minecraft:furnace',
         })
@@ -190,13 +175,13 @@ ServerEvents.recipes((event) => {
 
     event.recipes.create
         .mechanical_crafting('exnihilosequentia:flint_mesh',[
-            'FSFSFSF', 
-            'SRSRSRS', 
-            'FSFSFSF', 
-            'SRSRSRS', 
-            'FSFSFSF', 
-            'SRSRSRS', 
-            'FSFSFSF'
+            'RS   SR',
+            'SFSFSFS', 
+            ' SRSRS ', 
+            ' FSFSF ', 
+            ' SRSRS ', 
+            'SFSFSFS',
+            'RS   SR '
         ],{
             F: 'minecraft:flint',
             R: 'gtceu:tin_ring',
@@ -204,22 +189,22 @@ ServerEvents.recipes((event) => {
         })
         .id('insanity_skies:mechanical_crafting/flint_mesh');
 
-    event.recipes.create
-        .mechanical_crafting('gtceu:ulv_barrel', [
-            'PN NP', 
-            'NLRLN', 
-            ' LCL ', 
-            'NLTLN', 
-            'PN NP'
-        ], {
-            R: 'gtceu:iron_rotor',
-            L: '#forge:stripped_logs',
-            P: 'gtceu:treated_wood_plate',
-            T: 'create:precision_mechanism',
-            C: 'minecraft:cauldron',
-            N: 'gtceu:wood_plate',
-        })
-        .id('insanity_skies:mechanical_crafting/ulv_barrel');
+    // event.recipes.create
+    //     .mechanical_crafting('gtceu:ulv_barrel', [
+    //         'PN NP', 
+    //         'NLRLN', 
+    //         ' LCL ', 
+    //         'NLTLN', 
+    //         'PN NP'
+    //     ], {
+    //         R: 'gtceu:iron_rotor',
+    //         L: '#forge:stripped_logs',
+    //         P: 'gtceu:treated_wood_plate',
+    //         T: 'create:precision_mechanism',
+    //         C: 'minecraft:cauldron',
+    //         N: 'gtceu:wood_plate',
+    //     })
+    //     .id('insanity_skies:mechanical_crafting/ulv_barrel');
 
     event.replaceInput({ id: 'gtceu:shaped/coke_oven' }, '#forge:tools/wrenches', 'minecraft:furnace');
 

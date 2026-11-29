@@ -2,17 +2,17 @@
 ServerEvents.recipes((event) => {
     const id = global.id;
 
-    const primitive_processing = [
-        { primary: 'hematite', secondary: 'magnetite', tertiary: 'nickel' }, //tuff
-        { primary: 'chalcopyrite', secondary: 'pyrite', tertiary: 'lead' }, //diorite
-        { primary: 'sphalerite', secondary: 'zinc', tertiary: 'gallium' }, //andesite
-        { primary: 'cassiterite', secondary: 'tin', tertiary: 'bismuth' }, //granite
-        { primary: 'chalcocite', secondary: 'sulfur', tertiary: 'silver' }, //deepslate
-        { primary: 'magnetite', secondary: 'gold', tertiary: 'iron' }, //blackstone
-        { primary: 'pyrite', secondary: 'sulfur', tertiary: 'antimony' }, //basalt
+    const primitiveProcessing = [
+        { primary: 'hematite', secondary: 'magnetite' }, 
+        { primary: 'chalcopyrite', secondary: 'pyrite' },
+        { primary: 'sphalerite', secondary: 'zinc' },
+        { primary: 'cassiterite', secondary: 'tin' },
+        { primary: 'chalcocite', secondary: 'sulfur' }, 
+        { primary: 'goethite', secondary: 'malachite' }, 
+        { primary: 'pyrite', secondary: 'sulfur' }
     ];
 
-    primitive_processing.forEach((material) => {
+    primitiveProcessing.forEach((material) => {
         event.recipes.gtceu
             .primitive_ore_processing(id(`crushed_${material.primary}_ore`))
             .itemInputs(`gtceu:crushed_${material.primary}_ore`, '2x #minecraft:coals')

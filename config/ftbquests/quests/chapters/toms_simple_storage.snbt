@@ -5,7 +5,7 @@
 	group: "09BCC84318EF0F4A"
 	icon: "toms_storage:ts.inventory_connector"
 	id: "2B7D8DDD09E09349"
-	order_index: 1
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{

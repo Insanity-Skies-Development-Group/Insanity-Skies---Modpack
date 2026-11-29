@@ -408,7 +408,10 @@
 			y: 5.0d
 		}
 		{
-			dependencies: ["2A7C8C43D6D58B93"]
+			dependencies: [
+				"2A7C8C43D6D58B93"
+				"65A6F7327873C97E"
+			]
 			hide_dependent_lines: true
 			id: "3149BE5A8D986443"
 			size: 1.0d
@@ -797,11 +800,10 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["5D4A42635E4A3E54"]
 			id: "3981680ED3257E25"
 			tasks: [{
-				id: "0F0E98D3C3F6E272"
-				item: "gtceu:leaded_bronze_ingot"
+				id: "4F1D3341C99C8855"
+				item: "gtceu:bismuth_bronze_ingot"
 				type: "item"
 			}]
 			x: -11.0d
@@ -853,16 +855,6 @@
 			}]
 			x: -16.0d
 			y: -2.5d
-		}
-		{
-			id: "5D4A42635E4A3E54"
-			tasks: [{
-				id: "43D36568F62A5F40"
-				item: "gtceu:lead_ingot"
-				type: "item"
-			}]
-			x: -8.5d
-			y: -8.0d
 		}
 		{
 			id: "21563799A48F1915"
@@ -918,76 +910,6 @@
 			y: -6.0d
 		}
 		{
-			id: "0A407F4063AE8191"
-			tasks: [{
-				id: "188B5474FE3BDC10"
-				item: "gtceu:deepslate_slurry_t1_bucket"
-				type: "item"
-			}]
-			x: -19.5d
-			y: -10.5d
-		}
-		{
-			id: "0BFCBCD1F7F3C839"
-			tasks: [{
-				id: "37558B16BE62CF34"
-				item: "gtceu:andesite_slurry_t1_bucket"
-				type: "item"
-			}]
-			x: -22.5d
-			y: -10.5d
-		}
-		{
-			id: "723BAA152BD3C20B"
-			tasks: [{
-				id: "6D5AFE78D85E113C"
-				item: "gtceu:basalt_slurry_t1_bucket"
-				type: "item"
-			}]
-			x: -21.5d
-			y: -10.5d
-		}
-		{
-			id: "180DC970098C3E29"
-			tasks: [{
-				id: "60D51B841E6E4A6D"
-				item: "gtceu:diorite_slurry_t1_bucket"
-				type: "item"
-			}]
-			x: -18.5d
-			y: -10.5d
-		}
-		{
-			id: "40AFC41129C0D331"
-			tasks: [{
-				id: "19DC217606E18C9C"
-				item: "gtceu:granite_slurry_t1_bucket"
-				type: "item"
-			}]
-			x: -17.5d
-			y: -10.5d
-		}
-		{
-			id: "6DF467AFD6DBCDB5"
-			tasks: [{
-				id: "43E5F9A19A06B8E5"
-				item: "gtceu:tuff_slurry_t1_bucket"
-				type: "item"
-			}]
-			x: -16.5d
-			y: -10.5d
-		}
-		{
-			id: "1B58BE89B97FD11A"
-			tasks: [{
-				id: "635F61B19033D946"
-				item: "gtceu:blackstone_slurry_t1_bucket"
-				type: "item"
-			}]
-			x: -20.5d
-			y: -10.5d
-		}
-		{
 			dependencies: ["3235C80BA953B772"]
 			id: "318ADCE458113A8F"
 			tasks: [{
@@ -1008,6 +930,28 @@
 			}]
 			x: -12.0d
 			y: 4.0d
+		}
+		{
+			dependencies: ["19BC93931B9DE402"]
+			id: "65A6F7327873C97E"
+			tasks: [{
+				id: "1D49E8AD7776A9E7"
+				item: "gtceu:lead_ingot"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4A9BD3945A0A1E9D"]
+			id: "415F174AB3A1BE12"
+			tasks: [{
+				id: "2EBA19EB484B7CA2"
+				item: "exnihilosequentia:iron_mesh"
+				type: "item"
+			}]
+			x: -15.0d
+			y: 5.0d
 		}
 	]
 	title: "Primitive Industry - WIP"
