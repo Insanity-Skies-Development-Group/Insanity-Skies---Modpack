@@ -41,20 +41,24 @@ ServerEvents.recipes((event) => {
     //     })
     //     .id('insanity_skies:basin_fermenting/ethanol');
 
-    let ethanol = new JSONObject();
-    ethanol.add('amount', 1000);
-    ethanol.add('value', { tag: 'forge:ethanol' });
+    // let ethanol = new JSONObject();
+    // ethanol.add('amount', 1000);
+    // ethanol.add('value', { tag: 'forge:ethanol' });
 
-    event.recipes.gtceu
-        .chemical_reactor(id('ethane_from_ethanol'))
-        .notConsumable('gtceu:nickel_dust')
-        .inputFluids('gtceu:ethanol', 'gtceu:hydrogen 2000')
-        .outputFluids('gtceu:ethane 1000', 'minecraft:water 1000')
-        .circuit(3)
-        .duration(3650)
-        .EUt(30);
+    // event.recipes.gtceu
+    //     .chemical_reactor(id('ethane_from_ethanol'))
+    //     .notConsumable('gtceu:nickel_dust')
+    //     .inputFluids('gtceu:ethanol', 'gtceu:hydrogen 2000')
+    //     .outputFluids('gtceu:ethane 1000', 'minecraft:water 1000')
+    //     .circuit(3)
+    //     .duration(3650)
+    //     .EUt(30);
 
-    event.replaceInput({ id: 'gtceu:mixer/rose_gold' }, 'gtceu:copper_dust', 'gtceu:annealed_copper_dust');
+    // event.replaceInput({ id: 'gtceu:mixer/rose_gold' }, 'gtceu:copper_dust', 'gtceu:annealed_copper_dust');
+
+    event.recipes.create
+        .cutting(`2x minecraft:stone_button`, `minecraft:stone_pressure_plate`)
+        .id(`insanity_skies:cutting/stone_button`);
 
     // event.recipes.gtceu
     //     .macerator(id('soul_sand_dust'))
@@ -235,4 +239,17 @@ ServerEvents.recipes((event) => {
         .chancedOutput('gtceu:stone_dust', 500, 100)
         .duration(400)
         .EUt(2);
+
+    event
+        .shaped('minecraft:feather', [
+            ' RK',
+            'RCR',
+            'SR '
+        ],{
+            R: '#forge:string',
+            K: '#forge:tools/knives',
+            C: 'kubejs:canvas',
+            S: 'minecraft:stick'
+        });
+
 });

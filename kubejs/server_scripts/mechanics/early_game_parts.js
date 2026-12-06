@@ -22,8 +22,6 @@ ServerEvents.recipes((event) => {
 	const rotors = ['iron', 'copper', 'lead', 'bronze', 'steel', 'gray_iron','tin_alloy'];
 	const springs = ['iron', 'copper', 'gold', 'lead', 'tin', 'steel', 'red_alloy'];
 	const small_springs = ['iron', 'copper', 'gold', 'lead', 'tin', 'steel'];
-	const wires = ['iron', 'copper', 'gold', 'lead', 'tin', 'steel', 'red_alloy'];
-	const fine_wires = ['copper', 'gold', 'lead', 'tin', 'zinc', 'steel', 'red_alloy'];
 	const fluid_pipes = ['copper', 'steel', 'lead', 'bronze', 'tin_alloy', 'potin'];
 	const item_pipes = ['tin', 'brass', 'cupronickel', 'nickel'];
 
@@ -143,26 +141,6 @@ ServerEvents.recipes((event) => {
             `gtceu:${metal}_rod`,
             'kubejs:incomplete_small_spring',
             ['cut', 'cut', 'press'],
-            2
-        )
-    );
-
-    wires.forEach((metal) =>
-        seq_assembly(
-            `gtceu:${metal}_single_wire`,
-            plate(metal),
-            'kubejs:incomplete_single_wire',
-            [['deploy', '#forge:tools/wire_cutters'], 'cut'],
-            2
-        )
-    );
-
-    fine_wires.forEach((metal) =>
-        seq_assembly(
-            `gtceu:fine_${metal}_wire`,
-            `gtceu:${metal}_foil`,
-            'kubejs:incomplete_fine_wire',
-            [['deploy', '#forge:tools/wire_cutters'], 'cut'],
             2
         )
     );

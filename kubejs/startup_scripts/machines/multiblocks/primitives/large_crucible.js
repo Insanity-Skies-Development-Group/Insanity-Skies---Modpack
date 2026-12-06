@@ -3,7 +3,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
     event
         .create('large_crucible')
         .category('primitive')
-        .setMaxIOSize(2, 0, 1, 0)
+        .setMaxIOSize(2, 0, 0, 1)
         .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT);
 
 });
@@ -32,19 +32,19 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             global.ui_builder({
                 group: 'primitive',
                 name: 'large_crucible',
-                size: [176, 84],
+                size: [176, 58],
                 background: GuiTextures.PRIMITIVE_BACKGROUND,
                 progress: {
-                    pos: [77, 38],
+                    pos: [77, 20],
                     size: [20, 15],
                     texture: GuiTextures.PROGRESS_BAR_ARROW,
                 },
                 inputs: [
-                    { type: 'item', index: 0, pos: [52, 29], texture: GuiTextures.PRIMITIVE_SLOT },
-                    { type: 'item', index: 1, pos: [52, 47], texture: GuiTextures.PRIMITIVE_SLOT }
+                    { type: 'item', index: 0, pos: [52, 11], texture: GuiTextures.PRIMITIVE_SLOT },
+                    { type: 'item', index: 1, pos: [52, 29], texture: GuiTextures.PRIMITIVE_SLOT },
                 ],
                 outputs: [
-                    {type: 'fluid', index: 0, pos: [104, 38], texture: GuiTextureGroup(
+                    {type: 'fluid', index: 0, pos: [104, 20], texture: GuiTextureGroup(
                         GuiTextures.PRIMITIVE_SLOT,GuiTextures.PRIMITIVE_LARGE_FLUID_TANK_OVERLAY.getSubTexture(0, 0.04, 1, 0.22)),
                     },
                 ]

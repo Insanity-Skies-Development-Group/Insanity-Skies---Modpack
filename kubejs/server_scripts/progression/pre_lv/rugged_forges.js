@@ -12,13 +12,13 @@ ServerEvents.recipes((event) => {
             material,
             defaultUseQuantity,
             durationModifier,
-            blockVarient,
+            blockVariant,
             ashType
         } = coalValues;
 
         let materialTag = `#minecraft:${material}`;
 
-        let blockTag = blockVarient == '' ? false : `#minecraft:${blockVarient}`;
+        let blockTag = blockVariant == '' ? false : `#minecraft:${blockVariant}`;
 
         const RuggedRecipe = (ore,metal,durationScaler,baseFuelQuantity) => {          
             const mod = metal == 'iron' ? 'minecraft' : 'gtceu';
@@ -27,7 +27,8 @@ ServerEvents.recipes((event) => {
                 .rugged_forge(id(`${ore}_${metal}_via_${material}`))
                 .itemInputs(`2x kubejs:${ore}_crushed_ore_chunk`,`1x ${mod}:${metal}_nugget`)
                 .itemInputs(`${baseFuelQuantity * defaultUseQuantity}x ${materialTag}`)
-                .itemOutputs(`#forge:ingots/${metal}`, `gtceu:tiny_${ashType}_dust`)
+                .itemOutputs(`#forge:ingots/${metal}`)
+                .itemOutputs(`${baseFuelQuantity * defaultUseQuantity}x gtceu:tiny_${ashType}_dust`)
                 .duration(durationScaler * durationModifier);
 
             if(material !== 'poor_coals'){
@@ -36,7 +37,8 @@ ServerEvents.recipes((event) => {
                     .large_rugged_forge(id(`${ore}_${metal}_via_${material}`))
                     .itemInputs(`8x gtceu:crushed_${ore}_ore`,`2x #forge:ingots/${metal}`)
                     .itemInputs(`${baseFuelQuantity * defaultUseQuantity}x ${blockTag}`)
-                    .itemOutputs(`2x #forge:storage_blocks/${metal}`, `2x gtceu:${ashType}_dust`)
+                    .itemOutputs(`2x #forge:storage_blocks/${metal}`)
+                    .itemOutputs(`${baseFuelQuantity * defaultUseQuantity * 2}x gtceu:${ashType}_dust`)
                     .duration(9 * durationScaler * durationModifier);
 
             }
@@ -50,18 +52,19 @@ ServerEvents.recipes((event) => {
         RuggedRecipe('chalcopyrite','copper',200,1);
         RuggedRecipe('chalcocite','copper',200,1);
 
+        
+        event.recipes.gtceu
+            .rugged_forge(id(`andesite_alloy_via_${material}`))
+            .itemInputs('4x exnihilosequentia:andesite_pebble', '4x gtceu:zinc_nugget', `${defaultUseQuantity}x ${materialTag}`)
+            .itemOutputs('4x create:andesite_alloy', `${defaultUseQuantity}x gtceu:tiny_${ashType}_dust`)
+            .duration(400 * durationModifier);
+
         if(material !== 'poor_coals'){
 
             event.recipes.gtceu
-                .rugged_forge(id(`andesite_alloy_via_${material}`))
-                .itemInputs('4x exnihilosequentia:andesite_pebble', '4x gtceu:zinc_nugget', `${defaultUseQuantity}x ${materialTag}`)
-                .itemOutputs('4x create:andesite_alloy', `gtceu:tiny_${ashType}_dust`)
-                .duration(400 * durationModifier);
-
-            event.recipes.gtceu
-                .rugged_forge(id(`mega_andesite_alloy_via_${material}`))
+                .large_rugged_forge(id(`andesite_alloy_via_${material}`))
                 .itemInputs('16x exnihilosequentia:crushed_andesite', '8x gtceu:zinc_ingot', `${defaultUseQuantity}x ${blockTag}`)
-                .itemOutputs('64x create:andesite_alloy', `2x gtceu:${ashType}_dust`)
+                .itemOutputs('64x create:andesite_alloy', `${defaultUseQuantity * 2}x gtceu:${ashType}_dust`)
                 .duration(400 * durationModifier * 9);
 
         }

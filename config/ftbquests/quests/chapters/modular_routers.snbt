@@ -9,7 +9,6 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["32A6A15F7910A3CC"]
 			hide_until_deps_complete: true
 			id: "6AE4AF1DD0002698"
 			size: 1.5d
@@ -172,61 +171,6 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["77E19589278F3347"]
-			description: ["Allows the Modular Router to place and break blocks respectively."]
-			id: "78FC49FC55588796"
-			tasks: [
-				{
-					id: "4D9FE2F8E48C552B"
-					item: "modularrouters:placer_module"
-					type: "item"
-				}
-				{
-					id: "660AF1E0D4F41BD8"
-					item: "modularrouters:breaker_module"
-					type: "item"
-				}
-			]
-			title: "In-World Actions"
-			x: 3.5d
-			y: 1.0d
-		}
-		{
-			dependencies: [
-				"762FC518E8A76D48"
-				"38385936251851ED"
-			]
-			description: ["Allows the Modular Router to fully act as a player allowing it to interact with storage systems, and armor."]
-			id: "3ACF89F7B79E1367"
-			tasks: [{
-				id: "562171BD945B8653"
-				item: "modularrouters:player_module"
-				type: "item"
-			}]
-			x: 3.5d
-			y: 3.0d
-		}
-		{
-			dependencies: ["78FC49FC55588796"]
-			description: ["Acts as a Breaker Module in a area."]
-			id: "38385936251851ED"
-			tasks: [
-				{
-					id: "36A9BF45A12F011B"
-					item: "modularrouters:extruder_module_1"
-					type: "item"
-				}
-				{
-					id: "5F0D137948873226"
-					item: "modularrouters:extruder_module_2"
-					type: "item"
-				}
-			]
-			title: "Extruder Modules"
-			x: 3.5d
-			y: 2.0d
-		}
-		{
 			dependencies: ["566D628451250B08"]
 			description: ["Acts like a Dropper Module but allows you to determine the arc path of an item allowing the Modular Router to drop items away from itself."]
 			id: "3AA55D4B5D997BAF"
@@ -259,8 +203,8 @@
 				item: "modularrouters:activator_module"
 				type: "item"
 			}]
-			x: 2.5d
-			y: 2.5d
+			x: 3.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["77E19589278F3347"]
@@ -271,8 +215,8 @@
 				item: "modularrouters:detector_module"
 				type: "item"
 			}]
-			x: 2.5d
-			y: 1.5d
+			x: 3.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["3412DDC2874DAAC7"]

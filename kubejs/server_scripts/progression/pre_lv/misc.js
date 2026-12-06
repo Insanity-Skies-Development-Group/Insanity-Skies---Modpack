@@ -150,7 +150,7 @@ ServerEvents.recipes((event) => {
         .deploying('4x kubejs:packed_mud_ball', ['minecraft:packed_mud', 'minecraft:bowl'])
         .keepHeldItem();
 
-    event.smelting('minecraft:slime_ball', 'kubejs:ripened_spores').id('insanity_skies:smelting/slime_ball');
+    event.smelting('minecraft:slime_ball', 'kubejs:ripened_mycelium_spores').id('insanity_skies:smelting/slime_ball_manual_only');
 
     event.replaceInput({ output: 'functionalstorage:configuration_tool' }, 'minecraft:emerald', '#forge:dyes/lime');
     event.remove({ id: 'gtceu:shaped/casing_steel_solid' });
@@ -189,53 +189,53 @@ ServerEvents.recipes((event) => {
     //     .blastFurnaceTemp(960)
     //     .EUt(30);
 
-    event.recipes.create
-        .mechanical_crafting('gtceu:large_stone_barrel', [
-            'SSUSS', 
-            'SPTPS', 
-            'UTBTU', 
-            'SPTPS', 
-            'SSUSS'
-        ], {
-            S: 'minecraft:stone',
-            U: '#gtceu:circuits/ulv',
-            P: 'gtceu:ulv_electric_pump',
-            T: 'gtceu:steel_small_fluid_pipe',
-            B: 'gtceu:ulv_stone_barrel',
-        })
-        .id('insanity_skies:mechanical_crafting/large_stone_barrel');
+    // event.recipes.create
+    //     .mechanical_crafting('gtceu:large_stone_barrel', [
+    //         'SSUSS', 
+    //         'SPTPS', 
+    //         'UTBTU', 
+    //         'SPTPS', 
+    //         'SSUSS'
+    //     ], {
+    //         S: 'minecraft:stone',
+    //         U: '#gtceu:circuits/ulv',
+    //         P: 'gtceu:ulv_electric_pump',
+    //         T: 'gtceu:steel_small_fluid_pipe',
+    //         B: 'gtceu:ulv_stone_barrel',
+    //     })
+    //     .id('insanity_skies:mechanical_crafting/large_stone_barrel');
 
-    event.recipes.create
-        .mechanical_crafting('gtceu:large_barrel', [
-            'SSUSS', 
-            'SPTPS', 
-            'UTBTU', 
-            'SPTPS', 
-            'SSUSS'
-        ], {
-            S: 'gtceu:treated_wood_planks',
-            U: '#gtceu:circuits/ulv',
-            P: 'gtceu:ulv_electric_pump',
-            T: 'gtceu:lead_small_fluid_pipe',
-            B: 'gtceu:ulv_barrel',
-        })
-        .id('insanity_skies:mechanical_crafting/large_barrel');
+    // event.recipes.create
+    //     .mechanical_crafting('gtceu:large_barrel', [
+    //         'SSUSS', 
+    //         'SPTPS', 
+    //         'UTBTU', 
+    //         'SPTPS', 
+    //         'SSUSS'
+    //     ], {
+    //         S: 'gtceu:treated_wood_planks',
+    //         U: '#gtceu:circuits/ulv',
+    //         P: 'gtceu:ulv_electric_pump',
+    //         T: 'gtceu:lead_small_fluid_pipe',
+    //         B: 'gtceu:ulv_barrel',
+    //     })
+    //     .id('insanity_skies:mechanical_crafting/large_barrel');
 
-    event.recipes.create
-        .mechanical_crafting('gtceu:large_farm', [
-            'SSUSS', 
-            'SPTPS', 
-            'UTBTU', 
-            'SPTPS', 
-            'SSUSS'
-        ], {
-            S: 'gtceu:treated_wood_planks',
-            U: '#gtceu:circuits/ulv',
-            P: 'gtceu:ulv_conveyor_module',
-            T: 'minecraft:bone_meal',
-            B: 'gtceu:ulv_advanced_composter',
-        })
-        .id('insanity_skies:mechanical_crafting/large_farm');
+    // event.recipes.create
+    //     .mechanical_crafting('gtceu:large_farm', [
+    //         'SSUSS', 
+    //         'SPTPS', 
+    //         'UTBTU', 
+    //         'SPTPS', 
+    //         'SSUSS'
+    //     ], {
+    //         S: 'gtceu:treated_wood_planks',
+    //         U: '#gtceu:circuits/ulv',
+    //         P: 'gtceu:ulv_conveyor_module',
+    //         T: 'minecraft:bone_meal',
+    //         B: 'gtceu:ulv_advanced_composter',
+    //     })
+    //     .id('insanity_skies:mechanical_crafting/large_farm');
 
     event.recipes.create
         .mechanical_crafting('gtceu:bronze_firebox_casing', [
@@ -286,8 +286,8 @@ ServerEvents.recipes((event) => {
         })
         .id('insanity_skies:mechanical_crafting/advanced_collector');
 
-    event.recipes.create
-        .mechanical_crafting('2x kubejs:meshblock', [
+    event
+        .shaped('2x kubejs:meshblock', [
             'RSR', 
             'NFN', 
             'RSR'
@@ -297,7 +297,7 @@ ServerEvents.recipes((event) => {
             N: 'exnihilosequentia:flint_mesh',
             F: 'gtceu:treated_wood_frame',
         })
-        .id('insanity_skies:mechanical_crafting/meshblock');
+        .id('insanity_skies:shaped/meshblock');
 
     // event.recipes.gtceu
     //     .assembler(id('meshblock'))

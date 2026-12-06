@@ -65,10 +65,15 @@
 
     "material.gtceu.nether_quartz": "Quartz",
 
-    "material.gtceu.leaded_bronze": "Leaded-Bronze",
     "material.gtceu.nickeled_gray_iron": "Nickeled-Gray Iron",
     "material.gtceu.refractory_heat_clay": "Refractory Heat Clay",
 
-    "block.gtceu.macerators.tooltip.1": "§7Macerators only produce byproducts shown in JEI/EMI at HV or higher"
+    "block.gtceu.macerators.tooltip.1": "§7Macerators only produce byproducts shown in JEI/EMI at HV or higher",
+    "block.gtceu.ulv_fluid_input.tooltip.1": "Fluid Input for Primitive Multiblocks",
+    "block.gtceu.ulv_fluid_input.tooltip.2": "§9Fluid Capacity:§r 2,000 mB",
+    "block.gtceu.ulv_fluid_output.tooltip.1": "Fluid Output for Primitive Multiblocks",
+    "block.gtceu.ulv_fluid_output.tooltip.2": "§9Fluid Capacity:§r 2,000 mB",
+
+    "block.gtceu.ulv_auto_scavenger.tooltip.1": "§7Requires Coarse Dirt next to it to function"
 
 }

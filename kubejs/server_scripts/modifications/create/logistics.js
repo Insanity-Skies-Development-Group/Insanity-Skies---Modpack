@@ -33,7 +33,19 @@ ServerEvents.recipes((event) => {
             C: 'create:brass_casing',
             G: 'gtceu:gold_foil',
         })
-        .id(`insanity_skies:mechanical_crafter/display_link`);
+        .id(`insanity_skies:mechanical_crafter/display_link`);    
+        
+    event
+        .shaped('3x create:nixie_tube', [
+            'VAV', 
+            'PLP'
+        ], {
+            V: 'gtceu:glass_tube',
+            P: 'gtceu:iron_plate',
+            L: 'kubejs:logistic_contraption',
+            A: 'create:andesite_alloy'
+        })
+        .id(`insanity_skies:mechanical_crafter/nixie_tube`);
 
     event.recipes.create
         .mechanical_crafting(Item.of(`create:package_frogport`, 3), [
@@ -116,12 +128,13 @@ ServerEvents.recipes((event) => {
     event.recipes.create
         .mechanical_crafting(Item.of(`create:factory_gauge`, 4), [
             'PPP', 
-            'MLM', 
+            'MLO', 
             'PPP'
         ], {
             M: 'create:precision_mechanism',
             L: 'create:stock_link',
             P: 'minecraft:paper',
+            O: 'kubejs:logistic_contraption'
         })
         .id(`insanity_skies:mechanical_crafter/factory_gauge`);
 

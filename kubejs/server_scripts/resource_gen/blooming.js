@@ -1,7 +1,111 @@
-// ServerEvents.recipes((event) => {
-//     const id = global.id;
+ServerEvents.recipes((event) => {
+    const id = global.id;
 
-//     event.replaceInput({ id: 'minecraft:blast_furnace' }, 'minecraft:iron_ingot', 'gtceu:double_iron_plate');
+    event.remove({ type: 'gtceu:primitive_blast_furnace' });
+    
+    const Coals = global.CoalTypes;
+
+    const coalTier = (tier) => {
+
+        const coalValues = Coals[tier];
+        if (!coalValues) return;
+
+        const {
+            material,
+            defaultUseQuantity,
+            durationModifier,
+            blockVariant,
+            ashType  
+        } = coalValues;
+
+        let materialTag = `#minecraft:${material}`;
+
+        let blockTag = blockVariant == '' ? false : `#minecraft:${blockVariant}`;
+
+        const primitiveBlastFurnaceRecipes = (input,output,durationScaler,baseFuelQuantity) => {
+
+            event.recipes.gtceu
+                .primitive_blast_furnace(id(`${output}_from_${input}_via_${material}`))
+                .itemInputs(`gtceu:${input}_ingot`)
+                .itemInputs(`${baseFuelQuantity * defaultUseQuantity}x ${materialTag}`)
+                .itemOutputs(`gtceu:${output}_ingot`)
+                .itemOutputs(`${baseFuelQuantity * defaultUseQuantity}x gtceu:tiny_${ashType}_dust`)
+                .duration(durationModifier * durationScaler);
+
+            event.recipes.gtceu
+                .primitive_blast_furnace(id(`${output}_block_from_${input}_via_${material}`))
+                .itemInputs(`gtceu:${input}_block`)
+                .itemInputs(`${baseFuelQuantity * defaultUseQuantity}x ${blockTag}`)
+                .itemOutputs(`gtceu:${output}_block`)
+                .itemOutputs(`${baseFuelQuantity * defaultUseQuantity * 2}x gtceu:${ashType}_dust`)
+                .duration(8 * durationModifier * durationScaler);
+
+            event.recipes.gtceu
+                .large_pbf(id(`${output}_from_${input}_via_${material}`))
+                .itemInputs(`16x gtceu:${input}_ingot`)
+                .itemInputs(`${baseFuelQuantity * defaultUseQuantity}x ${blockTag}`)
+                .itemOutputs(`16x gtceu:${output}_ingot`)
+                .itemOutputs(`${baseFuelQuantity * defaultUseQuantity * 2}x gtceu:${ashType}_dust`)
+                .duration(9 * durationModifier * durationScaler);
+
+        }
+
+        primitiveBlastFurnaceRecipes('pig_iron','gray_iron',320,1);
+        primitiveBlastFurnaceRecipes('gray_iron','wrought_iron',480,2);
+
+        const reinforcedBlastFurnaceRecipes = (input,output,durationScaler,baseFuelQuantity) => {
+
+            event.recipes.gtceu
+                .reinforced_blast_furnace(id(`${output}_from_${input}_via_${material}`))
+                .itemInputs(`gtceu:${input}_ingot`)
+                .itemInputs(`${baseFuelQuantity * defaultUseQuantity}x ${materialTag}`)
+                .itemOutputs(`gtceu:${output}_ingot`)
+                .itemOutputs(`${baseFuelQuantity * defaultUseQuantity}x gtceu:tiny_${ashType}_dust`)
+                .duration(durationModifier * durationScaler);
+
+            event.recipes.gtceu
+                .reinforced_blast_furnace(id(`${output}_block_from_${input}_via_${material}`))
+                .itemInputs(`gtceu:${input}_block`)
+                .itemInputs(`${baseFuelQuantity * defaultUseQuantity}x ${blockTag}`)
+                .itemOutputs(`gtceu:${output}_block`)
+                .itemOutputs(`${baseFuelQuantity * defaultUseQuantity * 2}x gtceu:${ashType}_dust`)
+                .duration(8 * durationModifier * durationScaler);
+
+            event.recipes.gtceu
+                .mega_bloomery(id(`${output}_from_${input}_via_${material}`))
+                .itemInputs(`16x gtceu:${input}_ingot`)
+                .itemInputs(`${baseFuelQuantity * defaultUseQuantity}x ${blockTag}`)
+                .itemOutputs(`16x gtceu:${output}_ingot`)
+                .itemOutputs(`${baseFuelQuantity * defaultUseQuantity * 2}x gtceu:${ashType}_dust`)
+                .duration(9 * durationModifier * durationScaler);
+
+        }
+
+        reinforcedBlastFurnaceRecipes('wrought_iron','steel',900,2);
+
+        const megaBloomeryRecipes = (input,output,durationScaler,baseFuelQuantity) => {
+
+            if(material !== 'rich_coals') return
+
+                event.recipes.gtceu
+                    .mega_bloomery(id(`${output}_from_${input[0]}_via_${material}`))
+                    .itemInputs(`16x gtceu:${input[0]}`)
+                    .itemInputs(`8x gtceu:${input[1]}`)
+                    .itemInputs(`${baseFuelQuantity * defaultUseQuantity}x ${blockTag}`)
+                    .itemOutputs(`16x gtceu:${output}_ingot`)
+                    .itemOutputs(`${baseFuelQuantity * defaultUseQuantity * 2}x gtceu:${ashType}_dust`)
+                    .duration(9 * durationModifier * durationScaler);
+
+            }
+
+        megaBloomeryRecipes(['steel_ingot','carbon_dust'],'damascus_steel',2400,3);
+
+    };
+
+    coalTier('standard');
+    coalTier('rich');
+
+//     event.replaceInput({ id: 'minecraft:blast_furnace' }, 'minecraft:iron_ingot', 'gtceu:iron_plate');
 //     event.replaceInput({ id: 'minecraft:blast_furnace' }, 'minecraft:smooth_stone', 'kubejs:reinforced_stone_bricks');
 
 //     event.remove({ id: 'gtceu:shapeless/potin_dust' });
@@ -51,7 +155,6 @@
 //     //         .EUt(8);
 //     // });
 
-//     event.remove({ output: 'gtceu:primitive_blast_furnace' });
 //     event.recipes.create
 //         .mechanical_crafting('gtceu:primitive_blast_furnace', [
 //             'BPB', 
@@ -300,4 +403,4 @@
 //     };
 //     burnable(2, '#minecraft', 'coals', 1, '');
 //     burnable(1, 'gtceu', 'coke_gem', 0.8, 'dark_');
-// });
+});

@@ -7,161 +7,10 @@
 	icon: "create:builders_tea"
 	id: "56E841EE12CF74C0"
 	order_index: 0
-	quest_links: [
-		{
-			id: "2C387989A266C948"
-			linked_quest: "2C7CE8FB665CD9D9"
-			x: -3.0d
-			y: -3.5d
-		}
-		{
-			id: "65F16EF366BCA197"
-			linked_quest: "4AAF919793BA49F1"
-			x: -4.5d
-			y: -3.0d
-		}
-		{
-			id: "6737E2739E982EAD"
-			linked_quest: "0EB7B1893BDE32A3"
-			x: -1.5d
-			y: -3.0d
-		}
-	]
+	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["278AB32EECE9FA5F"]
-			icon: "minecraft:trapped_chest"
-			id: "1339079FEC976B91"
-			size: 2.0d
-			subtitle: "Because NO, the chest monster will not last till AE2"
-			tasks: [{
-				id: "08D5BD48FEC77B4C"
-				title: "Start"
-				type: "checkmark"
-			}]
-			title: "Storage Hell"
-			x: -3.0d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"0EB7B1893BDE32A3"
-				"1339079FEC976B91"
-			]
-			id: "32A6A15F7910A3CC"
-			subtitle: "If you don't want to do GT routing, use this!"
-			tasks: [{
-				id: "6C205BEA1519D97B"
-				title: "Modular Routers"
-				type: "checkmark"
-			}]
-			x: -1.5d
-			y: -1.5d
-		}
-		{
-			dependencies: [
-				"4AAF919793BA49F1"
-				"1339079FEC976B91"
-			]
-			id: "0DAFCB5AF948547D"
-			subtitle: "We have high logistics at home! The high logistics at home..."
-			tasks: [{
-				id: "3579433386D0632F"
-				title: "Tom's Simple Storage"
-				type: "checkmark"
-			}]
-			x: -4.5d
-			y: -1.5d
-		}
-		{
-			dependencies: [
-				"1339079FEC976B91"
-				"7C21159970CD17F6"
-			]
-			id: "3771C48961324176"
-			subtitle: "Modular routers but more expensive, later in progression, and worse overall"
-			tasks: [{
-				id: "103871433C5CEB96"
-				title: "Laser IO"
-				type: "checkmark"
-			}]
-			x: -3.0d
-			y: 2.0d
-		}
-		{
-			dependencies: [
-				"2C7CE8FB665CD9D9"
-				"1339079FEC976B91"
-			]
-			id: "7881FEFBD52C8408"
-			subtitle: "We have AE2 at home! The AE2 at home..."
-			tasks: [{
-				id: "17EA3F7F8A983D1E"
-				title: "Create: High Logistics"
-				type: "checkmark"
-			}]
-			x: -3.0d
-			y: -2.0d
-		}
-		{
-			dependencies: [
-				"1339079FEC976B91"
-				"5C1C551A7C14CC4B"
-			]
-			id: "5548721F19D0F6BC"
-			subtitle: "The ULTIMATE Storage Solution"
-			tasks: [{
-				id: "6D457EBA01E5CAC5"
-				title: "Applied Energistics 2"
-				type: "checkmark"
-			}]
-			x: -4.5d
-			y: 1.5d
-		}
-		{
-			dependencies: [
-				"1339079FEC976B91"
-				"75B0D3216867C68C"
-			]
-			id: "495EC5EA240159A9"
-			subtitle: "GT item and fluid routing is for the strong"
-			tasks: [{
-				id: "31A2D5F3F214BBE4"
-				title: "Pipes"
-				type: "checkmark"
-			}]
-			x: -1.5d
-			y: 1.5d
-		}
-		{
-			dependencies: ["0E860293F503DA2E"]
-			id: "5C1C551A7C14CC4B"
-			size: 1.0d
-			tasks: [{
-				id: "6B8F43BB73965A29"
-				item: "ae2:controller"
-				type: "item"
-			}]
-			x: -4.5d
-			y: 3.0d
-		}
-		{
-			dependencies: ["0E860293F503DA2E"]
-			id: "7C21159970CD17F6"
-			size: 1.0d
-			tasks: [{
-				id: "0D3AB0E36BA7DBF4"
-				item: "laserio:laser_node"
-				type: "item"
-			}]
-			x: -3.0d
-			y: 3.5d
-		}
-		{
-			dependencies: [
-				"278AB32EECE9FA5F"
-				"0E860293F503DA2E"
-			]
 			hide_until_deps_complete: true
 			id: "265025566B480345"
 			subtitle: "Smallest backpack in the pack"
@@ -174,10 +23,7 @@
 			y: -1.5d
 		}
 		{
-			dependencies: [
-				"278AB32EECE9FA5F"
-				"0E860293F503DA2E"
-			]
+			dependencies: ["278AB32EECE9FA5F"]
 			hide_until_deps_complete: true
 			icon: "projectred_transmission:red_alloy_wire"
 			id: "0F44AF3EB49C55BD"
@@ -224,10 +70,7 @@
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"278AB32EECE9FA5F"
-				"0E860293F503DA2E"
-			]
+			dependencies: ["278AB32EECE9FA5F"]
 			hide_until_deps_complete: true
 			id: "25CDEFF7D3E8D86B"
 			subtitle: "God, are these helpful"
@@ -395,29 +238,6 @@
 			x: 3.0d
 			y: 3.5d
 		}
-		{
-			dependencies: ["224916FFC857C099"]
-			id: "75B0D3216867C68C"
-			tasks: [{
-				id: "1D92A789CCC1ED0C"
-				item: "gtceu:tin_normal_item_pipe"
-				type: "item"
-			}]
-			x: -1.5d
-			y: 3.0d
-		}
-		{
-			hide_dependent_lines: true
-			id: "0E860293F503DA2E"
-			invisible: true
-			tasks: [{
-				id: "7FA411F07E8B42CE"
-				title: "Locked"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 2.5d
-		}
 	]
-	title: "QoL"
+	title: "Misc"
 }

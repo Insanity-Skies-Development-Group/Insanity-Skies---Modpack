@@ -1,13 +1,9 @@
 StartupEvents.registry('item', (event) => {
     
     // === Spores ===
-    event.create('compressed_mycelium').texture('kubejs:item/resource_gen/misc/compressed_mycelium');
-
-    event.create('smoked_mycelium').texture('kubejs:item/resource_gen/misc/smoked_mycelium');
-
     event.create('mycelium_growth').texture('kubejs:item/resource_gen/misc/mycelium_growth');
 
-    event.create('ripened_spores').texture(`kubejs:item/hm/pre-lv/ripened_spores`);
+    event.create('ripened_mycelium_spores').texture(`kubejs:item/hm/pre-lv/ripened_spores`);
 
     // === Ore Chunks ===
     [

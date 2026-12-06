@@ -15,17 +15,23 @@ ServerEvents.recipes((event) => {
         })
         .id('insanity_skies:shaped/kinetic_contraption');
 
-    event.recipes
-        .shaped('kubejs:fluid_contraption', [
-            'RFF', 
-            'FIF', 
-            'FFR'
-        ], {
-            F: 'gtceu:copper_foil',
-            R: 'gtceu:rubber_ring',
-            I: 'gtceu:copper_tiny_fluid_pipe'
-        })
-        .id('insanity_skies:shaped/fluid_contraption');
+    let fluidCont = 'gtceu:copper_plate';
+    event.recipes.create
+        .sequenced_assembly(['kubejs:fluid_contraption'], fluidCont, [
+            event.recipes.createDeploying(fluidCont, [fluidCont, `gtceu:rubber_ring`]),
+            event.recipes.createDeploying(fluidCont, [fluidCont, `gtceu:copper_tiny_fluid_pipe`]),
+            event.recipes.createDeploying(fluidCont, [fluidCont, `gtceu:rubber_ring`]),
+            event.recipes.createDeploying(fluidCont, [fluidCont, `gtceu:copper_tiny_fluid_pipe`]),
+            event.recipes.createDeploying(fluidCont, [fluidCont, `gtceu:rubber_ring`]),
+            event.recipes.createPressing(fluidCont, fluidCont),
+            event.recipes.createDeploying(fluidCont, [fluidCont, `gtceu:copper_ring`]),
+            event.recipes.createDeploying(fluidCont, [fluidCont, `gtceu:copper_rotor`]),
+            event.recipes.createDeploying(fluidCont, [fluidCont, `gtceu:copper_screw`]),
+            event.recipes.createPressing(fluidCont, fluidCont)
+        ])
+        .transitionalItem(fluidCont)
+        .loops(1)
+        .id('insanity_skies:sequenced_assembly/fluid_contraption');
 
     event.recipes
         .shaped(Item.of('create:item_vault'), [
@@ -93,7 +99,7 @@ ServerEvents.recipes((event) => {
             'C'
         ], {
             C: 'create:encased_chain_drive',
-            T: 'create:electron_tube',
+            T: 'kubejs:kinetic_contraption',
         })
         .id('insanity_skies:shaped/adjustable_chain_gearshift');
 
@@ -101,7 +107,7 @@ ServerEvents.recipes((event) => {
         .shaped(Item.of('create:gearshift'), [
             'RCG'
         ], {
-            R: 'minecraft:redstone_torch',
+            R: 'kubejs:kinetic_contraption',
             C: 'create:andesite_casing',
             G: 'create:cogwheel',
         })
@@ -111,7 +117,7 @@ ServerEvents.recipes((event) => {
         .shaped(Item.of('create:sequenced_gearshift'), [
             'RCG'
         ], {
-            R: 'create:electron_tube',
+            R: 'kubejs:logistic_contraption',
             C: 'create:brass_casing',
             G: 'create:cogwheel',
         })
@@ -130,10 +136,10 @@ ServerEvents.recipes((event) => {
         .id('insanity_skies:shaped/depot');
 
     event.recipes
-        .shaped(Item.of('create:fluid_tank', 3), [
+        .shaped('4x create:fluid_tank', [
             'PGP', 
-            'GCG', 
-            'PGP'
+            'GGG', 
+            'PCP'
         ], {
             G: 'minecraft:glass_pane',
             C: 'create:copper_casing',
@@ -162,14 +168,14 @@ ServerEvents.recipes((event) => {
             'PMP', 
             'PCP'
         ], {
-            G: 'gtceu:gold_ring',
+            G: 'gtceu:brass_ring',
             S: 'create:shaft',
             A: 'create:andesite_alloy',
             P: 'gtceu:copper_plate',
             C: 'create:copper_casing',
             M: 'kubejs:fluid_contraption'
         })
-        .id('insanity_skies:shaped/steam_engine');
+        .id('insanity_skies:mechanical_crafter/steam_engine');
 
     event
         .shaped(Item.of('create:andesite_casing'), [
@@ -188,7 +194,7 @@ ServerEvents.recipes((event) => {
     let and_case = 'gtceu:copper_frame';
     event.recipes.create
         .sequenced_assembly([`create:copper_casing`], and_case, [
-            event.recipes.createDeploying(and_case, [and_case, `gtceu:copper_foil`]),
+            event.recipes.createDeploying(and_case, [and_case, `gtceu:copper_plate`]),
             event.recipes.createDeploying(and_case, [and_case, `gtceu:copper_tiny_fluid_pipe`]),
             event.recipes.createDeploying(and_case, [and_case, `gtceu:rubber_plate`]),
             event.recipes.createDeploying(and_case, [and_case, `gtceu:copper_tiny_fluid_pipe`]),
@@ -224,14 +230,13 @@ ServerEvents.recipes((event) => {
 
     event
         .shaped(Item.of('create:hand_crank'), [
-            ' PA', 
-            'RPM', 
-            'GP '
+            'BPA', 
+            'GPM'
         ], {
             P: 'gtceu:wood_plate',
             M: '#forge:tools/mallets',
             A: 'create:andesite_alloy',
-            R: 'gtceu:sticky_resin',
+            B: 'gtceu:wood_screw',
             G: 'gtceu:wood_gear',
         })
         .id('insanity_skies:shaped/hand_crank');
@@ -283,7 +288,7 @@ ServerEvents.recipes((event) => {
         .shaped(Item.of('create:millstone'), [
             'WCM', 
             'GAG', 
-            'SSS'
+            'SKS'
         ], {
             W: '#gtceu:tools/crafting_wrenches',
             M: '#forge:tools/mallets',
@@ -291,6 +296,7 @@ ServerEvents.recipes((event) => {
             G: 'create:cogwheel',
             A: 'create:andesite_casing',
             S: '#forge:stone',
+            K: 'kubejs:kinetic_contraption'
         })
         .id('insanity_skies:shaped/millstone');
 
@@ -310,22 +316,22 @@ ServerEvents.recipes((event) => {
         .id('insanity_skies:shaped/crushing_wheel');
 
     event
-        .shaped(Item.of('create:andesite_funnel', 2), [
-            'AIA', 
+        .shaped('4x create:andesite_funnel', [
+            'AKA', 
             'ARA'
         ], {
             R: 'gtceu:rubber_plate',
             A: 'create:andesite_alloy',
-            I: 'gtceu:iron_foil',
+            K: 'kubejs:kinetic_contraption',
         })
         .id('insanity_skies:shaped/andesite_funnel');
 
     event
-        .shaped(Item.of('create:brass_funnel', 2), [
+        .shaped('4x create:brass_funnel', [
             'PEP', 
             'RBR'
         ], {
-            P: 'gtceu:brass_foil',
+            P: 'gtceu:brass_rod',
             R: 'gtceu:brass_rod',
             E: 'create:precision_mechanism',
             B: 'gtceu:rubber_plate',
@@ -333,33 +339,29 @@ ServerEvents.recipes((event) => {
         .id('insanity_skies:shaped/brass_funnel');
 
     event
-        .shaped(Item.of('create:andesite_tunnel', 4), [
-            ' FM', 
-            'FCF', 
-            'AF '
+        .shaped('2x create:andesite_tunnel', [
+            'FAF', 
+            'FCF'
         ], {
             F: 'create:andesite_funnel',
             C: 'create:andesite_casing',
-            A: 'create:andesite_alloy',
-            M: '#forge:tools/mallets',
+            A: 'create:andesite_alloy'
         })
         .id('insanity_skies:shaped/andesite_tunnel');
 
     event
         .shaped(Item.of('create:brass_tunnel', 4), [
-            ' FM', 
-            'FCF', 
-            'TF '
+            'FPF', 
+            'FCF'
         ], {
             F: 'create:brass_funnel',
             C: 'create:brass_casing',
-            T: 'create:precision_mechanism',
-            M: '#forge:tools/mallets',
+            P: 'create:precision_mechanism'
         })
         .id('insanity_skies:shaped/brass_tunnel');
 
     event
-        .shaped(Item.of('create:mechanical_drill'), [
+        .shaped('create:mechanical_drill', [
             'MDH', 
             'KCK', 
             'ASA'
@@ -375,7 +377,7 @@ ServerEvents.recipes((event) => {
         .id('insanity_skies:shaped/mechanical_drill');
 
     event
-        .shaped(Item.of('create:brass_hand'), [
+        .shaped('create:brass_hand', [
             'BBB', 
             'PPP', 
             'ARA'
@@ -388,7 +390,7 @@ ServerEvents.recipes((event) => {
         .id('insanity_skies:shaped/brass_hand');
 
     event
-        .shaped(Item.of('create:deployer'), [
+        .shaped('create:deployer', [
             'KPK', 
             'SCS', 
             'AHA'
@@ -403,14 +405,26 @@ ServerEvents.recipes((event) => {
         .id('insanity_skies:shaped/deployer');
 
     event
-        .shaped(Item.of('create:fluid_pipe', 12), [
-            'PFP', 
-            'FPF'
+        .shaped('8x create:fluid_pipe', [
+            'FFF', 
+            'FPF',
+            'FFF'
         ], {
-            P: 'gtceu:copper_normal_fluid_pipe',
+            P: 'gtceu:copper_large_fluid_pipe',
             F: 'gtceu:copper_foil',
         })
         .id('insanity_skies:shaped/fluid_pipe');
+
+    event.replaceInput({ id: 'create:crafting/kinetics/smart_fluid_pipe' }, 'create:electron_tube', 'kubejs:fluid_contraption');
+    event.replaceInput({ id: 'create:crafting/kinetics/contraption_controls' }, 'create:electron_tube', 'kubejs:logistic_contraption');
+    event.replaceInput({ id: 'create:crafting/kinetics/mechanical_roller' }, 'create:electron_tube', 'create:precision_mechanism');
+    event.replaceInput({ id: 'create:crafting/kinetics/analog_lever' }, 'minecraft:stick', 'minecraft:lever');
+    event.replaceInput({ id: 'create:crafting/kinetics/steam_whistle' }, 'gtceu:gold_plate', 'gtceu:brass_plate');
+    event.replaceInput({ id: 'create:crafting/kinetics/clutch' }, 'minecraft:redstone', 'kubejs:kinetic_contraption');
+    event.replaceInput({ id: 'create:crafting/logistics/content_observer' }, 'create:electron_tube', 'kubejs:logistic_contraption');
+    event.replaceInput({ id: 'create:crafting/logistics/stockpile_switch' }, 'create:electron_tube', 'kubejs:logistic_contraption');
+    event.replaceInput({ id: 'create:crafting/appliances/copper_diving_helmet' }, 'minecraft:copper_ingot', 'gtceu:copper_plate');
+    event.replaceInput({ id: 'create:crafting/appliances/copper_diving_helmet' }, 'minecraft:copper_ingot', 'gtceu:copper_plate');
 
     event.remove({ id: 'create:crafting/kinetics/vertical_gearbox' });
     event.remove({ id: 'create:crafting/kinetics/gearbox' });
@@ -453,11 +467,12 @@ ServerEvents.recipes((event) => {
     event
         .shaped(Item.of('create:smart_chute'), [
             'FTF', 
-            'FCF'
+            'ACA'
         ], {
             F: 'gtceu:brass_foil',
             C: 'create:chute',
-            T: 'create:electron_tube',
+            T: 'kubejs:logistic_contraption',
+            A: 'create:andesite_alloy'
         })
         .id('insanity_skies:shaped/smart_chute');
 
@@ -514,18 +529,21 @@ ServerEvents.recipes((event) => {
         .deploying('2x create:cogwheel', ['gtceu:wood_gear', 'create:shaft'])
         .id('insanity_skies:deploying/cogwheel');
 
+    event.remove({ id: 'create:deploying/large_cogwheel' });
     event
-        .shaped(Item.of('create:large_cogwheel', 2), [
-            ' SM', 
-            'PGP', 
-            ' S '
+        .shaped('create:large_cogwheel', [
+            'P', 
+            'G', 
+            'P'
         ], {
-            S: 'create:shaft',
             G: 'create:cogwheel',
-            P: 'gtceu:wood_plate',
-            M: '#forge:tools/mallets',
+            P: 'gtceu:wood_plate'
         })
         .id('insanity_skies:shaped/large_cogwheel');
+
+    event.recipes.create
+        .deploying('create:large_cogwheel', ['gtceu:wood_plate', 'create:cogwheel'])
+        .id('insanity_skies:deploying/large_cogwheel');
 
     event
         .shaped(Item.of('create:mechanical_mixer'), [
@@ -597,21 +615,10 @@ ServerEvents.recipes((event) => {
         .id('insanity_skies:shaped/encased_fan');
 
     event.remove({ output: /^create:.*sand_paper/ });
-    const sandType = ['sand', 'red_sand'];
-    sandType.forEach((sand) => {
-        event.recipes.create
-            .mixing(Item.of(`1x create:${sand}_paper`).withChance(0.9), [
-                '1x kubejs:canvas',
-                `1x minecraft:${sand}`,
-                'gtceu:sticky_resin',
-            ])
-            .id(`insanity_skies:create_mixer/${sand}_paper`);
-    });
-
+   
     event.recipes.create
         .mixing(`create:pulp`, [
-            Fluid.of('minecraft:water', 500),
-            '2x createdieselgenerators:wood_chip',
+            Fluid.of('minecraft:water', 125),
             '2x gtceu:small_paper_dust',
             '2x gtceu:small_wood_dust',
         ])
@@ -621,30 +628,16 @@ ServerEvents.recipes((event) => {
         .compacting(['create:cardboard', Fluid.of('minecraft:water', 100)], '2x create:pulp')
         .id('insanity_skies:compacting/cardboard');
 
-    event
-        .shaped(Item.of('create:electron_tube'), [
-            'NNN', 
-            'NQN', 
-            'BGB'
-        ], {
-            G: 'gtceu:iron_ring',
-            B: 'gtceu:copper_bolt',
-            N: 'minecraft:glass_pane',
-            Q: 'create:polished_rose_quartz',
-        })
-        .id('insanity_skies:shaped/electron_tube');
 
     let prec = 'gtceu:brass_plate';
     event.recipes.create
         .sequenced_assembly([Item.of(`create:precision_mechanism`)], `gtceu:brass_plate`, [
             event.recipes.createDeploying(prec, [prec, `create:cogwheel`]),
+            event.recipes.createDeploying(prec, [prec, `gtceu:brass_ring`]),
             event.recipes.createPressing(prec, prec),
-            event.recipes.createDeploying(prec, [prec, `create:large_cogwheel`]),
-            event.recipes.createPressing(prec, prec),
-            event.recipes.createFilling(prec, [prec, Fluid.of('gtceu:gold', 72)]),            
-            event.recipes.createPressing(prec, prec),
-            event.recipes.createDeploying(prec, [prec, `gtceu:iron_screw`]),
-            event.recipes.createPressing(prec, prec),
+            event.recipes.createDeploying(prec, [prec, `gtceu:small_iron_gear`]),
+            event.recipes.createDeploying(prec, [prec, `gtceu:brass_screw`]),
+            event.recipes.createPressing(prec, prec)
         ])
         .transitionalItem(prec)
         .loops(4)
@@ -654,40 +647,62 @@ ServerEvents.recipes((event) => {
     event.recipes.create
         .sequenced_assembly([Item.of(`create:mechanical_crafter`).withChance(1)], `create:brass_casing`, [
             event.recipes.createDeploying(mech, [mech, `create:cogwheel`]),
+            event.recipes.createDeploying(mech, [mech, `minecraft:crafting_table`]),
             event.recipes.createPressing(mech, mech),
             event.recipes.createDeploying(mech, [mech, `create:precision_mechanism`]),
-            event.recipes.createDeploying(mech, [mech, `minecraft:crafting_table`]),
+            event.recipes.createDeploying(mech, [mech, `create:belt_connector`]),
             event.recipes.createPressing(mech, mech),
         ])
         .transitionalItem(mech)
         .loops(1)
         .id('insanity_skies:sequenced_assembly/mechanical_crafter');
 
-    event.recipes.create
-        .mechanical_crafting('8x create:flywheel', [
-            ' PPP ', 
-            'PS SP', 
-            'P T P', 
-            'PS SP', 
-            ' PPP '
+    event
+        .shaped('16x create:flywheel', [
+            'PPP',
+            'PTP',
+            'PPP'
         ], {
             T: 'create:shaft',
-            P: 'gtceu:brass_rod',
-            S: '#forge:rods/wooden',
+            P: 'gtceu:brass_rod'
         })
-        .id('insanity_skies:mechanical_crafter/flywheel');
+        .id('insanity_skies:shaped/flywheel');
+
+    event
+        .shaped('create:cart_assembler', [
+            'APA',
+            'ALA'
+        ], {
+            A: 'create:andesite_alloy',
+            P: 'minecraft:sticky_piston',
+            L: 'kubejs:logistic_contraption'
+        })
+        .id('insanity_skies:shaped/cart_assembler');
 
     event.recipes.create
-        .mechanical_crafting('create:sticker', [
+        .mechanical_crafting('minecraft:minecart', [
+            'P P', 
+            'PPP', 
+            'W W'
+        ], {
+            P: 'gtceu:iron_plate',
+            W: 'gtceu:iron_minecart_wheels'
+        })
+        .id('insanity_skies:mechanical_crafting/iron_minecart');
+
+    event
+        .shaped('create:sticker', [
             'ASA', 
-            'DRD'
+            'DRD',
+            'AKA'
         ], {
             S: 'minecraft:slime_block',
             A: 'create:andesite_alloy',
             D: 'gtceu:double_iron_plate',
-            R: 'minecraft:redstone',
+            R: 'gtceu:iron_spring',
+            K: 'kubejs:kinetic_contraption'
         })
-        .id('insanity_skies:mechanical_crafting/sticker');
+        .id('insanity_skies:shaped/sticker');
 
     event
         .shaped(Item.of('create:nozzle'), [
@@ -701,66 +716,41 @@ ServerEvents.recipes((event) => {
         })
         .id('insanity_skies:shaped/nozzle');
 
-    event
-        .shaped(Item.of('create:white_sail', 2), [
-            'ASC', 
-            'SCS', 
-            'CSA'
-        ], {
-            A: 'create:andesite_alloy',
-            S: '#forge:rods/wooden',
-            C: 'kubejs:canvas',
-        })
-        .id('insanity_skies:shaped/white_sail');
-
-    event
-        .shaped(Item.of('create:mechanical_bearing'), [
-            'RPR', 
+    event.recipes.create
+        .mechanical_crafting('create:mechanical_bearing', [
+            ' M ',
+            'ALA', 
             'GCG', 
-            'GSG'
+            'PSP'
         ], {
-            R: 'gtceu:sticky_resin',
-            G: 'gtceu:wood_gear',
+            M: 'minecraft:slime_ball',
+            G: 'kubejs:kinetic_contraption',
             S: 'create:shaft',
             C: 'create:andesite_casing',
             P: '#minecraft:wooden_slabs',
+            L: 'gtceu:iron_plate',
+            A: 'create:andesite_alloy'
         })
         .id('insanity_skies:shaped/mechanical_bearing');
-
-    event
-        .shaped(Item.of('create:windmill_bearing'), [
-            'FRF', 
-            'XBW', 
-            'FSF'
-        ], {
-            F: 'create:sail_frame',
-            R: 'gtceu:sticky_resin',
-            X: '#forge:tools/screwdrivers',
-            B: 'create:mechanical_bearing',
-            W: '#gtceu:tools/crafting_wrenches',
-            S: 'create:shaft',
-        })
-        .id('insanity_skies:shaped/windmill_bearing');
 
     event
         .shapeless(Item.of('create:clockwork_bearing'), [
             'create:brass_casing',
             'create:mechanical_bearing',
-            'create:electron_tube',
+            'create:precision_mechanism',
         ])
         .id('insanity_skies:shapeless/clockwork_bearing');
 
-    event.recipes.create
-        .mechanical_crafting('create:gantry_carriage', [
-            ' R ', 
-            'SPS', 
+    event
+        .shaped('create:gantry_carriage', [
+            'KPS', 
             'GCG'
         ], {
             S: 'create:shaft',
             C: 'create:andesite_casing',
             G: 'create:cogwheel',
-            P: 'minecraft:piston',
-            R: 'gtceu:sticky_resin',
+            P: 'minecraft:sticky_piston',
+            K: 'kubejs:kinetic_contraption'
         })
         .id('insanity_skies:mechanical_crafting/gantry_carriage');
 
@@ -780,31 +770,29 @@ ServerEvents.recipes((event) => {
         .id('insanity_skies:mechanical_crafting/rotation_speed_controller');
 
     event
-        .shaped(Item.of('create:gantry_shaft', 2), [
+        .shaped('8x create:gantry_shaft', [
             ' RP', 
             'RSR', 
             'PR '
         ], {
-            R: 'gtceu:small_redstone_dust',
+            R: 'gtceu:copper_foil',
             P: 'gtceu:wood_plate',
             S: 'create:shaft',
         })
         .id('insanity_skies:shaped/gantry_shaft');
 
     event.remove({ output: 'create:super_glue' });
-    event.recipes.create
-        .mechanical_crafting('create:super_glue', [
-            '  RS', 
-            'NGRP', 
-            '  RS'
+    event
+        .shaped('create:super_glue', [
+            ' SS', 
+            'NRS', 
+            ' SS'
         ], {
-            R: 'gtceu:sticky_resin',
-            P: 'gtceu:iron_plate',
+            R: 'gtceu:iron_ring',
             N: 'minecraft:iron_nugget',
-            S: '#forge:string',
-            G: 'gtceu:rubber_ring',
+            S: 'minecraft:slime_ball',
         })
-        .id('insanity_skies:mechanical_crafting/super_glue');
+        .id('insanity_skies:shaped/super_glue');
 
     event
         .shaped('6x create:belt_connector', [
@@ -845,7 +833,7 @@ ServerEvents.recipes((event) => {
             'SIS', 
             'ACA'
         ], {
-            R: 'minecraft:redstone',
+            R: 'kubejs:kinetic_contraption',
             G: 'minecraft:glass_pane',
             S: 'create:shaft',
             I: 'gtceu:iron_rod',
@@ -882,7 +870,7 @@ ServerEvents.recipes((event) => {
         .id(`insanity_skies:shaped/redstone_contact`);
 
     event
-        .shaped(Item.of('create:schematicannon'), [
+        .shaped('create:schematicannon', [
             'SPL', 
             'PGP', 
             'ADA'
@@ -890,14 +878,14 @@ ServerEvents.recipes((event) => {
             S: '#forge:string',
             P: '#minecraft:wooden_slabs',
             L: 'gtceu:lead_small_fluid_pipe',
-            G: 'gtceu:gray_iron_gear',
+            G: 'kubejs:kinetic_contraption',
             A: 'create:andesite_alloy',
             D: 'minecraft:dispenser',
         })
         .id(`insanity_skies:shaped/schematicannon`);
 
     event
-        .shaped(Item.of('create:display_board', 3), [
+        .shaped('3x create:display_board', [
             'APA', 
             'CEC', 
             'APA'
@@ -905,17 +893,17 @@ ServerEvents.recipes((event) => {
             A: 'create:andesite_alloy',
             P: 'minecraft:paper',
             C: 'create:cogwheel',
-            E: 'create:electron_tube',
+            E: 'kubejs:logistic_contraption',
         })
         .id(`insanity_skies:shaped/display_board`);
 
     event
-        .shaped(Item.of('create:brown_toolbox'), [
+        .shaped('create:brown_toolbox', [
             'RTR', 
             'GCG', 
             'SSS'
         ], {
-            R: 'gtceu:gold_ring',
+            R: 'gtceu:brass_ring',
             T: 'gtceu:treated_wood_rod',
             G: 'create:cogwheel',
             C: 'minecraft:chest',
@@ -927,21 +915,22 @@ ServerEvents.recipes((event) => {
         { type: 'hose', casing: 'copper', base: 'create:fluid_pipe' },
         { type: 'elevator', casing: 'brass', base: 'gtceu:iron_plate' },
     ].forEach((pulley) => {
-        event.recipes.create
-            .mechanical_crafting(Item.of(`create:${pulley.type}_pulley`), [
+        const {type,casing,base} = pulley;
+
+        event
+            .shaped(`create:${type}_pulley`, [
                 'RCR', 
                 'SWS', 
-                ' B ', 
-                ' N '
+                ' B '
             ], {
                 R: 'gtceu:rubber_plate',
-                C: `create:${pulley.casing}_casing`,
+                C: `create:${casing}_casing`,
                 S: 'create:shaft',
                 W: '#minecraft:wool',
-                B: `${pulley.base}`,
-                N: 'gtceu:rubber_ring',
+                B: `${base}`
             })
-            .id(`insanity_skies:mechanical_crafter/${pulley.type}_pulley`);
+            .id(`insanity_skies:shaped/${type}_pulley`);
+
     });
 
 });

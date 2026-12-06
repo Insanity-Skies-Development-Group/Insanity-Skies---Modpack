@@ -9,9 +9,6 @@ JEIEvents.information((event) => {
     event.addItem('kubejs:straw', [
         'Obtained by breaking leaves with a Flint Scythe or breaking down bark.'
     ]);
-    event.addItem('gtceu:sticky_resin', [
-        'Early on can sometimes be obtained from stripping logs.\n'
-    ]);
     event.addItem('kubejs:plant_fibers', [
         'Obtained by breaking leaves with a Flint Scythe or breaking down straw.\n'
     ]);

@@ -16,12 +16,12 @@ ServerEvents.recipes((event) => {
             material,
             defaultUseQuantity,
             durationModifier,
-            blockVarient       
+            blockVariant       
         } = coalValues;
 
         let materialTag = `#minecraft:${material}`;
 
-        let blockTag = blockVarient == '' ? false : `#minecraft:${blockVarient}`;
+        let blockTag = blockVariant == '' ? false : `#minecraft:${blockVariant}`;
 
         const KilnRecipe = (megaOnly,input,output,durationScaler,baseFuelQuantity) => {
 
@@ -48,6 +48,7 @@ ServerEvents.recipes((event) => {
 
         };
 
+        KilnRecipe(false,'1x gtceu:glass_dust','1x minecraft:glass',400,2);
         KilnRecipe(false,'4x gtceu:compressed_clay','4x minecraft:brick',300,1);
         KilnRecipe(false,'4x gtceu:compressed_coke_clay','4x gtceu:coke_oven_brick',320,1);
         KilnRecipe(false,'4x gtceu:compressed_fireclay','4x gtceu:firebrick',360,2);

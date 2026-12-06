@@ -11,4 +11,5 @@ ServerEvents.recipes((event) => {
     event.recipes.exnihilosequentia.melting('#minecraft:saplings', 'wood', Fluid.of('minecraft:water', 150));
     event.recipes.exnihilosequentia.melting('gtceu:wood_dust', 'wood', Fluid.of('minecraft:water', 125));
     event.recipes.exnihilosequentia.melting('kubejs:plant_fibers', 'wood', Fluid.of('minecraft:water', 75));
+
 });

@@ -6,186 +6,13 @@
 	icon: "gtceu:ulv_assembler"
 	id: "1CC809C7AD3D3AA4"
 	order_index: 3
-	quest_links: [ ]
+	quest_links: [{
+		id: "07406742AD32684D"
+		linked_quest: "771228FABFF32E86"
+		x: -7.5d
+		y: -8.5d
+	}]
 	quests: [
-		{
-			dependencies: [
-				"7E13B2AE4B58CFB5"
-				"0C55E456D5A724ED"
-				"2F9335FA3F1AE87A"
-			]
-			id: "309B85ED54814944"
-			tasks: [{
-				id: "335E59BFD3594121"
-				item: "gtceu:refractory_heat_clay_dust"
-				type: "item"
-			}]
-			x: 2.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["3581C6085F49578E"]
-			id: "0C55E456D5A724ED"
-			tasks: [{
-				id: "05AEABBD63AB63E3"
-				item: "gtceu:mica_dust"
-				type: "item"
-			}]
-			x: 2.5d
-			y: 0.5d
-		}
-		{
-			dependencies: ["189A316A2CE0B6CA"]
-			id: "2F9335FA3F1AE87A"
-			tasks: [{
-				id: "664D995BCD22EA93"
-				item: "gtceu:magnesia_dust"
-				type: "item"
-			}]
-			x: 3.0d
-			y: 1.5d
-		}
-		{
-			dependencies: [
-				"04D68FFA1A76F9B7"
-				"596208F55123AA3B"
-			]
-			id: "09627F9CBEFF9F72"
-			tasks: [{
-				id: "5D714E21882C00AF"
-				item: "gtceu:fungal_concrete_bucket"
-				type: "item"
-			}]
-			x: 3.0d
-			y: 3.5d
-		}
-		{
-			id: "7E13B2AE4B58CFB5"
-			tasks: [{
-				id: "4014401B4B60D5B8"
-				item: "gtceu:fireclay_dust"
-				type: "item"
-			}]
-			x: 1.5d
-			y: 0.5d
-		}
-		{
-			id: "189A316A2CE0B6CA"
-			tasks: [{
-				id: "5ACBF63F2C167D0F"
-				item: "create:limestone"
-				type: "item"
-			}]
-			x: 4.0d
-			y: 1.5d
-		}
-		{
-			id: "3581C6085F49578E"
-			tasks: [{
-				id: "31E8290F532E9579"
-				item: "minecraft:granite"
-				type: "item"
-			}]
-			title: "t2 slurry"
-			x: 3.0d
-			y: -0.5d
-		}
-		{
-			id: "04D68FFA1A76F9B7"
-			tasks: [{
-				id: "3D96CD22731F8E5F"
-				item: "gtceu:concrete_bucket"
-				type: "item"
-			}]
-			x: 4.5d
-			y: 3.0d
-		}
-		{
-			id: "596208F55123AA3B"
-			tasks: [{
-				id: "681478CD9DE7978E"
-				item: "exnihilosequentia:witch_water_bucket"
-				type: "item"
-			}]
-			x: 4.0d
-			y: 2.5d
-		}
-		{
-			dependencies: [
-				"3A3BD0ECA7FC8D38"
-				"291A793E984F63CC"
-			]
-			description: [""]
-			hide_dependent_lines: true
-			id: "6DE87A8D59525AF8"
-			size: 1.0d
-			tasks: [{
-				id: "6363D1A6B51733E1"
-				item: "gtceu:ulv_machine_hull"
-				type: "item"
-			}]
-			x: 1.0d
-			y: -4.0d
-		}
-		{
-			dependencies: [
-				"6DE87A8D59525AF8"
-				"19EFB33C0B250C49"
-			]
-			id: "105C5A7E95B3E6D4"
-			size: 1.0d
-			tasks: [{
-				id: "6B3183CCF11947F9"
-				item: "gtceu:ulv_stirling_generator"
-				type: "item"
-			}]
-			x: 1.0d
-			y: -2.0d
-		}
-		{
-			dependencies: [
-				"6DE87A8D59525AF8"
-				"19EFB33C0B250C49"
-				"564F7A288EB2721A"
-			]
-			id: "6D3BDC88ECCD072F"
-			size: 1.0d
-			tasks: [{
-				id: "0F172FC1CEF90195"
-				item: "gtceu:ulv_mixer"
-				type: "item"
-			}]
-			x: 5.0d
-			y: -2.0d
-		}
-		{
-			dependencies: [
-				"3554A7293C94B319"
-				"3149BE5A8D986443"
-				"291A793E984F63CC"
-			]
-			id: "564F7A288EB2721A"
-			size: 1.0d
-			tasks: [{
-				id: "38BC4EA451C41CE0"
-				item: "gtceu:ulv_electric_motor"
-				type: "item"
-			}]
-			x: 7.0d
-			y: -2.0d
-		}
-		{
-			dependencies: ["564F7A288EB2721A"]
-			id: "5C764F939DCEA2B4"
-			size: 1.0d
-			tasks: [{
-				id: "435E57CA9311CA45"
-				item: "gtceu:ulv_conveyor_module"
-				type: "item"
-			}]
-			x: 5.0d
-			y: -1.0d
-		}
 		{
 			id: "4D8EFEA7036CD327"
 			size: 1.0d
@@ -194,11 +21,10 @@
 				item: "gtceu:ulv_assembler"
 				type: "item"
 			}]
-			x: -4.5d
-			y: 0.5d
+			x: -6.5d
+			y: -3.0d
 		}
 		{
-			dependencies: ["116619F4BF0F7EC8"]
 			id: "6974D4ADDEA9535F"
 			size: 1.0d
 			tasks: [{
@@ -206,8 +32,8 @@
 				item: "gtceu:reinforced_blast_furnace"
 				type: "item"
 			}]
-			x: -4.5d
-			y: 4.5d
+			x: -3.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["6974D4ADDEA9535F"]
@@ -220,7 +46,7 @@
 				type: "item"
 			}]
 			x: -5.5d
-			y: 3.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["301FF7F900A30DC7"]
@@ -230,8 +56,8 @@
 				item: "gtceu:mega_coke_oven"
 				type: "item"
 			}]
-			x: -6.5d
-			y: 4.5d
+			x: -5.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["18E1EF89DABE22A1"]
@@ -242,8 +68,8 @@
 				item: "gtceu:coke_gem"
 				type: "item"
 			}]
-			x: -6.5d
-			y: 6.5d
+			x: -6.0d
+			y: 5.5d
 		}
 		{
 			dependencies: [
@@ -267,8 +93,8 @@
 				item: "gtceu:mega_bloomery"
 				type: "item"
 			}]
-			x: -4.5d
-			y: 6.5d
+			x: -3.5d
+			y: 3.5d
 		}
 		{
 			dependencies: [
@@ -375,17 +201,6 @@
 			y: -4.0d
 		}
 		{
-			id: "3554A7293C94B319"
-			size: 1.0d
-			tasks: [{
-				id: "576CAE1BCF2A5FA5"
-				item: "gtceu:magnetic_iron_rod"
-				type: "item"
-			}]
-			x: 7.0d
-			y: -4.0d
-		}
-		{
 			dependencies: ["564F7A288EB2721A"]
 			hide_dependency_lines: true
 			id: "3A1AE7329B090F5C"
@@ -419,10 +234,7 @@
 			y: -0.5d
 		}
 		{
-			dependencies: [
-				"6BE934F78E8CEC85"
-				"301FF7F900A30DC7"
-			]
+			dependencies: ["6BE934F78E8CEC85"]
 			id: "2D0DE63B5BC03678"
 			tasks: [{
 				id: "18140B0CFDB9D848"
@@ -444,6 +256,7 @@
 			y: 7.5d
 		}
 		{
+			dependencies: ["301FF7F900A30DC7"]
 			id: "6BE934F78E8CEC85"
 			tasks: [{
 				id: "6F307E72A6ACFA9B"
@@ -463,41 +276,6 @@
 			}]
 			x: -9.5d
 			y: 3.5d
-		}
-		{
-			dependencies: ["4002DDFC6025B01D"]
-			hide_dependency_lines: true
-			id: "7A78D44724FA26EF"
-			size: 1.0d
-			tasks: [{
-				id: "146136D6C1020B2C"
-				item: "create:electron_tube"
-				type: "item"
-			}]
-			x: 2.5d
-			y: -4.5d
-		}
-		{
-			dependencies: [
-				"6994BA308DC55ED2"
-				"2938B6A5159F3BE8"
-			]
-			id: "28E0F28EA85F8847"
-			size: 1.0d
-			tasks: [{
-				id: "4FC1480196E70E2E"
-				item: {
-					Count: 1
-					id: "create:sand_paper"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			title: "Polishing"
-			x: 2.5d
-			y: -3.0d
 		}
 		{
 			dependencies: ["0D18A28F0FF10EEA"]
@@ -529,6 +307,20 @@
 		}
 		{
 			dependencies: [
+				"5B7F29EEB08B672F"
+				"09627F9CBEFF9F72"
+			]
+			id: "116619F4BF0F7EC8"
+			tasks: [{
+				id: "7208C21A0C04D993"
+				item: "kubejs:refractory_heat_bricks"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
 				"309B85ED54814944"
 				"318ADCE458113A8F"
 			]
@@ -546,22 +338,309 @@
 				}
 			]
 			x: -3.5d
-			y: 1.5d
+			y: -7.0d
+		}
+		{
+			id: "04D68FFA1A76F9B7"
+			tasks: [{
+				id: "3D96CD22731F8E5F"
+				item: "gtceu:concrete_bucket"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -9.0d
 		}
 		{
 			dependencies: [
-				"5B7F29EEB08B672F"
-				"4D8EFEA7036CD327"
-				"09627F9CBEFF9F72"
+				"04D68FFA1A76F9B7"
+				"596208F55123AA3B"
 			]
-			id: "116619F4BF0F7EC8"
+			id: "09627F9CBEFF9F72"
 			tasks: [{
-				id: "7208C21A0C04D993"
-				item: "kubejs:refractory_heat_bricks"
+				id: "5D714E21882C00AF"
+				item: "gtceu:fungal_concrete_bucket"
 				type: "item"
 			}]
-			x: -4.5d
-			y: 2.5d
+			x: -2.0d
+			y: -8.0d
+		}
+		{
+			id: "596208F55123AA3B"
+			tasks: [{
+				id: "681478CD9DE7978E"
+				item: "exnihilosequentia:witch_water_bucket"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"7E13B2AE4B58CFB5"
+				"0C55E456D5A724ED"
+				"2F9335FA3F1AE87A"
+			]
+			id: "309B85ED54814944"
+			tasks: [{
+				id: "335E59BFD3594121"
+				item: "gtceu:refractory_heat_clay_dust"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -10.0d
+		}
+		{
+			id: "7E13B2AE4B58CFB5"
+			tasks: [{
+				id: "4014401B4B60D5B8"
+				item: "gtceu:fireclay_dust"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -11.0d
+		}
+		{
+			id: "0C55E456D5A724ED"
+			tasks: [{
+				id: "05AEABBD63AB63E3"
+				item: "gtceu:mica_dust"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -11.0d
+		}
+		{
+			id: "2F9335FA3F1AE87A"
+			tasks: [{
+				id: "664D995BCD22EA93"
+				item: "gtceu:magnesia_dust"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -10.0d
+		}
+		{
+			dependencies: [
+				"772AA9EB3C96D758"
+				"27C34074704FFB5B"
+				"6C9CBCF4C1B1495E"
+			]
+			id: "3149BE5A8D986443"
+			size: 1.0d
+			tasks: [{
+				id: "717975F911885AA4"
+				item: "gtceu:potin_ingot"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"6C9CBCF4C1B1495E"
+				"1152148CB39D8A2B"
+				"772AA9EB3C96D758"
+			]
+			hide_dependent_lines: true
+			id: "291A793E984F63CC"
+			size: 1.0d
+			tasks: [{
+				id: "0BA5A0516B26ED4F"
+				item: "gtceu:red_alloy_ingot"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1645E2B5BEFA80A3"]
+			id: "772AA9EB3C96D758"
+			tasks: [{
+				id: "5788AADAA42F23E7"
+				item: "gtceu:steam_liquifier"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["301FF7F900A30DC7"]
+			hide_dependency_lines: true
+			id: "0EB7B1893BDE32A3"
+			size: 1.0d
+			tasks: [{
+				id: "074734D6F4DC9465"
+				item: "modularrouters:modular_router"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["301FF7F900A30DC7"]
+			id: "39E9FEE7A5F2BD5B"
+			tasks: [{
+				id: "4218C5698080ABB9"
+				item: "gtceu:steam_alloyer"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"3A3BD0ECA7FC8D38"
+				"291A793E984F63CC"
+			]
+			description: [""]
+			hide_dependent_lines: true
+			id: "6DE87A8D59525AF8"
+			size: 1.0d
+			tasks: [{
+				id: "6363D1A6B51733E1"
+				item: "gtceu:ulv_machine_hull"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"6DE87A8D59525AF8"
+				"19EFB33C0B250C49"
+			]
+			id: "105C5A7E95B3E6D4"
+			size: 1.0d
+			tasks: [{
+				id: "6B3183CCF11947F9"
+				item: "gtceu:ulv_stirling_generator"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"6DE87A8D59525AF8"
+				"19EFB33C0B250C49"
+				"564F7A288EB2721A"
+			]
+			id: "6D3BDC88ECCD072F"
+			size: 1.0d
+			tasks: [{
+				id: "0F172FC1CEF90195"
+				item: "gtceu:ulv_mixer"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3554A7293C94B319"
+				"3149BE5A8D986443"
+				"291A793E984F63CC"
+			]
+			id: "564F7A288EB2721A"
+			size: 1.0d
+			tasks: [{
+				id: "38BC4EA451C41CE0"
+				item: "gtceu:ulv_electric_motor"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["564F7A288EB2721A"]
+			id: "5C764F939DCEA2B4"
+			size: 1.0d
+			tasks: [{
+				id: "435E57CA9311CA45"
+				item: "gtceu:ulv_conveyor_module"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5D39A0547339C7E5"]
+			id: "3554A7293C94B319"
+			size: 1.0d
+			tasks: [{
+				id: "576CAE1BCF2A5FA5"
+				item: "gtceu:magnetic_iron_rod"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6994BA308DC55ED2"]
+			id: "5D444419C0FB9603"
+			size: 1.0d
+			tasks: [{
+				id: "24BACDDAA9779EFF"
+				item: "exnihilosequentia:porcelain_clay"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["5D444419C0FB9603"]
+			id: "6D8C2361716CEFCF"
+			size: 1.0d
+			tasks: [{
+				id: "5566CE253BABFAE0"
+				item: "kubejs:unfired_raw_ceramic_casting_mold"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"19A0099F62CB5FF1"
+				"6D8C2361716CEFCF"
+			]
+			hide_dependent_lines: true
+			id: "6C9CBCF4C1B1495E"
+			size: 1.0d
+			tasks: [
+				{
+					id: "51E98CF2C7C224AC"
+					item: "kubejs:ingot_ceramic_casting_mold"
+					type: "item"
+				}
+				{
+					id: "03F73614F58BE5A3"
+					item: "kubejs:ball_ceramic_casting_mold"
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			id: "5D39A0547339C7E5"
+			tasks: [{
+				id: "0011FCCDD32C5A86"
+				title: "polarizer multi"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: -8.5d
+		}
+		{
+			id: "74BB91295B6B22F0"
+			tasks: [{
+				id: "259394670EDA9168"
+				title: "ordered assembly"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -8.5d
 		}
 	]
 	title: "Wait... this isn't 4x"

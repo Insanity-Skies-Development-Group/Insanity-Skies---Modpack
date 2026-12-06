@@ -6,7 +6,14 @@
 	icon: "gtceu:primitive_slurry_strainer"
 	id: "4495DEF6E49D4B60"
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [{
+		id: "179E557F5CF46060"
+		linked_quest: "31637A21B6367F1C"
+		shape: "gear"
+		size: 1.5d
+		x: -0.5d
+		y: 2.0d
+	}]
 	quests: [
 		{
 			dependencies: ["4FB884D70D321D54"]
@@ -517,8 +524,8 @@
 				item: "gtceu:gallium_dust"
 				type: "item"
 			}]
-			x: -4.5d
-			y: 5.0d
+			x: -4.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["07D8CD67ECAE6927"]
@@ -528,8 +535,8 @@
 				item: "gtceu:zinc_dust"
 				type: "item"
 			}]
-			x: -6.0d
-			y: 3.5d
+			x: -5.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["5901B30CEC19C51E"]
@@ -539,7 +546,7 @@
 				item: "gtceu:magnesia_dust"
 				type: "item"
 			}]
-			x: -7.0d
+			x: -6.5d
 			y: 0.5d
 		}
 		{
@@ -550,7 +557,7 @@
 				item: "gtceu:obsidian_dust"
 				type: "item"
 			}]
-			x: -7.0d
+			x: -6.5d
 			y: -1.5d
 		}
 		{
@@ -561,8 +568,8 @@
 				item: "gtceu:lead_dust"
 				type: "item"
 			}]
-			x: -6.0d
-			y: -4.5d
+			x: -5.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["2843EC03DCA3043E"]
@@ -572,8 +579,8 @@
 				item: "gtceu:malachite_dust"
 				type: "item"
 			}]
-			x: -4.5d
-			y: -6.0d
+			x: -4.0d
+			y: -5.5d
 		}
 		{
 			dependencies: ["29BD042046948D5A"]
@@ -584,7 +591,7 @@
 				type: "item"
 			}]
 			x: -1.5d
-			y: -7.0d
+			y: -6.5d
 		}
 		{
 			dependencies: ["29BD042046948D5A"]
@@ -595,7 +602,7 @@
 				type: "item"
 			}]
 			x: 0.5d
-			y: -7.0d
+			y: -6.5d
 		}
 		{
 			dependencies: ["4AB75909E9A204F2"]
@@ -605,8 +612,8 @@
 				item: "gtceu:gold_dust"
 				type: "item"
 			}]
-			x: 3.5d
-			y: -6.0d
+			x: 3.0d
+			y: -5.5d
 		}
 		{
 			dependencies: ["4AB75909E9A204F2"]
@@ -616,8 +623,8 @@
 				item: "gtceu:electrum_dust"
 				type: "item"
 			}]
-			x: 5.0d
-			y: -4.5d
+			x: 4.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["22718010CCBF3465"]
@@ -627,7 +634,7 @@
 				item: "gtceu:potassium_feldspar_dust"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 5.5d
 			y: -1.5d
 		}
 		{
@@ -638,7 +645,7 @@
 				item: "gtceu:quartz_sand_dust"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 5.5d
 			y: 0.5d
 		}
 		{
@@ -649,8 +656,8 @@
 				item: "minecraft:redstone"
 				type: "item"
 			}]
-			x: 5.0d
-			y: 3.5d
+			x: 4.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["5754BB4F28E1CFE7"]
@@ -660,8 +667,8 @@
 				item: "gtceu:iron_dust"
 				type: "item"
 			}]
-			x: 3.5d
-			y: 5.0d
+			x: 3.0d
+			y: 4.5d
 		}
 	]
 	title: "Slurrying"

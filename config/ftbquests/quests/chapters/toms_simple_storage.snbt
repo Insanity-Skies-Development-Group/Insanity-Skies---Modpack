@@ -9,7 +9,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["0DAFCB5AF948547D"]
+			dependencies: ["4AAF919793BA49F1"]
 			description: ["This block connects all adjacent inventories into one, acting as a proxy for all."]
 			hide_until_deps_complete: true
 			icon: "toms_storage:ts.inventory_connector"

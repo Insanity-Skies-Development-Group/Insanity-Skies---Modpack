@@ -17,7 +17,7 @@ ServerEvents.recipes((event) => {
         .itemInputs('1x #minecraft:logs_that_burn')
         .itemOutputs('1x minecraft:charcoal')
         .outputFluids('gtceu:creosote 100')
-        .duration(600);
+        .duration(480);
 
     //mega
     event.recipes.gtceu
@@ -25,13 +25,13 @@ ServerEvents.recipes((event) => {
         .itemInputs('16x #minecraft:logs_that_burn')
         .itemOutputs('16x minecraft:charcoal')
         .outputFluids('gtceu:creosote 1000')
-        .duration(9 * 600);
+        .duration(9 * 480);
 
     event.recipes.gtceu
         .mega_coke_oven(id('charcoal_enrichment'))
         .itemInputs('16x #minecraft:coals')
         .itemOutputs('16x gtceu:coke_gem')
         .outputFluids('gtceu:coal_tar 100')
-        .duration(9 * 800);
+        .duration(9 * 720);
 
 })

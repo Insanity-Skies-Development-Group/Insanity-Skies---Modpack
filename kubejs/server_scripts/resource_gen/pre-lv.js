@@ -1,74 +1,74 @@
 
-// // Crafting Recipes
+// Crafting Recipes
 
-// ServerEvents.recipes((event) => {
-//     const id = global.id;
-//     event
-//         .shaped(Item.of('minecraft:flint'), [
-//             'SS', 
-//             'SS'
-//         ], {
-//             S: 'kubejs:flint_shard',
-//         })
-//         .id('insanity_skies:shaped/flint');
+ServerEvents.recipes((event) => {
+    const id = global.id;
+    event
+        .shaped(Item.of('minecraft:flint'), [
+            'SS', 
+            'SS'
+        ], {
+            S: 'kubejs:flint_shard',
+        })
+        .id('insanity_skies:shaped/flint');
 
-//     event.remove({ id: 'minecraft:coarse_dirt' });
-//     event
-//         .shaped(Item.of('minecraft:coarse_dirt', 2), [
-//             'DF', 
-//             'FD'
-//         ], {
-//             F: 'minecraft:flint',
-//             D: 'minecraft:dirt',
-//         })
-//         .id('insanity_skies:shaped/coarse_dirt');
+    event.remove({ id: 'minecraft:coarse_dirt' });
+    event
+        .shaped(Item.of('minecraft:coarse_dirt', 2), [
+            'DF', 
+            'FD'
+        ], {
+            F: 'minecraft:flint',
+            D: 'minecraft:dirt',
+        })
+        .id('insanity_skies:shaped/coarse_dirt');
 
-//     event.recipes.create
-//         .mixing('2x minecraft:rooted_dirt', ['2x minecraft:dirt', '1x minecraft:mangrove_roots'])
-//         .id('insanity_skies:create_mixer/rooted_dirt');
+    event.recipes.create
+        .mixing('2x minecraft:rooted_dirt', ['2x minecraft:dirt', '1x minecraft:mangrove_roots'])
+        .id('insanity_skies:create_mixer/rooted_dirt');
         
-//     event.recipes.gtceu
-//         .mixer(id('rooted_dirt_hm'))
-//         .itemInputs('minecraft:dirt', 'minecraft:mangrove_roots')
-//         .itemOutputs('2x minecraft:rooted_dirt')
-//         .duration(100)
-//         .EUt(4);
+    event.recipes.gtceu
+        .mixer(id('rooted_dirt_hm'))
+        .itemInputs('minecraft:dirt', 'minecraft:mangrove_roots')
+        .itemOutputs('2x minecraft:rooted_dirt')
+        .duration(100)
+        .EUt(4);
 
-//     event.recipes.create
-//         .mixing('3x minecraft:coarse_dirt', ['3x minecraft:dirt', '2x minecraft:flint'])
-//         .id('insanity_skies:create_mixer/coarse_dirt_flint');
+    event.recipes.create
+        .mixing('3x minecraft:coarse_dirt', ['3x minecraft:dirt', '2x minecraft:flint'])
+        .id('insanity_skies:create_mixer/coarse_dirt_flint');
 
-//     const stones = [
-//         'andesite',
-//         'basalt',
-//         'blackstone',
-//         'deepslate',
-//         'diorite',
-//         'granite',
-//         'tuff',
-//         'calcite',
-//         'dripstone',
-//     ];
+    const stones = [
+        'andesite',
+        'basalt',
+        'blackstone',
+        'deepslate',
+        'diorite',
+        'granite',
+        'tuff',
+        'calcite',
+        'dripstone',
+    ];
 
-//     stones.forEach((stone) => {
-//         event
-//             .shaped(Item.of(`exnihilosequentia:crushed_${stone}`), [
-//                 'PP', 
-//                 'PP'
-//             ], {
-//                 P: `exnihilosequentia:${stone}_pebble`,
-//             })
-//             .id(`insanity_skies:shaped/crushed${stone}`);
-//     });
+    stones.forEach((stone) => {
+        event
+            .shaped(Item.of(`exnihilosequentia:crushed_${stone}`), [
+                'PP', 
+                'PP'
+            ], {
+                P: `exnihilosequentia:${stone}_pebble`,
+            })
+            .id(`insanity_skies:shaped/crushed${stone}`);
+    });
 
-//     event
-//         .shaped(Item.of('minecraft:cobblestone'), [
-//             'PP', 
-//             'PP'
-//         ], {
-//             P: 'exnihilosequentia:stone_pebble',
-//         })
-//         .id('insanity_skies:shaped/cobblestone');
+    event
+        .shaped(Item.of('minecraft:cobblestone'), [
+            'PP', 
+            'PP'
+        ], {
+            P: 'exnihilosequentia:stone_pebble',
+        })
+        .id('insanity_skies:shaped/cobblestone');
 
 //     event.recipes.gtceu
 //         .stone_barrel(id('stone_pebble'))
@@ -162,4 +162,4 @@
 //     //     .itemOutputs('gtceu:industrial_pump')
 //     //     .duration(800)
 //     //     .EUt(8);
-// });
+});

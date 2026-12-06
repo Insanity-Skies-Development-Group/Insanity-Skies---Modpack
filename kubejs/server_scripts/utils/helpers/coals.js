@@ -16,21 +16,21 @@ global.CoalTypes = {
         material: 'poor_coals',
         defaultUseQuantity: 3,
         durationModifier: 1.6,
-        blockVarient: '',
+        blockVariant: '',
         ashType: 'ash'
     },
     standard: {
         material: 'coals',
         defaultUseQuantity: 2,
         durationModifier: 1.0,
-        blockVarient: 'coal_blocks',
+        blockVariant: 'coal_blocks',
         ashType: 'ash'
     },
     rich: {
         material: 'rich_coals',
         defaultUseQuantity: 1,
         durationModifier: 0.6,
-        blockVarient: 'rich_coal_blocks',
+        blockVariant: 'rich_coal_blocks',
         ashType: 'dark_ash'
     }
 };

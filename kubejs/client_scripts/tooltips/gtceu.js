@@ -28,6 +28,15 @@ ItemEvents.tooltip((event) => {
         text.add(2, Text.translate('block.gtceu.ulv_fluid_input.tooltip.2'));
     });
 
+    event.addAdvanced('gtceu:ulv_fluid_output', (item, advanced, text) => {
+        text.add(1, Text.translate('block.gtceu.ulv_fluid_output.tooltip.1'));
+        text.add(2, Text.translate('block.gtceu.ulv_fluid_output.tooltip.2'));
+    });
+
+    event.addAdvanced('gtceu:ulv_auto_scavenger', (item, advanced, text) => {
+        text.add(1, Text.translate('block.gtceu.ulv_auto_scavenger.tooltip.1'));
+    });
+
     event.addAdvanced('gtceu:uhv_stabilization_module', (item, advanced, text) => {
         text.add(1, Text.of('Multiblock Sharing §4Disabled'));
         text.add(2, Text.of('Makes your Multiblocks extremely stable for mass assembly!'));

@@ -2,20 +2,34 @@ ServerEvents.recipes((event) => {
     const id = global.id;
 
     event
-        .shaped('gtceu:primitive_pump', [
-            'TNT', 
-            'SVR', 
-            'CLC'
+        .shaped('gtceu:large_crucible', [
+            'TVT', 
+            'SLR', 
+            'TPT'
         ], {
-            N: 'gtceu:wood_normal_fluid_pipe',
             R: 'gtceu:iron_rotor',
             T: 'gtceu:treated_wood_planks',
             L: 'gtceu:wood_large_fluid_pipe',
-            C: 'minecraft:cobblestone_slab',
             S: 'gtceu:iron_screw',
             V: 'kubejs:fluid_contraption',
+            P: 'gtceu:copper_plate'
         })
-        .id('insanity_skies:mechanical_crafting/primitive_pump');
+        .id('insanity_skies:shaped/large_crucible');
+
+    event
+        .shaped('gtceu:large_pump', [
+            'TVT', 
+            'SLR', 
+            'TPT'
+        ], {
+            R: 'gtceu:iron_rotor',
+            T: 'gtceu:pump_deck',
+            L: 'gtceu:wood_large_fluid_pipe',
+            S: 'gtceu:iron_screw',
+            V: 'kubejs:fluid_contraption',
+            P: 'gtceu:copper_plate'
+        })
+        .id('insanity_skies:shaped/large_pump');
 
     event.remove({ id: /gtceu:.*glass.*_dust_flint.*/ });
     event.recipes.create
@@ -41,7 +55,7 @@ ServerEvents.recipes((event) => {
     //     .EUt(6);
 
     event.recipes.create
-        .mixing('1x gtceu:coke_clay_dust', ['2x gtceu:quartz_sand_dust', '2x gtceu:clay_dust'])
+        .mixing('1x gtceu:coke_clay_dust', ['1x gtceu:quartz_sand_dust', '1x gtceu:clay_dust'])
         .id('insanity_skies:create_mixer/coke_clay_dust');
 
     // event.recipes.gtceu
@@ -51,9 +65,11 @@ ServerEvents.recipes((event) => {
     //     .duration(168)
     //     .EUt(30);
 
-    event.recipes.create.milling(['gtceu:charcoal_dust'], 'minecraft:charcoal');
-    event.recipes.create.milling(['minecraft:sand'], 'minecraft:gravel');
-    event.recipes.create.milling(['exnihilosequentia:dust'], 'minecraft:sand');
+    event.recipes.create.milling(['gtceu:charcoal_dust'], 'minecraft:charcoal').id('insanity_skies:milling/charcoal');
+    event.recipes.create.milling(['minecraft:sand'], 'minecraft:gravel').id('insanity_skies:milling/sand');
+    event.recipes.create.milling(['exnihilosequentia:dust'], 'minecraft:sand').id('insanity_skies:milling/dust');
+
+    event.recipes.create.crushing(['minecraft:sand'], 'minecraft:gravel').id('insanity_skies:crushing/sand');
 
     event.recipes.create
         .compacting(Fluid.of('gtceu:latex', 32), `10x minecraft:jungle_log`)
@@ -131,7 +147,7 @@ ServerEvents.recipes((event) => {
     event
         .shaped('gtceu:primitive_ore_factory', [
             'BPB', 
-            'SGS', 
+            'GSG', 
             'BFB'
         ], {
             G: 'gtceu:bronze_gear',
@@ -146,42 +162,22 @@ ServerEvents.recipes((event) => {
     event.remove({ id: 'gtceu:smelting/smelt_dust_brass_to_ingot' });
 
     event.recipes.create
-        .mixing('2x gtceu:brass_dust', ['1x gtceu:zinc_dust', '3x gtceu:copper_dust'])
+        .mixing('3x gtceu:brass_dust', ['1x gtceu:zinc_dust', '3x gtceu:copper_dust'])
         .heatRequirement('lowheated')
         .id('insanity_skies:create_mixer/brass_dust');
 
     event.recipes.create
-        .mixing('2x gtceu:bronze_dust', ['1x gtceu:tin_dust', '3x gtceu:copper_dust'])
+        .mixing('3x gtceu:bronze_dust', ['1x gtceu:tin_dust', '3x gtceu:copper_dust'])
         .heatRequirement('lowheated')
         .id('insanity_skies:create_mixer/bronze_dust');
 
     event.recipes.create
-        .mixing(Fluid.of('gtceu:brass', 576), ['1x gtceu:zinc_ingot', '3x minecraft:copper_ingot'])
-        .heatRequirement('superheated')
-        .id('insanity_skies:create_mixer/liquid_brass');
-
-    event.recipes.create
-        .mixing(Fluid.of('gtceu:bronze', 576), ['1x gtceu:tin_ingot', '3x minecraft:copper_ingot'])
-        .heatRequirement('superheated')
-        .id('insanity_skies:create_mixer/liquid_bronze');
-
-    event.recipes.create
-        .compacting(`1x gtceu:brass_ingot`, Fluid.of('gtceu:brass', 192))
-        .id('insanity_skies:compacting/brass_ingot');
-
-    event.recipes.create
-        .compacting(`1x gtceu:bronze_ingot`, Fluid.of('gtceu:bronze', 192))
-        .id('insanity_skies:compacting/bronze_ingot');
-
-    event.recipes.create
         .mechanical_crafting('exnihilosequentia:flint_mesh',[
-            'RS   SR',
-            'SFSFSFS', 
-            ' SRSRS ', 
-            ' FSFSF ', 
-            ' SRSRS ', 
-            'SFSFSFS',
-            'RS   SR '
+            'FSFSF', 
+            'SRSRS', 
+            'FSFSF', 
+            'SRSRS', 
+            'FSFSF',
         ],{
             F: 'minecraft:flint',
             R: 'gtceu:tin_ring',
@@ -326,22 +322,18 @@ ServerEvents.recipes((event) => {
         })
         .id('insanity_skies:shaped/ulv_auto_scavenger');
 
-    event.recipes.create
-        .mechanical_crafting('gtceu:ulv_advanced_composter', [
-            'PRP', 
-            'PGP', 
-            'ISI'
-        ], {
-            P: 'gtceu:treated_wood_slab',
-            G: 'minecraft:glass',
-            R: 'gtceu:iron_gear',
-            I: 'gtceu:iron_plate',
-            S: 'create:precision_mechanism',
-        })
-        .id('insanity_skies:mechanical_crafting/ulv_advanced_composter');
+    // event.recipes.create
+    //     .mechanical_crafting('gtceu:ulv_advanced_composter', [
+    //         'PRP', 
+    //         'PGP', 
+    //         'ISI'
+    //     ], {
+    //         P: 'gtceu:treated_wood_slab',
+    //         G: 'minecraft:glass',
+    //         R: 'gtceu:iron_gear',
+    //         I: 'gtceu:iron_plate',
+    //         S: 'create:precision_mechanism',
+    //     })
+    //     .id('insanity_skies:mechanical_crafting/ulv_advanced_composter');
 
-    event.recipes.create
-        .mixing('8x minecraft:tuff', ['8x minecraft:gravel', Fluid.of('minecraft:lava', 10)])
-        .heatRequirement('superheated')
-        .id('insanity_skies:create_mixer/tuff');
 });

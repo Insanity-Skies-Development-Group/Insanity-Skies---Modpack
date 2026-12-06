@@ -9,7 +9,6 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["7881FEFBD52C8408"]
 			description: ["Create's Storage and Autocrafting System."]
 			hide_until_deps_complete: true
 			icon: "create:stock_ticker"
@@ -65,7 +64,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "1079EC567887A7C6"
-				title: "Basic Autocrafting"
+				title: "Autocrafting"
 				type: "checkmark"
 			}]
 			x: 0.0d
@@ -73,19 +72,6 @@
 		}
 		{
 			dependencies: ["4155BBBAD6D1BBD7"]
-			icon: "extra_gauges:passive_gauge"
-			id: "5C59E1B1F75EEF08"
-			size: 1.5d
-			tasks: [{
-				id: "06C94CD596CEA861"
-				title: "Advanced Autocrafting"
-				type: "checkmark"
-			}]
-			x: 3.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["5C59E1B1F75EEF08"]
 			description: ["The Smart Crafter is a better Mechanical Crafter, a single block that stores up to 9 set recipes and crafts them automatically. When Keep Mode is enabled ingredient slots always keep at least one item. Set each recipe's output to Ext (all products go to output slots), Secondary Int (byproducts go to ingredients) (Usefull for recipies with GT tools), or Int (all products go to output slots)."]
 			id: "33BC0BD5C3AB449F"
 			tasks: [{
@@ -93,11 +79,11 @@
 				item: "smartcrafter:smart_crafter"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 1.5d
+			x: 1.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["5C59E1B1F75EEF08"]
+			dependencies: ["4155BBBAD6D1BBD7"]
 			description: [
 				"A Repackager collects incoming packages in an adjacent inventory and merges them into one package once the full order has arrived. The Unpackager unpacks item and fluid packages back into their contents after they've been combined. "
 				""
@@ -117,7 +103,7 @@
 				}
 			]
 			title: "Re-Packaging"
-			x: 2.0d
+			x: 1.0d
 			y: 1.0d
 		}
 		{
@@ -191,18 +177,6 @@
 			title: "Factory Gauges"
 			x: 1.0d
 			y: -1.0d
-		}
-		{
-			dependencies: ["5C59E1B1F75EEF08"]
-			description: ["Functionally the same as a standard Factory Gauge, but instead of requesting a manually set amount, it pulls from other gauges further down the line to determine how much it needs to request."]
-			id: "586A4AB484AC4E9B"
-			tasks: [{
-				id: "3846FBA34FE9360E"
-				item: "extra_gauges:passive_gauge"
-				type: "item"
-			}]
-			x: 4.0d
-			y: 1.0d
 		}
 		{
 			dependencies: ["18BAF1CF134CAC95"]

@@ -6,17 +6,13 @@
 	icon: "kubejs:meshblock"
 	id: "01DD4F680D16D692"
 	order_index: 0
-	quest_links: [{
-		id: "623AADC3C3D72C81"
-		linked_quest: "1E9A3E0369CE7901"
-		shape: "gear"
-		size: 1.5d
-		x: -0.5d
-		y: -2.0d
-	}]
+	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["1E9A3E0369CE7901"]
+			dependencies: [
+				"1E9A3E0369CE7901"
+				"1510029401AA1DB3"
+			]
 			id: "6463F5471CC19EFA"
 			tasks: [{
 				id: "2EAED2B3E496DD54"
@@ -27,7 +23,10 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["1E9A3E0369CE7901"]
+			dependencies: [
+				"1E9A3E0369CE7901"
+				"1510029401AA1DB3"
+			]
 			id: "12AB9F18A8154B66"
 			tasks: [{
 				id: "4F31C714694B162A"
@@ -38,14 +37,17 @@
 			y: -3.5d
 		}
 		{
-			dependencies: ["1E9A3E0369CE7901"]
+			dependencies: [
+				"1E9A3E0369CE7901"
+				"1510029401AA1DB3"
+			]
 			id: "19DD7D62BD41AF7A"
 			tasks: [{
 				id: "4E97ECF2BBA4C8E4"
 				item: "exnihilosequentia:dust"
 				type: "item"
 			}]
-			x: 0.5d
+			x: 1.0d
 			y: -3.5d
 		}
 		{
@@ -56,7 +58,7 @@
 				item: "minecraft:quartz"
 				type: "item"
 			}]
-			x: 0.5d
+			x: 1.0d
 			y: -5.0d
 		}
 		{
@@ -67,7 +69,7 @@
 				item: "gtceu:quartzite_gem"
 				type: "item"
 			}]
-			x: 2.0d
+			x: 2.5d
 			y: -3.5d
 		}
 		{
@@ -436,6 +438,27 @@
 			]
 			x: -2.5d
 			y: -1.0d
+		}
+		{
+			dependencies: ["1E9A3E0369CE7901"]
+			id: "1510029401AA1DB3"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "763D261E9BD46E41"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "exnihilosequentia:sieves"
+					}
+				}
+				title: "Any #exnihilosequentia:sieves"
+				type: "item"
+			}]
+			title: "Sifty with it"
+			x: -0.5d
+			y: -2.0d
 		}
 	]
 	title: "Sieving"

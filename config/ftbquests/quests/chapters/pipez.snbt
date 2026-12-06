@@ -10,7 +10,6 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["495EC5EA240159A9"]
 			hide_until_deps_complete: true
 			id: "6D05E6DC441E77C2"
 			size: 2.0d

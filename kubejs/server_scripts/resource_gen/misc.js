@@ -1,5 +1,13 @@
-// ServerEvents.recipes((event) => {
-//     const id = global.id;
+ServerEvents.recipes((event) => {
+    const id = global.id;
+
+    event.recipes.gtceu
+        .large_pump(id('basic_production'))
+        .notConsumable('minecraft:water_bucket')
+        .perTick(true)
+        .outputFluids(`minecraft:water 5`)
+        .perTick(false)
+        .duration(1200);
 
 //     event.remove({ id: 'gtceu:centrifuge/lava_separation' });
 //     event.recipes.gtceu
@@ -56,4 +64,4 @@
 //             .heatRequirement('superheated')
 //             .id(`insanity_skies:create_mixer/${stoneType}`);
 //     });
-// });
+});

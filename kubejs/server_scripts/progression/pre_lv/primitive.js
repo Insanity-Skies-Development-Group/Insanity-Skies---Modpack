@@ -118,15 +118,15 @@ ServerEvents.recipes((event) => {
 
     event
         .shaped(Item.of('kubejs:basic_scavenging_rod'), [
-            'SPP', 
-            'RLP', 
-            'TRS'
+            ' PP', 
+            'SLP', 
+            'TSM'
         ], {
             S: '#forge:string',
             P: 'minecraft:iron_nugget',
             T: 'gtceu:long_wood_rod',
-            R: 'gtceu:sticky_resin',
             L: 'gtceu:wood_plate',
+            M: '#forge:tools/mallets'
         })
         .id('insanity_skies:shaped/basic_scavenging_rod');
 
@@ -261,7 +261,7 @@ ServerEvents.recipes((event) => {
             .id(`insanity_skies:shaped/${log}_1_alt`);
     });
 
-    // event.remove({ output: `minecraft:crafting_table` });
+    event.remove({ output: `minecraft:crafting_table` });
     // event.recipes.gtceu.assembler('crafting_table')
     //     .itemInputs('#minecraft:logs','kubejs:canvas')
     //     .itemOutputs('minecraft:crafting_table')
@@ -279,7 +279,8 @@ ServerEvents.recipes((event) => {
             H: '#forge:tools/hammers',
             S: '#forge:tools/saws',
             A: '#minecraft:axes'
-        });
+        })
+        .id(`insanity_skies:shaped/crafting_table`);
 
     event.remove({ output: 'gtceu:matchbox' });
     event.remove({ output: 'gtceu:matches' });
@@ -559,15 +560,13 @@ ServerEvents.recipes((event) => {
 
     event
         .shaped(Item.of('minecraft:composter'), [
-            'PMP', 
-            'PRP', 
-            'WSW'
+            'F F', 
+            'FDF', 
+            'PPP'
         ], {
             P: 'gtceu:wood_plate',
-            M: '#forge:tools/mallets',
-            R: 'gtceu:sticky_resin',
-            W: 'gtceu:wood_screw',
-            S: '#minecraft:wooden_slabs',
+            D: 'minecraft:dirt',
+            F: '#minecraft:wooden_fences'
         })
         .id('insanity_skies:shaped/composter');
 

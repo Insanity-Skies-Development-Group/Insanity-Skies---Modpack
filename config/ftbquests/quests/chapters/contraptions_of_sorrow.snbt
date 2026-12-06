@@ -10,7 +10,8 @@
 		id: "14CE04831D5EFED0"
 		linked_quest: "1472BFF306FEA342"
 		shape: "circle"
-		x: -20.0d
+		size: 1.25d
+		x: -25.5d
 		y: -9.0d
 	}]
 	quests: [
@@ -23,7 +24,7 @@
 				item: "create:andesite_casing"
 				type: "item"
 			}]
-			x: -20.0d
+			x: -25.5d
 			y: -7.0d
 		}
 		{
@@ -37,8 +38,8 @@
 				type: "item"
 			}]
 			title: "Pressing"
-			x: -18.0d
-			y: -9.0d
+			x: -23.5d
+			y: -7.0d
 		}
 		{
 			dependencies: [
@@ -61,8 +62,8 @@
 				}
 			]
 			title: "Coke Clay"
-			x: -12.0d
-			y: -5.0d
+			x: -17.5d
+			y: -7.0d
 		}
 		{
 			dependencies: [
@@ -85,8 +86,8 @@
 					type: "item"
 				}
 			]
-			x: -12.0d
-			y: -7.0d
+			x: -17.5d
+			y: -5.0d
 		}
 		{
 			dependencies: [
@@ -102,8 +103,8 @@
 				item: "create:mechanical_saw"
 				type: "item"
 			}]
-			x: -18.0d
-			y: -7.0d
+			x: -23.5d
+			y: -5.0d
 		}
 		{
 			dependencies: [
@@ -124,8 +125,8 @@
 					type: "item"
 				}
 			]
-			x: -10.0d
-			y: -5.0d
+			x: -15.5d
+			y: -7.0d
 		}
 		{
 			dependencies: [
@@ -139,8 +140,8 @@
 				item: "gtceu:coke_oven"
 				type: "item"
 			}]
-			x: -10.0d
-			y: -3.0d
+			x: -15.5d
+			y: -9.0d
 		}
 		{
 			dependencies: ["1472BFF306FEA342"]
@@ -152,30 +153,8 @@
 				type: "item"
 			}]
 			title: "First SU"
-			x: -18.0d
+			x: -25.5d
 			y: -11.0d
-		}
-		{
-			dependencies: ["61D6A36F7BCAC6E1"]
-			description: [""]
-			id: "73E5BE92A7CF6543"
-			optional: true
-			size: 1.0d
-			tasks: [
-				{
-					id: "5B212FF38F4036E6"
-					item: "create:windmill_bearing"
-					type: "item"
-				}
-				{
-					id: "61D29D9FA79A8370"
-					item: "create:white_sail"
-					type: "item"
-				}
-			]
-			title: "Wind"
-			x: -20.0d
-			y: -13.0d
 		}
 		{
 			dependencies: ["170A319B916F4789"]
@@ -193,13 +172,13 @@
 					type: "item"
 				}
 			]
-			x: -14.0d
+			x: -19.5d
 			y: -7.0d
 		}
 		{
 			dependencies: ["224916FFC857C099"]
 			id: "714CA5ED83124FE1"
-			shape: "gear"
+			shape: "hexagon"
 			size: 1.0d
 			tasks: [{
 				id: "00E741BFE38E92DB"
@@ -207,11 +186,14 @@
 				type: "item"
 			}]
 			title: "Bulk Processing"
-			x: -14.0d
+			x: -19.5d
 			y: -11.0d
 		}
 		{
-			dependencies: ["714CA5ED83124FE1"]
+			dependencies: [
+				"714CA5ED83124FE1"
+				"5819AF3E6CCDB826"
+			]
 			description: [
 				"With a 256RPM fan directly on a burner you can make it &3Super&r-&6Heated&r"
 				""
@@ -231,20 +213,20 @@
 				type: "checkmark"
 			}]
 			title: "Super Heated Burners"
-			x: -12.0d
+			x: -19.5d
 			y: -13.0d
 		}
 		{
 			dependencies: ["65DA1BDA4D9A9B56"]
 			id: "684AACAB2A933227"
 			shape: "gear"
-			size: 1.0d
+			size: 1.25d
 			tasks: [{
 				id: "501C893C1492CD26"
 				item: "minecraft:lava_bucket"
 				type: "item"
 			}]
-			x: -14.0d
+			x: -21.5d
 			y: -13.0d
 		}
 		{
@@ -256,8 +238,8 @@
 				item: "create:brass_casing"
 				type: "item"
 			}]
-			x: -6.0d
-			y: -5.0d
+			x: -9.5d
+			y: -7.0d
 		}
 		{
 			dependencies: ["7B62327719D06A93"]
@@ -268,14 +250,11 @@
 				item: "create:deployer"
 				type: "item"
 			}]
-			x: -12.0d
+			x: -17.5d
 			y: -9.0d
 		}
 		{
-			dependencies: [
-				"224916FFC857C099"
-				"311B111EA277454D"
-			]
+			dependencies: ["311B111EA277454D"]
 			id: "1E818A6929B6C982"
 			size: 1.0d
 			tasks: [{
@@ -283,14 +262,15 @@
 				item: "create:copper_casing"
 				type: "item"
 			}]
-			x: -10.0d
-			y: -9.0d
+			x: -13.5d
+			y: -11.0d
 		}
 		{
 			dependencies: [
 				"19A0099F62CB5FF1"
 				"6994BA308DC55ED2"
 			]
+			hide_dependent_lines: true
 			id: "4002DDFC6025B01D"
 			size: 1.0d
 			tasks: [
@@ -305,13 +285,12 @@
 					type: "item"
 				}
 			]
-			x: -14.0d
+			x: -19.5d
 			y: -5.0d
 		}
 		{
 			dependencies: ["5819AF3E6CCDB826"]
 			dependency_requirement: "one_completed"
-			hide_dependency_lines: true
 			icon: "gtceu:latex_bucket"
 			id: "6A9AED442BB9370C"
 			size: 1.0d
@@ -327,8 +306,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -12.0d
-			y: -15.0d
+			x: -15.5d
+			y: -13.0d
 		}
 		{
 			dependencies: ["21151CF254434CA3"]
@@ -339,23 +318,22 @@
 				item: "gtceu:rubber_plate"
 				type: "item"
 			}]
-			x: -8.0d
-			y: -11.0d
+			x: -13.5d
+			y: -13.0d
 		}
 		{
-			dependencies: [
-				"21563799A48F1915"
-				"049DA0A4C3E5EFFF"
-			]
+			dependencies: ["224916FFC857C099"]
+			hide_dependency_lines: true
 			id: "456934A9D2781CAD"
-			size: 1.0d
+			shape: "octagon"
+			size: 1.1d
 			tasks: [{
 				id: "52CDA4E0DC05CAE6"
 				item: "create:precision_mechanism"
 				type: "item"
 			}]
-			x: -6.0d
-			y: -9.0d
+			x: -7.5d
+			y: -5.0d
 		}
 		{
 			dependencies: [
@@ -370,8 +348,8 @@
 				item: "createlowheated:basic_burner"
 				type: "item"
 			}]
-			x: -16.0d
-			y: -11.0d
+			x: -17.5d
+			y: -13.0d
 		}
 		{
 			dependencies: [
@@ -395,8 +373,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -10.0d
-			y: -15.0d
+			x: -17.5d
+			y: -11.0d
 		}
 		{
 			dependencies: ["2E27CCDF1CEBFE28"]
@@ -407,8 +385,8 @@
 				item: "minecraft:soul_sand"
 				type: "item"
 			}]
-			x: 0.0d
-			y: -13.0d
+			x: -9.5d
+			y: -11.0d
 		}
 		{
 			dependencies: ["3D9B291441B63F78"]
@@ -420,8 +398,8 @@
 				item: "minecraft:blast_furnace"
 				type: "item"
 			}]
-			x: -16.0d
-			y: -9.0d
+			x: -21.5d
+			y: -11.0d
 		}
 		{
 			dependencies: ["4936CD72CB6A7C89"]
@@ -432,8 +410,8 @@
 				item: "gtceu:rubber_ingot"
 				type: "item"
 			}]
-			x: -8.0d
-			y: -13.0d
+			x: -15.5d
+			y: -11.0d
 		}
 		{
 			dependencies: ["29C78EFA4596B27E"]
@@ -484,11 +462,14 @@
 				}
 			]
 			title: "All the Trees"
-			x: 2.0d
+			x: -9.5d
 			y: -13.0d
 		}
 		{
-			dependencies: ["684FAA520167CC51"]
+			dependencies: [
+				"456934A9D2781CAD"
+				"153EBFA7C41BE761"
+			]
 			dependency_requirement: "one_completed"
 			id: "18E437A527887211"
 			size: 1.0d
@@ -497,20 +478,21 @@
 				item: "gtceu:ulv_auto_scavenger"
 				type: "item"
 			}]
-			x: -2.0d
-			y: -5.0d
+			x: -9.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["4F89E871129D842B"]
 			id: "477E9725E09A6093"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				id: "00BCF650EEC4BD3D"
 				item: "gtceu:matches"
 				type: "item"
 			}]
-			x: -16.0d
-			y: -13.0d
+			x: -17.5d
+			y: -15.0d
 		}
 		{
 			dependencies: [
@@ -518,17 +500,21 @@
 				"153EBFA7C41BE761"
 			]
 			id: "684FAA520167CC51"
-			size: 1.0d
+			shape: "gear"
+			size: 1.25d
 			tasks: [{
 				id: "5344AAAA782FE971"
 				item: "create:mechanical_crafter"
 				type: "item"
 			}]
-			x: -4.0d
+			x: -5.5d
 			y: -7.0d
 		}
 		{
-			dependencies: ["456934A9D2781CAD"]
+			dependencies: [
+				"456934A9D2781CAD"
+				"6A03D191A42F4F4C"
+			]
 			description: [""]
 			hide_dependent_lines: true
 			id: "5D7047EF3399D10B"
@@ -538,8 +524,8 @@
 				item: "gtceu:latex_plantation"
 				type: "item"
 			}]
-			x: -4.0d
-			y: -11.0d
+			x: -7.5d
+			y: -9.0d
 		}
 		{
 			dependencies: [
@@ -553,20 +539,27 @@
 				item: "gtceu:primitive_ore_factory"
 				type: "item"
 			}]
-			x: -8.0d
-			y: -7.0d
+			x: -13.5d
+			y: -5.0d
 		}
 		{
-			dependencies: ["588B000F10B0691C"]
+			dependencies: ["1B5EA867C67903E4"]
 			id: "1AD7CB6C61196D5C"
 			size: 1.0d
-			tasks: [{
-				id: "0795D2E2F3391816"
-				item: "gtceu:primitive_pump"
-				type: "item"
-			}]
-			x: -12.0d
-			y: -11.0d
+			tasks: [
+				{
+					id: "4B3EAED3B8DF978A"
+					item: "gtceu:large_crucible"
+					type: "item"
+				}
+				{
+					id: "367A9872B059AEAF"
+					item: "gtceu:large_pump"
+					type: "item"
+				}
+			]
+			x: -11.5d
+			y: -7.0d
 		}
 		{
 			dependencies: ["4F13AF131EC84DAA"]
@@ -577,8 +570,8 @@
 				item: "minecraft:charcoal"
 				type: "item"
 			}]
-			x: -8.0d
-			y: -5.0d
+			x: -13.5d
+			y: -7.0d
 		}
 		{
 			dependencies: ["4F13AF131EC84DAA"]
@@ -598,13 +591,14 @@
 					type: "checkmark"
 				}
 			]
-			x: -8.0d
-			y: -3.0d
+			x: -13.5d
+			y: -9.0d
 		}
 		{
 			dependencies: [
 				"29DBC6F4A10C5667"
 				"7A5DFB3A13F2636D"
+				"049DA0A4C3E5EFFF"
 			]
 			id: "1B5EA867C67903E4"
 			size: 1.0d
@@ -613,13 +607,14 @@
 				item: "gtceu:treated_wood_planks"
 				type: "item"
 			}]
-			x: -6.0d
-			y: -3.0d
+			x: -11.5d
+			y: -9.0d
 		}
 		{
 			dependencies: [
 				"1E818A6929B6C982"
 				"588B000F10B0691C"
+				"4002DDFC6025B01D"
 			]
 			id: "049DA0A4C3E5EFFF"
 			size: 1.0d
@@ -635,12 +630,12 @@
 					type: "item"
 				}
 			]
-			x: -8.0d
-			y: -9.0d
+			x: -11.5d
+			y: -11.0d
 		}
 		{
 			dependencies: ["049DA0A4C3E5EFFF"]
-			description: ["You can scavenge this btw, though your hands may not be the best"]
+			description: ["You can scavenge this... but your hands may not be suited."]
 			id: "6A03D191A42F4F4C"
 			rewards: [{
 				id: "5A5D888D564F463A"
@@ -653,30 +648,27 @@
 				}
 				type: "item"
 			}]
-			shape: "gear"
 			size: 1.0d
-			subtitle: "If you're playing this you'll need to do this often"
 			tasks: [{
 				id: "013F63B1644A8FC0"
 				item: "minecraft:grass_block"
 				type: "item"
 			}]
-			title: "You Can Finally Touch Grass"
-			x: -6.0d
-			y: -11.0d
+			x: -9.5d
+			y: -9.0d
 		}
 		{
 			dependencies: ["1AD7CB6C61196D5C"]
 			id: "4CAFA9D7AA135E15"
 			shape: "gear"
-			size: 1.0d
+			size: 1.25d
 			tasks: [{
 				id: "28E7ED6421178491"
 				item: "minecraft:water_bucket"
 				type: "item"
 			}]
-			x: -10.0d
-			y: -13.0d
+			x: -11.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["4C9753DCD2F54431"]
@@ -725,7 +717,7 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
+			x: -7.5d
 			y: -13.0d
 		}
 		{
@@ -737,7 +729,7 @@
 				item: "minecraft:rooted_dirt"
 				type: "item"
 			}]
-			x: -4.0d
+			x: -5.5d
 			y: -13.0d
 		}
 		{
@@ -745,11 +737,6 @@
 			id: "3ACDDC1DEF389851"
 			size: 1.0d
 			tasks: [
-				{
-					id: "79876562DF61E38E"
-					item: "kubejs:ripened_spores"
-					type: "item"
-				}
 				{
 					id: "3D43284CF3B9E1E4"
 					item: "minecraft:mangrove_propagule"
@@ -766,7 +753,7 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
+			x: -5.5d
 			y: -11.0d
 		}
 		{
@@ -778,11 +765,14 @@
 				item: "exnihilosequentia:flint_mesh"
 				type: "item"
 			}]
-			x: -2.0d
+			x: -3.5d
 			y: -9.0d
 		}
 		{
-			dependencies: ["3ACDDC1DEF389851"]
+			dependencies: [
+				"3ACDDC1DEF389851"
+				"187666B801DD7EA5"
+			]
 			id: "2E27CCDF1CEBFE28"
 			size: 1.0d
 			tasks: [{
@@ -790,7 +780,7 @@
 				item: "exnihilosequentia:witch_water_bucket"
 				type: "item"
 			}]
-			x: 0.0d
+			x: -7.5d
 			y: -11.0d
 		}
 		{
@@ -809,7 +799,7 @@
 					type: "item"
 				}
 			]
-			x: -6.0d
+			x: -3.5d
 			y: -7.0d
 		}
 		{
@@ -821,7 +811,7 @@
 				item: "gtceu:iron_buzz_saw_blade"
 				type: "item"
 			}]
-			x: -18.0d
+			x: -25.5d
 			y: -5.0d
 		}
 		{
@@ -833,8 +823,8 @@
 				item: "create:shaft"
 				type: "item"
 			}]
-			x: -20.0d
-			y: -11.0d
+			x: -23.5d
+			y: -9.0d
 		}
 		{
 			dependencies: ["61D6A36F7BCAC6E1"]
@@ -847,8 +837,8 @@
 				type: "item"
 			}]
 			title: "Water"
-			x: -18.0d
-			y: -13.0d
+			x: -23.5d
+			y: -11.0d
 		}
 		{
 			dependencies: [
@@ -869,14 +859,14 @@
 					type: "item"
 				}
 			]
-			x: -10.0d
-			y: -7.0d
+			x: -15.5d
+			y: -5.0d
 		}
 		{
 			dependencies: [
 				"6994BA308DC55ED2"
 				"774543EADD91A140"
-				"5819AF3E6CCDB826"
+				"45D9568A5EF25773"
 			]
 			id: "7B62327719D06A93"
 			size: 1.0d
@@ -893,68 +883,38 @@
 				}
 			]
 			title: "Brass"
-			x: -14.0d
+			x: -19.5d
 			y: -9.0d
-		}
-		{
-			dependencies: ["4AAF919793BA49F1"]
-			id: "1D087F498E0ADEA3"
-			tasks: [{
-				id: "222EFAAB9CEA1234"
-				item: "toms_storage:ts.storage_terminal"
-				type: "item"
-			}]
-			x: -4.0d
-			y: -3.0d
-		}
-		{
-			dependencies: ["684FAA520167CC51"]
-			description: [""]
-			id: "4AAF919793BA49F1"
-			size: 1.0d
-			tasks: [
-				{
-					id: "39B770A79FC07059"
-					item: "toms_storage:ts.trim"
-					type: "item"
-				}
-				{
-					id: "3D729DD62218D3B9"
-					item: "toms_storage:ts.inventory_proxy"
-					type: "item"
-				}
-			]
-			title: "Tom's Storage"
-			x: -4.0d
-			y: -5.0d
 		}
 		{
 			dependencies: [
 				"6C4B325AEF8A5B7D"
 				"280AD7F16F6654B4"
+				"61D6A36F7BCAC6E1"
 			]
 			id: "170A319B916F4789"
+			shape: "octagon"
+			size: 1.1d
 			tasks: [{
 				id: "22BD5E741F112639"
 				item: "kubejs:kinetic_contraption"
 				type: "item"
 			}]
-			x: -16.0d
+			x: -21.5d
 			y: -7.0d
 		}
 		{
-			dependencies: [
-				"311B111EA277454D"
-				"224916FFC857C099"
-			]
+			dependencies: ["311B111EA277454D"]
 			id: "588B000F10B0691C"
+			shape: "octagon"
+			size: 1.1d
 			tasks: [{
 				id: "0C2BAB4DFCF98BDA"
 				item: "kubejs:fluid_contraption"
 				type: "item"
 			}]
-			x: -10.0d
-			y: -11.0d
+			x: -11.5d
+			y: -13.0d
 		}
 		{
 			dependencies: ["3C6038E492F65DC0"]
@@ -964,7 +924,7 @@
 				item: "gtceu:primitive_slurry_strainer"
 				type: "item"
 			}]
-			x: 2.0d
+			x: -1.5d
 			y: -9.0d
 		}
 		{
@@ -975,8 +935,8 @@
 				item: "kubejs:meshblock"
 				type: "item"
 			}]
-			x: 0.0d
-			y: -9.0d
+			x: -3.5d
+			y: -11.0d
 		}
 		{
 			dependencies: ["3C6038E492F65DC0"]
@@ -986,7 +946,7 @@
 				item: "gtceu:large_auto_scavenger"
 				type: "item"
 			}]
-			x: 2.0d
+			x: -1.5d
 			y: -11.0d
 		}
 		{
@@ -997,8 +957,8 @@
 				item: "gtceu:large_stone_barrel"
 				type: "item"
 			}]
-			x: -2.0d
-			y: -7.0d
+			x: -3.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["684FAA520167CC51"]
@@ -1008,7 +968,7 @@
 				item: "gtceu:large_barrel"
 				type: "item"
 			}]
-			x: -4.0d
+			x: -5.5d
 			y: -9.0d
 		}
 		{
@@ -1052,8 +1012,8 @@
 				}
 			]
 			title: "Basic Slurries"
-			x: 0.0d
-			y: -7.0d
+			x: -1.5d
+			y: -5.0d
 		}
 		{
 			dependencies: [
@@ -1061,30 +1021,37 @@
 				"5C46390C88D38F66"
 			]
 			id: "18EFD38E5186D9AA"
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "27C6321A4B509256"
 					item: "gtceu:cadmium_dust"
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "4787FB5C53836476"
 					item: "gtceu:antimony_dust"
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "6AE2EDDF6DA35E29"
 					item: "gtceu:nickel_dust"
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "0988242F4463758D"
 					item: "gtceu:silver_dust"
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "56A531C9E095568D"
 					item: "gtceu:cobalt_dust"
+					optional_task: true
 					type: "item"
 				}
 				{
@@ -1095,12 +1062,35 @@
 				{
 					id: "47F42184B19A0C2A"
 					item: "gtceu:calcium_dust"
+					optional_task: true
 					type: "item"
 				}
 			]
 			title: "Slurry Byproducts"
-			x: 2.0d
+			x: -1.5d
 			y: -7.0d
+		}
+		{
+			dependencies: ["170A319B916F4789"]
+			id: "45D9568A5EF25773"
+			tasks: [{
+				id: "502A7A4708F0E56C"
+				item: "create:millstone"
+				type: "item"
+			}]
+			x: -21.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["4C9753DCD2F54431"]
+			id: "7C85B84FC6F785F3"
+			tasks: [{
+				id: "7D9D9DDB467E391C"
+				item: "gtceu:large_farm"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -13.0d
 		}
 	]
 	title: "Contraptions of Sorrow"

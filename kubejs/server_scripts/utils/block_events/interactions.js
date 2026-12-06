@@ -1,12 +1,12 @@
 
-// === Jungle Wood Stripping (Bark + Resin) ===
+// === Jungle Wood Stripping (Bark) ===
 BlockEvents.rightClicked('minecraft:jungle_log', (event) => {
     const { player, block, item, level } = event;
 
     if (!item.hasTag('minecraft:axes')) return;
 
     player.addItem(Item.of('kubejs:bark'));
-    if (Math.random() < 0.1) player.addItem(Item.of('gtceu:sticky_resin'));
+
 });
 
 // === Water Bowl + Crucible Interactions ===

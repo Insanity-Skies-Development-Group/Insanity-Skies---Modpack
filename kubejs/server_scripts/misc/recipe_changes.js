@@ -22,9 +22,9 @@ ServerEvents.recipes((event) => {
     //     .itemOutputs('gtceu:treated_wood_dust')
     //     .duration(98)
     //     .EUt(2);
-    // event.recipes.create
-    //     .filling('gtceu:treated_wood_planks', [Fluid.of('gtceu:creosote', 125), '#minecraft:planks'])
-    //     .id('insanity_skies:filling/treated_wood_planks');
+    event.recipes.create
+        .filling('gtceu:treated_wood_planks', [Fluid.of('gtceu:creosote', 125), '#minecraft:planks'])
+        .id('insanity_skies:filling/treated_wood_planks');
 
     //certus fixes
     // [
