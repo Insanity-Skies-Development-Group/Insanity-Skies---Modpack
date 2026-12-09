@@ -107,29 +107,74 @@
     "material.gtceu.basalt_residue": "Basalt Residue",
     "material.gtceu.crimsite": "Crimsite Residue",
     "material.gtceu.deepslate_residue": "Deepslate Residue",
+    
+    "block.gtceu.steam_slurry_strainer": "Steam Pressured Strainer",
+    "gtceu.steam_slurry_strainer": "Steam Powered - Slurry Straining",
+   
+    "block.gtceu.primitive_slurry_strainer": "Slurry Strainer",
+    "gtceu.primitive_slurry_strainer": "Primitive - Slurry Straining",
 
-    "block.gtceu.primitive_slurry_strainer": "Primitive Slurry Strainer",
-    "block.gtceu.steam_slurry_strainer": "Steam Slurry Strainer",
-    "block.gtceu.basic_circuit_assembly": "Basic Circuit Assembler",
-    "block.gtceu.large_auto_scavenger": "Large Auto Scavenger",
+    "block.gtceu.basic_circuit_assembly": "Circuit Assembly Array",
+    "gtceu.basic_circuit_assembly": "Basic - Circuit Assembly",
+    
+    "block.gtceu.large_auto_scavenger": "Auto Scavenger",
+    "gtceu.large_auto_scavenger": "Advanced - Scavenging",
+
     "block.gtceu.large_barrel": "Large Barrel",
-    "block.gtceu.composter": "Composter",
-    "block.gtceu.large_crucible": "Large Crucible",
+    "gtceu.large_barrel": "Barrel Processing",
+
+    "block.gtceu.large_composter": "Large Composter",
+    "gtceu.composter": "Composting",
+  
+    "block.gtceu.large_crucible": "Expanded Crucible",
+    "gtceu.large_crucible": "Large Crucible",
+
     "block.gtceu.large_farm": "Large Farm",
+    "gtceu.large_farm": "Crop Processing",
+
     "block.gtceu.large_pump": "Large Pump",
-    "block.gtceu.large_stone_barrel": "Large Stone Barrel",
-    "block.gtceu.eu_steam_macerator": "Steam Macerator",
-    "block.gtceu.eu_steam_furnace": "Steam Furnace",
-    "block.gtceu.mega_kiln": "Mega Kiln",
-    "block.gtceu.mega_coke_oven": "Mega Coke Oven",
-    "block.gtceu.mega_bloomery": "Mega Bloomery",
-    "block.gtceu.large_rugged_forge": "Large Rugged Forge",
-    "block.gtceu.large_pbf": "Large PBF",
+    "gtceu.large_pump": "Large Pump",
+
+    "block.gtceu.large_stone_barrel": "Massive Stone Barrel",
+    "gtceu.large_stone_barrel": "Stone Barrel Processing",
+    
+    "block.gtceu.new_steam_macerator": "Steam Pressured Macerator",
+    "gtceu.new_steam_macerator": "Steam Powered - Maceration",
+
+    "block.gtceu.new_steam_furnace": "Steam Pressured  Furnace",
+    "gtceu.new_steam_furnace": "Steam Powered - Smelting",
+
+    "block.gtceu.mega_kiln": "Hyper Thermal Refracting Hearth",
+    "gtceu.mega_kiln": "High Temperature Firing",
+
+    "block.gtceu.mega_coke_oven": "Super Heated Pyrolizing Colossus",
+    "gtceu.mega_coke_oven": "High Temperature Pyrolosis",
+
+    "block.gtceu.mega_bloomery": "Colossal High Temperature Foundry",
+    "gtceu.mega_bloomery": "High Temperature Blasting",
+
+    "block.gtceu.large_rugged_forge": "Advanced Rugged Forgery",
+    "gtceu.large_rugged_forge": "Advanced - Rugged Forge",
+
+    "block.gtceu.large_pbf": "Foundry Blast Tower",
+    "gtceu.large_pbf": "Foundry Blasting",
+
     "block.gtceu.latex_plantation": "Latex Plantation",
-    "block.gtceu.steam_liquifier": "Steam Liquifier",
-    "block.gtceu.steam_pump": "Steam Pump",
-    "block.gtceu.steam_wirer": "Steam Wiremill",
-    "block.gtceu.steam_alloy": "Steam Alloy Smelter",
-    "block.gtceu.steam_assembler": "Steam Assembler"
+    "gtceu.latex_plantation": "Latex Plantation",
+
+    "block.gtceu.steam_liquifier": "Steam Pressured Liquifier",
+    "gtceu.steam_liquifier": "Steam Liquifier",
+
+    "block.gtceu.steam_pump": "Steam Pressured Pump",
+    "gtceu.steam_pump": "Steam Pump",
+
+    "block.gtceu.steam_wirer": "Steam Pressured Wiremill",
+    "gtceu.steam_wirer": "Steam Wiremill",
+
+    "block.gtceu.steam_alloy": "Steam Pressured Alloy Smelter",
+    "gtceu.steam_alloy": "Steam Alloy Smelter",
+
+    "block.gtceu.steam_assembler": "Steam Pressured Assembler",
+    "gtceu.steam_assembler": "Steam Assembler"
 
 }
