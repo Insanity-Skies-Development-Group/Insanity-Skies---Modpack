@@ -163,18 +163,18 @@
     "gtceu.latex_plantation": "Latex Plantation",
 
     "block.gtceu.steam_liquifier": "Steam Pressured Liquifier",
-    "gtceu.steam_liquifier": "Steam Liquifier",
+    "gtceu.steam_liquifier": "Steam Powered - Liquifier",
 
     "block.gtceu.steam_pump": "Steam Pressured Pump",
-    "gtceu.steam_pump": "Steam Pump",
+    "gtceu.steam_pump": "Steam Powered - Pump",
 
     "block.gtceu.steam_wirer": "Steam Pressured Wiremill",
-    "gtceu.steam_wirer": "Steam Wiremill",
+    "gtceu.steam_wirer": "Steam Powered - Wiremill",
 
     "block.gtceu.steam_alloy": "Steam Pressured Alloy Smelter",
-    "gtceu.steam_alloy": "Steam Alloy Smelter",
+    "gtceu.steam_alloy": "Steam Powered - Alloy Smelting",
 
     "block.gtceu.steam_assembler": "Steam Pressured Assembler",
-    "gtceu.steam_assembler": "Steam Assembler"
+    "gtceu.steam_assembler": "Steam Powered - Assembly"
 
 }
