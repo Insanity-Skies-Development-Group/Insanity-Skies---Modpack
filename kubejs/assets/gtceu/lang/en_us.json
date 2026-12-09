@@ -74,6 +74,107 @@
     "block.gtceu.ulv_fluid_output.tooltip.1": "Fluid Output for Primitive Multiblocks",
     "block.gtceu.ulv_fluid_output.tooltip.2": "§9Fluid Capacity:§r 2,000 mB",
 
-    "block.gtceu.ulv_auto_scavenger.tooltip.1": "§7Requires Coarse Dirt next to it to function"
+    "block.gtceu.ulv_auto_scavenger.tooltip.1": "§7Requires Coarse Dirt next to it to function",
+    
+    "material.gtceu.ochrum_slurry_t2": "Ochrum Slurry",
+    "material.gtceu.deepslate_slurry_t1": "Deepslate Slurry",
+    "material.gtceu.scoria_slurry_t2": "Scoria Slurry",
+    "material.gtceu.granite_slurry_t1": "Granite Slurry",
+    "material.gtceu.tuff_slurry_t1": "Tuff Slurry",
+    "material.gtceu.basalt_slurry_t1": "Basalt Slurry",
+    "material.gtceu.limestone_slurry_t2": "Limestone Slurry",
+    "material.gtceu.scorchia_slurry_t2": "Scorchia Slurry",
+    "material.gtceu.blackstone_slurry_t1": "Blackstone Slurry",
+    "material.gtceu.fungal_concrete":"Fungal Concrete",
+    "material.gtceu.veridium_slurry_t2":"Veridium Slurry",
+    "material.gtceu.diorite_slurry_t1":"Diorite Slurry",
+    "material.gtceu.grout":"Grout",
+    "material.gtceu.crimsite_slurry_t2":"Crimsite Slurry",
+    "material.gtceu.andesite_slurry_t1":"Andesite Slurry",
+    "material.gtceu.asurine_slurry_t2":"Asurine Slurry",
+    
+    "material.gtceu.diorite_residue": "Diorite Residue",
+    "material.gtceu.andesite_residue": "Andesite Residue",
+    "material.gtceu.scorchia": "Scorchia Residue",
+    "material.gtceu.ochrum": "Ochrum Residue",
+    "material.gtceu.blackstone_residue": "Blackstone Residue",
+    "material.gtceu.veridium": "Veridium Residue",
+    "material.gtceu.limestone": "Limestone Residue",
+    "material.gtceu.granite_residue": "Granite Residue",
+    "material.gtceu.asurine": "Asurine Residue",
+    "material.gtceu.scoria": "Scoria Residue",
+    "material.gtceu.tuff_residue": "Tuff Residue",
+    "material.gtceu.basalt_residue": "Basalt Residue",
+    "material.gtceu.crimsite": "Crimsite Residue",
+    "material.gtceu.deepslate_residue": "Deepslate Residue",
+    
+    "block.gtceu.steam_slurry_strainer": "Steam Pressured Strainer",
+    "gtceu.steam_slurry_strainer": "Steam Powered - Slurry Straining",
+   
+    "block.gtceu.primitive_slurry_strainer": "Slurry Strainer",
+    "gtceu.primitive_slurry_strainer": "Primitive - Slurry Straining",
+
+    "block.gtceu.basic_circuit_assembly": "Circuit Assembly Array",
+    "gtceu.basic_circuit_assembly": "Basic - Circuit Assembly",
+    
+    "block.gtceu.large_auto_scavenger": "Auto Scavenger",
+    "gtceu.large_auto_scavenger": "Advanced - Scavenging",
+
+    "block.gtceu.large_barrel": "Large Barrel",
+    "gtceu.large_barrel": "Barrel Processing",
+
+    "block.gtceu.large_composter": "Large Composter",
+    "gtceu.composter": "Composting",
+  
+    "block.gtceu.large_crucible": "Expanded Crucible",
+    "gtceu.large_crucible": "Large Crucible",
+
+    "block.gtceu.large_farm": "Large Farm",
+    "gtceu.large_farm": "Crop Processing",
+
+    "block.gtceu.large_pump": "Large Pump",
+    "gtceu.large_pump": "Large Pump",
+
+    "block.gtceu.large_stone_barrel": "Massive Stone Barrel",
+    "gtceu.large_stone_barrel": "Stone Barrel Processing",
+    
+    "block.gtceu.new_steam_macerator": "Steam Pressured Macerator",
+    "gtceu.new_steam_macerator": "Steam Powered - Maceration",
+
+    "block.gtceu.new_steam_furnace": "Steam Pressured  Furnace",
+    "gtceu.new_steam_furnace": "Steam Powered - Smelting",
+
+    "block.gtceu.mega_kiln": "Hyper Thermal Refracting Hearth",
+    "gtceu.mega_kiln": "High Temperature Firing",
+
+    "block.gtceu.mega_coke_oven": "Super Heated Pyrolizing Colossus",
+    "gtceu.mega_coke_oven": "High Temperature Pyrolosis",
+
+    "block.gtceu.mega_bloomery": "Colossal High Temperature Foundry",
+    "gtceu.mega_bloomery": "High Temperature Blasting",
+
+    "block.gtceu.large_rugged_forge": "Advanced Rugged Forgery",
+    "gtceu.large_rugged_forge": "Advanced - Rugged Forge",
+
+    "block.gtceu.large_pbf": "Foundry Blast Tower",
+    "gtceu.large_pbf": "Foundry Blasting",
+
+    "block.gtceu.latex_plantation": "Latex Plantation",
+    "gtceu.latex_plantation": "Latex Plantation",
+
+    "block.gtceu.steam_liquifier": "Steam Pressured Liquifier",
+    "gtceu.steam_liquifier": "Steam Powered - Liquifier",
+
+    "block.gtceu.steam_pump": "Steam Pressured Pump",
+    "gtceu.steam_pump": "Steam Powered - Pump",
+
+    "block.gtceu.steam_wirer": "Steam Pressured Wiremill",
+    "gtceu.steam_wirer": "Steam Powered - Wiremill",
+
+    "block.gtceu.steam_alloy": "Steam Pressured Alloy Smelter",
+    "gtceu.steam_alloy": "Steam Powered - Alloy Smelting",
+
+    "block.gtceu.steam_assembler": "Steam Pressured Assembler",
+    "gtceu.steam_assembler": "Steam Powered - Assembly"
 
 }
