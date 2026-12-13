@@ -288,18 +288,37 @@ GTCEuStartupEvents.registry('gtceu:material', event => {
 
     event.create('fungal_concrete').liquid().color(0x8372a3);
 
-    [
-        'andesite','basalt','blackstone','deepslate','diorite','granite','tuff'
-    ].forEach(stone => {
-        event.create(`${stone}_slurry_t1`).liquid().color(0xffffff);
-        event.create(`${stone}_residue`).dust().color(0xffffff);
+    const stones = [
+        { material: 'andesite', color: 0x8A8E8E },
+        { material: 'diorite', color: 0xD4D4D6 },
+        { material: 'granite', color: 0x9E6B5B  },
+        { material: 'tuff', color: 0x6C6D66 },
+        { material: 'basalt', color: 0x4B4C52 },
+        { material: 'blackstone', color: 0x2E2930  },
+        { material: 'deepslate', color: 0x48484D }
+    ];
+ 
+    const dusts = [
+        { material: 'ochrum', color: 0xB59B5C },
+        { material: 'scoria', color: 0x6E5648  },
+        { material: 'limestone', color: 0xC7C1A8  },
+        { material: 'scorchia', color: 0x3D3633 },
+        { material: 'veridium', color: 0x4E877E  },
+        { material: 'crimsite', color: 0x8F363B  },
+        { material: 'asurine', color: 0x496A8A }
+    ];
+
+
+     dusts.forEach((slurry) => {
+        const {material, color} = slurry;
+        event.create(`${material}`).dust().color(color)
+        event.create(`${material}_slurry_t2`).fluid().color(color)
     });
 
-    [
-        'asurine','scoria','veridium','scorchia','ochrum','limestone','crimsite'
-    ].forEach(stone => {
-        event.create(`${stone}`).dust().color(0xffffff);
-        event.create(`${stone}_slurry_t2`).liquid().color(0xffffff);
+     stones.forEach((residue) => {
+        const {material, color} = residue;
+        event.create(`${material}_residue`).dust().color(color)
+        event.create(`${material}_slurry_t1`).fluid().color(color)
     });
 
     compIngot('pig_iron','1x iron',0x8e8385,DULL,[],[no_decomp, no_smelt]);

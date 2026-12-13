@@ -13,7 +13,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {
 
     event
-        .create('composter', 'primitive')
+        .create('large_composter', 'primitive')
         .rotationState(RotationState.ALL)
         .recipeType('large_composter')
 		.appearanceBlock(() => Block.getBlock('create:brass_casing'))
