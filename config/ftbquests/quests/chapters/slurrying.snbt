@@ -630,8 +630,8 @@
 			dependencies: ["22718010CCBF3465"]
 			id: "4776FB33DDAB1485"
 			tasks: [{
-				id: "1F938E2B562887CC"
-				item: "gtceu:potassium_feldspar_dust"
+				id: "54702CAEA00EB758"
+				item: "gtceu:talc_dust"
 				type: "item"
 			}]
 			x: 5.5d

@@ -261,7 +261,6 @@ ServerEvents.recipes((event) => {
         })
         .id('insanity_skies:mechanical_crafting/bronze_pipe_casing');
 
-    event.remove({ id: 'gtceu:compressor/compress_plate_dust_obsidian' });
     event.recipes.create
         .mechanical_crafting('itemcollectors:basic_collector', [
             ' P ', 

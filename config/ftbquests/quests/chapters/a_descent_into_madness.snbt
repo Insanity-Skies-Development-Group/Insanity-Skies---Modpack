@@ -18,11 +18,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [
-				"This isn't the normal StarT pack you are used to, if it was an option there, it's time to become an expert here."
-				""
-				"Make Sure to Keep 1 Coarse Dirt available at &4&l[ALL TIMES]&r to drastically reduce softlocking odds"
-			]
+			description: ["Make Sure to Keep 1 Coarse Dirt available at &4&l[ALL TIMES]&r to drastically reduce softlocking odds"]
 			icon: "minecraft:coarse_dirt"
 			id: "11792AD3856CC11A"
 			shape: "pentagon"

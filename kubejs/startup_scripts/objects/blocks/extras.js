@@ -14,14 +14,14 @@ StartupEvents.registry('block', (event) => {
         .textureAll('kubejs:block/misc/meshblock');
 
     event
-        .create('primitive_heat_escape_casing', 'gtceu:active')
+        .create('generator_coil_block')
         .hardness(5)
         .resistance(10)
         .soundType('metal')
-        .tagBlock('mineable/pickaxe')
-        .tagBlock('minecraft:needs_iron_tool')
         .requiresTool(true)
         .noValidSpawns(true)
-        .bloom('kubejs:block/misc/primitive_heat_escape');
+        .tagBlock('mineable/pickaxe')
+        .tagBlock('minecraft:needs_iron_tool')
+        .textureAll('kubejs:block/misc/generator_coil_block');
 
 });

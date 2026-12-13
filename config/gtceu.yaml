@@ -328,7 +328,7 @@ machines:
   # Whether the Assembly Line should require the fluid inputs to be in order.
   # (Requires Ordered Assembly Line Item Inputs to be enabled.)
   # Default: false
-  orderedAssemblyLineFluids: true
+  orderedAssemblyLineFluids: false
 
   # Default maximum parallel of steam multiblocks
   # Default: 8

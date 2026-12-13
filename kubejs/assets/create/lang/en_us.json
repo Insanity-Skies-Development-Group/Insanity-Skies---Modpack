@@ -1,5 +1,11 @@
 {
     "item.create.precision_mechanism": "Precision Contraption",
+
+    "item.create.blaze_cake_base": "Refractory Brick Mold",
+    "item.create.blaze_cake": "Refractory Lava Mold ",
+
+    "block.create.blaze_burner": "Igneous Construct",
+
     "block.create.andesite_casing": "Kinetic Grade - Andesite Casing",
     "block.create.brass_casing": "Precision Grade - Brass Treated Casing",
     "block.create.copper_casing": "Fluid Grade - Copper Casing"

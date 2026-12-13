@@ -96,7 +96,7 @@ ServerEvents.recipes((event) => {
                     .itemOutputs(`${baseFuelQuantity * defaultUseQuantity * 2}x gtceu:${ashType}_dust`)
                     .duration(9 * durationModifier * durationScaler);
 
-            }
+        }
 
         megaBloomeryRecipes(['steel_ingot','carbon_dust'],'damascus_steel',2400,3);
 

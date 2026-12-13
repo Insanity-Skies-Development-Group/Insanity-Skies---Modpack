@@ -1,4 +1,3 @@
-//priority: 1
 StartupEvents.registry('block', (event) => {
     function pallaridium_casing(id, texture) {
         event

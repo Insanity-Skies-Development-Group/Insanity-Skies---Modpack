@@ -16,7 +16,7 @@ ServerEvents.recipes((event) => {
         { t1: 'blackstone', ore: 'goethite', t1byproduct: 'nickel', t2: 'veridium', t2byproduct: ['lead','malachite']},
         { t1: 'deepslate', ore: 'chalcocite', t1byproduct: 'silver', t2: 'scorchia', t2byproduct: ['biotite','mica']},
         { t1: 'diorite', ore: 'chalcopyrite', t1byproduct: 'cobalt', t2: 'ochrum', t2byproduct: ['gold','electrum']},
-        { t1: 'granite', ore: 'cassiterite', t1byproduct: 'bismuth', t2: 'limestone', t2byproduct: ['potassium_feldspar','quartz_sand']},
+        { t1: 'granite', ore: 'cassiterite', t1byproduct: 'bismuth', t2: 'limestone', t2byproduct: ['talc','quartz_sand']},
         { t1: 'tuff', ore: 'hematite', t1byproduct: 'calcium', t2: 'crimsite', t2byproduct: ['redstone','iron']}
     ]
 

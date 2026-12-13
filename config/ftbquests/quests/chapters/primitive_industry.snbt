@@ -167,16 +167,19 @@
 				{
 					id: "5D60205C1FFC9100"
 					item: "gtceu:hp_steam_alloy_smelter"
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "051D06164EA6D3C2"
 					item: "gtceu:hp_steam_liquid_boiler"
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "030B1D52F39766B5"
 					item: "gtceu:hp_steam_solid_boiler"
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -213,8 +216,8 @@
 				item: "gtceu:steam_casting_array"
 				type: "item"
 			}]
-			x: -9.5d
-			y: 2.0d
+			x: -7.5d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -235,6 +238,11 @@
 					item: "gtceu:new_steam_macerator"
 					type: "item"
 				}
+				{
+					id: "0BAF581FEF01C38F"
+					title: "forming press"
+					type: "checkmark"
+				}
 			]
 			title: "Steam Multiblocks"
 			x: -13.5d
@@ -251,7 +259,7 @@
 				item: "gtceu:industrial_steam_casing"
 				type: "item"
 			}]
-			x: -11.5d
+			x: -9.5d
 			y: 2.0d
 		}
 		{
@@ -296,31 +304,6 @@
 			y: -8.0d
 		}
 		{
-			dependencies: ["4A9BD3945A0A1E9D"]
-			id: "01FA401E48C3B4A6"
-			tasks: [{
-				id: "663FB41CADE5326E"
-				item: "create:empty_blaze_burner"
-				type: "item"
-			}]
-			x: -7.5d
-			y: -4.0d
-		}
-		{
-			dependencies: [
-				"01FA401E48C3B4A6"
-				"771228FABFF32E86"
-			]
-			id: "652D689544CF629C"
-			tasks: [{
-				id: "0152787AA5E94DFC"
-				item: "create:blaze_burner"
-				type: "item"
-			}]
-			x: -5.5d
-			y: -4.0d
-		}
-		{
 			dependencies: [
 				"5344AAAA782FE971"
 				"684FAA520167CC51"
@@ -328,7 +311,7 @@
 			]
 			id: "50F2743FA699173A"
 			shape: "gear"
-			size: 1.0d
+			size: 1.25d
 			tasks: [{
 				id: "72C63392D81ADC2F"
 				item: "gtceu:bronze_brick_casing"
@@ -401,8 +384,8 @@
 				item: "kubejs:logistic_contraption"
 				type: "item"
 			}]
-			x: -11.5d
-			y: -6.0d
+			x: -13.5d
+			y: -8.0d
 		}
 		{
 			dependencies: [
@@ -448,7 +431,7 @@
 		{
 			dependencies: [
 				"13E13EF9C548450F"
-				"0B6C67757BB838D3"
+				"5B5C6DD98E119D94"
 			]
 			id: "4A9BD3945A0A1E9D"
 			shape: "gear"
@@ -482,8 +465,8 @@
 				item: "gtceu:silver_dust"
 				type: "item"
 			}]
-			x: -13.5d
-			y: -6.0d
+			x: -15.5d
+			y: -8.0d
 		}
 		{
 			dependencies: [
@@ -511,7 +494,7 @@
 				type: "item"
 			}]
 			x: -5.5d
-			y: 0.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["3235C80BA953B772"]
@@ -583,8 +566,8 @@
 				}
 			]
 			title: "Tom's Storage"
-			x: -9.5d
-			y: -6.0d
+			x: -11.5d
+			y: -8.0d
 		}
 		{
 			dependencies: ["18EFD38E5186D9AA"]
@@ -617,6 +600,8 @@
 				"1BF44956DA8D08F1"
 			]
 			id: "27C34074704FFB5B"
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "147203C36B004B9C"
@@ -672,7 +657,7 @@
 			]
 			title: "T2 Slurry Byproducts"
 			x: -7.5d
-			y: 0.0d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -718,7 +703,7 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
+			x: -5.5d
 			y: 0.0d
 		}
 		{
@@ -730,28 +715,27 @@
 				type: "item"
 			}]
 			x: -5.5d
-			y: -2.0d
+			y: -4.0d
 		}
 		{
-			dependencies: ["4A9BD3945A0A1E9D"]
-			id: "2C0549BAD57F30C5"
-			tasks: [
-				{
-					id: "08C17474EACFA9F0"
-					item: "gtceu:high_pressure_steam_hammer"
-					type: "item"
-				}
-				{
-					id: "6F96551AC5B2FD5D"
-					item: "gtceu:steam_wirer"
-					type: "item"
-				}
+			dependencies: [
+				"0091DD5DAE9FDF9C"
+				"45F6C44B6FC7AC55"
 			]
-			x: -7.5d
-			y: -2.0d
+			id: "2C0549BAD57F30C5"
+			tasks: [{
+				id: "08C17474EACFA9F0"
+				item: "gtceu:high_pressure_steam_hammer"
+				type: "item"
+			}]
+			x: -13.5d
+			y: -6.0d
 		}
 		{
-			dependencies: ["12B19BAA5DB8DC5D"]
+			dependencies: [
+				"12B19BAA5DB8DC5D"
+				"0D18A28F0FF10EEA"
+			]
 			id: "573995DCA57BF2C8"
 			tasks: [{
 				id: "61B7384B134E7BB6"
@@ -759,7 +743,126 @@
 				type: "item"
 			}]
 			x: -3.5d
-			y: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5F808C6A353FF66D"
+				"6C9CBCF4C1B1495E"
+				"772AA9EB3C96D758"
+			]
+			id: "0D18A28F0FF10EEA"
+			size: 1.0d
+			tasks: [{
+				id: "7D484CD92890FC7E"
+				item: "gtceu:glass_tube"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"1645E2B5BEFA80A3"
+				"45F6C44B6FC7AC55"
+			]
+			id: "772AA9EB3C96D758"
+			tasks: [{
+				id: "5788AADAA42F23E7"
+				item: "gtceu:steam_liquifier"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["19A0099F62CB5FF1"]
+			id: "6C9CBCF4C1B1495E"
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "51E98CF2C7C224AC"
+					item: "kubejs:ingot_ceramic_casting_mold"
+					type: "item"
+				}
+				{
+					id: "03F73614F58BE5A3"
+					item: "kubejs:ball_ceramic_casting_mold"
+					type: "item"
+				}
+				{
+					id: "3300EABC0BD978C0"
+					item: "kubejs:unfired_raw_ceramic_casting_mold"
+					type: "item"
+				}
+				{
+					id: "3B4D2A80DA2FD114"
+					item: "exnihilosequentia:porcelain_clay"
+					type: "item"
+				}
+			]
+			title: "Ceramic Molds"
+			x: -3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0B6C67757BB838D3"]
+			id: "5B5C6DD98E119D94"
+			tasks: [{
+				id: "5044A51FE8A2AD0D"
+				title: "T1 Kinetic Hatch"
+				type: "checkmark"
+			}]
+			x: -11.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4A9BD3945A0A1E9D"]
+			id: "02D60EF0F447F5E4"
+			tasks: [{
+				id: "2B1F57AE74C5307E"
+				title: "t1 steam gen multi"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"5B5C6DD98E119D94"
+				"45F6C44B6FC7AC55"
+			]
+			id: "3C25FBF49B065F37"
+			tasks: [
+				{
+					id: "29263440232AD3B7"
+					title: "Kineto Steam Multis"
+					type: "checkmark"
+				}
+				{
+					id: "549179185AD8FF38"
+					title: "cutter"
+					type: "checkmark"
+				}
+				{
+					id: "72A32A9852095ACF"
+					title: "\"lathe\""
+					type: "checkmark"
+				}
+				{
+					id: "28DAAC2D9A4A2012"
+					title: "mold former \"pipes\""
+					type: "checkmark"
+				}
+				{
+					id: "0A0A37A462087182"
+					title: "extrude \"assembly\""
+					type: "checkmark"
+				}
+			]
+			x: -9.5d
+			y: -6.0d
 		}
 	]
 	title: "The Power of Water"

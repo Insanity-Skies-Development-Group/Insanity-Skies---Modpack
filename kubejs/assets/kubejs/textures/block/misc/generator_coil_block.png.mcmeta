@@ -1,0 +1,5 @@
+{
+    "ldlib": {
+        "connection": "kubejs:block/misc/generator_coil_block_ctm"
+    }
+}

@@ -3,61 +3,63 @@
 // Flag Modification
 GTCEuStartupEvents.registry('gtceu:material', (event) => {
     
-    const matmod = (mat, flag) => {GTMaterials.get(mat).addFlags(flag)};
+    const matFlagAdd = (mat, flag) => {GTMaterials.get(mat).addFlags(flag)};
 
-    matmod('iron', [foil, frame]);
-    matmod('brass', [ring, foil, frame]);
-    matmod('tin_alloy', [ring, foil, rotor]);
-    matmod('potin', [foil, ring, small_gear]);
-    matmod('cupronickel', [ring]);
-    matmod('nickel', [foil]);
-    matmod('wrought_iron', [frame, small_gear]);
-    matmod('red_alloy', [spring]);
-    matmod('lead', [small_gear, gear]);
-    matmod('black_steel', [bolt_and_screw, rotor, gear, small_gear]);
-    matmod('hsla_steel', [bolt_and_screw, rotor]);
-    matmod('ultimet', [gear, small_gear]);
-    matmod('magnalium', [gear, small_gear]);
-    matmod('damascus_steel', [gear, small_gear, fine_wire, foil]);
-    matmod('blue_alloy', [fine_wire, foil]);
-    matmod('silver', gear);
-    matmod('gold', gear);
-    matmod('copper', [gear, frame]);
-    // matmod('naquadah', dense_plate);
-    // matmod('enriched_naquadah', [dense_plate, rotor, gear, small_gear, frame, long_rod]);
-    // matmod('naquadria', dense_plate);
-    // matmod('neutronium', [foil, small_gear,rotor, dense_plate]);
-    // matmod('europium', [small_spring,bolt_and_screw]);
-    // matmod('zirconium', fine_wire);
-    // matmod('hafnium', fine_wire);
-    // matmod('rhenium', fine_wire);
-    // matmod('red_steel', [rod, frame]);
-    // matmod('sterling_silver', [rod, frame]);
-    // matmod('nether_star', foil);
-    // matmod('netherite', no_decomp);
-    // matmod('echo_shard', [lens, foil]);
-    // matmod('certus_quartz', lens);
-    // matmod('vanadium_gallium', fine_wire);
-    // matmod('titanium', foil);
-    // matmod('rhodium_plated_palladium', [frame, foil]);
-    // matmod('palladium', [rotor]);
-    // matmod('darmstadtium', [frame, foil]);
-    // matmod('ruthenium_trinium_americium_neutronate', fine_wire);
-    // matmod('electrum', gear);
-    // matmod('blue_alloy', gear);
-    // matmod('cupronickel', small_spring);
-    // matmod('kanthal', small_spring);
-    // matmod('nichrome', small_spring);
-    // matmod('tantalum_carbide', foil);
-    // matmod('dysprosium', long_rod);
-    // matmod('trinium', fine_wire);
-    // matmod('naquadah_alloy', round);
-    // matmod('ruridit', [small_gear, rotor]);
-    // matmod('iridium', rotor);
-    // matmod('netherite', no_decomp);
-    // matmod('naquadah', frame);
-    // matmod('uranium_triplatinum', fine_wire);
-    // matmod('samarium_iron_arsenic_oxide', fine_wire);
+    matFlagAdd('iron', [foil, frame]);
+    matFlagAdd('brass', [ring, foil, frame]);
+    matFlagAdd('tin_alloy', [ring, foil, rotor]);
+    matFlagAdd('potin', [foil, ring, small_gear]);
+    matFlagAdd('cupronickel', [ring]);
+    matFlagAdd('nickel', [foil]);
+    matFlagAdd('wrought_iron', [frame, small_gear]);
+    matFlagAdd('red_alloy', [spring]);
+    matFlagAdd('lead', [small_gear, gear]);
+    matFlagAdd('black_steel', [bolt_and_screw, rotor, gear, small_gear]);
+    matFlagAdd('hsla_steel', [bolt_and_screw, rotor]);
+    matFlagAdd('ultimet', [gear, small_gear]);
+    matFlagAdd('magnalium', [gear, small_gear]);
+    matFlagAdd('damascus_steel', [gear, small_gear, fine_wire, foil]);
+    matFlagAdd('blue_alloy', [fine_wire, foil]);
+    matFlagAdd('silver', gear);
+    matFlagAdd('gold', gear);
+    matFlagAdd('copper', [gear, frame]);
+    // matFlagAdd('naquadah', dense_plate);
+    // matFlagAdd('enriched_naquadah', [dense_plate, rotor, gear, small_gear, frame, long_rod]);
+    // matFlagAdd('naquadria', dense_plate);
+    // matFlagAdd('neutronium', [foil, small_gear,rotor, dense_plate]);
+    // matFlagAdd('europium', [small_spring,bolt_and_screw]);
+    // matFlagAdd('zirconium', fine_wire);
+    // matFlagAdd('hafnium', fine_wire);
+    // matFlagAdd('rhenium', fine_wire);
+    // matFlagAdd('red_steel', [rod, frame]);
+    // matFlagAdd('sterling_silver', [rod, frame]);
+    // matFlagAdd('nether_star', foil);
+    // matFlagAdd('netherite', no_decomp);
+    // matFlagAdd('echo_shard', [lens, foil]);
+    // matFlagAdd('certus_quartz', lens);
+    // matFlagAdd('vanadium_gallium', fine_wire);
+    // matFlagAdd('titanium', foil);
+    // matFlagAdd('rhodium_plated_palladium', [frame, foil]);
+    // matFlagAdd('palladium', [rotor]);
+    // matFlagAdd('darmstadtium', [frame, foil]);
+    // matFlagAdd('ruthenium_trinium_americium_neutronate', fine_wire);
+    // matFlagAdd('electrum', gear);
+    // matFlagAdd('blue_alloy', gear);
+    // matFlagAdd('cupronickel', small_spring);
+    // matFlagAdd('kanthal', small_spring);
+    // matFlagAdd('nichrome', small_spring);
+    // matFlagAdd('tantalum_carbide', foil);
+    // matFlagAdd('dysprosium', long_rod);
+    // matFlagAdd('trinium', fine_wire);
+    // matFlagAdd('naquadah_alloy', round);
+    // matFlagAdd('ruridit', [small_gear, rotor]);
+    // matFlagAdd('iridium', rotor);
+    // matFlagAdd('netherite', no_decomp);
+    // matFlagAdd('naquadah', frame);
+    // matFlagAdd('uranium_triplatinum', fine_wire);
+    // matFlagAdd('samarium_iron_arsenic_oxide', fine_wire);
+
+    const matFlagRemove = (mat, flag) => {GTMaterials.get(mat).removeFlags(flag)};
 
     // // Blast Properties of periodic table metals
     // const blast = global.blastProperty;
@@ -71,6 +73,19 @@ GTCEuStartupEvents.registry('gtceu:material', (event) => {
     // blast('flerovium', 12200, 'higher', VA('uhv'), 1200);
     // blast('dysprosium', 6200, 'mid', VHA('luv'), 144);
     // blast('lutetium', 6600, 'mid', VA('luv'), 120);
+
+    // Rotors
+    let rotorRemovals = [
+        'steel','chromium','wrought_iron','tritanium','bronze','naquadah','osmium','vanadium_steel','stainless_steel','hsss',
+        'invar','tungsten_steel','iridium','osmiridium','tungsten_carbide','tungsten','manganese','brass','rhodium_plated_palladium',
+        'magnalium','black_bronze','cobalt_brass','aluminium','sterling_silver','neutronium','hsse','titanium','neodymium','iron',
+        'ultimet','molybdenum','bismuth_bronze','rose_gold','naquadah_alloy','hssg'
+    ]
+
+    rotorRemovals.forEach((material) => {GTMaterials.get(material).removeProperty(PropertyKey.ROTOR)});
+
+    //power, efficiency, damage, durability
+    GTMaterials.Steel.setProperty(PropertyKey.ROTOR, new RotorProperty(100,100,5,500))
 
     // Fluid Pipes
     GTMaterials.NaquadahEnriched.setProperty(PropertyKey.FLUID_PIPE, new FluidPipeProperties(8000, 500, true, true, true, false));

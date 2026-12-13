@@ -33,17 +33,6 @@ StartupEvents.registry('block', (event) => {
         .textureAll('kubejs:block/hardmode/refractory_machine_casing');
 
     event
-        .create('wroughted_machine_casing')
-        .hardness(5)
-        .resistance(1)
-        .soundType('stone')
-        .requiresTool(true)
-        .noValidSpawns(true)
-        .tagBlock('mineable/pickaxe')
-        .tagBlock('minecraft:needs_stone_tool')
-        .textureAll('kubejs:block/hardmode/wroughted_machine_casing');
-
-    event
         .create('refractory_heat_bricks')
         .hardness(5)
         .resistance(1)

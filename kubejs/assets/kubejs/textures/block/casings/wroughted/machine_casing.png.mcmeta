@@ -1,0 +1,5 @@
+{
+    "ldlib": {
+        "connection": "kubejs:block/casings/wroughted/machine_casing_ctm"
+    }
+}
