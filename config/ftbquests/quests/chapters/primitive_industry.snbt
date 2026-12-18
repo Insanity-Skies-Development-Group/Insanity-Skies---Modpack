@@ -204,10 +204,7 @@
 			y: -8.0d
 		}
 		{
-			dependencies: [
-				"1645E2B5BEFA80A3"
-				"45F6C44B6FC7AC55"
-			]
+			dependencies: ["6916BCEF50092965"]
 			description: [""]
 			id: "5F808C6A353FF66D"
 			size: 1.0d
@@ -217,7 +214,7 @@
 				type: "item"
 			}]
 			x: -7.5d
-			y: 0.0d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -229,37 +226,23 @@
 			size: 1.0d
 			tasks: [
 				{
-					id: "4F145A55CEAFBD3F"
-					item: "gtceu:new_steam_furnace"
+					id: "6688B63FF0B06519"
+					item: "gtceu:steam_furnace"
 					type: "item"
 				}
 				{
-					id: "40F425D5FC4399E5"
-					item: "gtceu:new_steam_macerator"
+					id: "18EAF4DD8DFEDB76"
+					item: "gtceu:steam_macerator"
 					type: "item"
 				}
 				{
-					id: "0BAF581FEF01C38F"
-					title: "forming press"
-					type: "checkmark"
+					id: "320B69568369B9BC"
+					item: "gtceu:steam_compressor"
+					type: "item"
 				}
 			]
 			title: "Steam Multiblocks"
 			x: -13.5d
-			y: 2.0d
-		}
-		{
-			dependencies: ["684FAA520167CC51"]
-			hide_dependency_lines: true
-			id: "1645E2B5BEFA80A3"
-			shape: "circle"
-			size: 1.0d
-			tasks: [{
-				id: "554983D4D213BF4C"
-				item: "gtceu:industrial_steam_casing"
-				type: "item"
-			}]
-			x: -9.5d
 			y: 2.0d
 		}
 		{
@@ -432,6 +415,7 @@
 			dependencies: [
 				"13E13EF9C548450F"
 				"5B5C6DD98E119D94"
+				"45F6C44B6FC7AC55"
 			]
 			id: "4A9BD3945A0A1E9D"
 			shape: "gear"
@@ -483,7 +467,7 @@
 			}]
 			title: "The First \"Circuit\""
 			x: -3.5d
-			y: -4.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["27C34074704FFB5B"]
@@ -493,8 +477,8 @@
 				item: "minecraft:redstone"
 				type: "item"
 			}]
-			x: -5.5d
-			y: -2.0d
+			x: -7.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["3235C80BA953B772"]
@@ -657,7 +641,7 @@
 			]
 			title: "T2 Slurry Byproducts"
 			x: -7.5d
-			y: -2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -704,7 +688,7 @@
 				}
 			]
 			x: -5.5d
-			y: 0.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["27C34074704FFB5B"]
@@ -715,7 +699,7 @@
 				type: "item"
 			}]
 			x: -5.5d
-			y: -4.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -751,6 +735,7 @@
 				"6C9CBCF4C1B1495E"
 				"772AA9EB3C96D758"
 			]
+			hide_dependency_lines: true
 			id: "0D18A28F0FF10EEA"
 			size: 1.0d
 			tasks: [{
@@ -758,22 +743,19 @@
 				item: "gtceu:glass_tube"
 				type: "item"
 			}]
-			x: -5.5d
+			x: -3.5d
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"1645E2B5BEFA80A3"
-				"45F6C44B6FC7AC55"
-			]
+			dependencies: ["6916BCEF50092965"]
 			id: "772AA9EB3C96D758"
 			tasks: [{
 				id: "5788AADAA42F23E7"
 				item: "gtceu:steam_liquifier"
 				type: "item"
 			}]
-			x: -7.5d
-			y: 2.0d
+			x: -5.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["19A0099F62CB5FF1"]
@@ -803,7 +785,7 @@
 				}
 			]
 			title: "Ceramic Molds"
-			x: -3.5d
+			x: -9.5d
 			y: 2.0d
 		}
 		{
@@ -818,14 +800,14 @@
 			y: -6.0d
 		}
 		{
-			dependencies: ["4A9BD3945A0A1E9D"]
+			dependencies: ["6916BCEF50092965"]
 			id: "02D60EF0F447F5E4"
 			tasks: [{
-				id: "2B1F57AE74C5307E"
-				title: "t1 steam gen multi"
-				type: "checkmark"
+				id: "5896AE9C98B0D0B6"
+				item: "gtceu:large_boiler_t1"
+				type: "item"
 			}]
-			x: -7.5d
+			x: -5.5d
 			y: -4.0d
 		}
 		{
@@ -838,11 +820,6 @@
 				{
 					id: "29263440232AD3B7"
 					title: "Kineto Steam Multis"
-					type: "checkmark"
-				}
-				{
-					id: "549179185AD8FF38"
-					title: "cutter"
 					type: "checkmark"
 				}
 				{
@@ -860,9 +837,32 @@
 					title: "extrude \"assembly\""
 					type: "checkmark"
 				}
+				{
+					id: "1B73DAA45DD6F614"
+					item: "gtceu:steam_cutter"
+					type: "item"
+				}
 			]
 			x: -9.5d
 			y: -6.0d
+		}
+		{
+			dependencies: ["4A9BD3945A0A1E9D"]
+			id: "6916BCEF50092965"
+			tasks: [
+				{
+					id: "6E3CC6778A2FE385"
+					item: "gtceu:ulv_fluid_input"
+					type: "item"
+				}
+				{
+					id: "58688AB9664B30D3"
+					item: "gtceu:ulv_fluid_output"
+					type: "item"
+				}
+			]
+			x: -7.5d
+			y: -4.0d
 		}
 	]
 	title: "The Power of Water"

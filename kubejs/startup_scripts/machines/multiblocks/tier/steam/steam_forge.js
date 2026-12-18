@@ -1,9 +1,10 @@
 GTCEuStartupEvents.registry('gtceu:machine', event => {
 
-	event.create('steam_forge', 'multiblock')
+	event
+        .create('steam_forge', 'multiblock')
 		.rotationState(RotationState.ALL)
 		.recipeType('electric_vanilla_blast_furnace')
-		.machine((holder) => new $SteamMulti(holder, 4)) //to fix scaler as a config in multi
+		.machine((holder) => new $SteamMulti(holder, 4)) //to fix scaler as a config in multi - fixed
         .recipeModifier((machine, recipe) => $SteamMulti.recipeModifier(machine, recipe), true)
         .appearanceBlock(() => Block.getBlock('kubejs:high_steam_machine_casing'))
 		.pattern(definition => FactoryBlockPattern.start()

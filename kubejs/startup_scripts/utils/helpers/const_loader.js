@@ -18,6 +18,16 @@ const $SteamMulti = Java.loadClass(
 //.recipeModifier((machine, recipe) => $SteamMulti.recipeModifier(machine, recipe), true)
 // allows multiblock to do steam parallels
 
+//Boilder Multi Loader
+const $BoilerMachine = Java.loadClass(
+    'com.gregtechceu.gtceu.common.machine.multiblock.steam.LargeBoilerMachine'
+);
+//.machine((holder) => new $BoilerMachine(holder,{maxTemp},{heatSpeed}))
+// sets multiblock to be a boiler
+// by default only Tungsten Steel Boiler has a heatSpeed of 2
+//.recipeModifier((machine, recipe) => $BoilerMachine.recipeModifier(machine, recipe), true)
+// allows multiblock to scale like boilers
+
 //Assembly Line Recipe Type Loader
 const $AssemblyLineMulti = Java.loadClass(
     'com.gregtechceu.gtceu.common.machine.multiblock.electric.AssemblyLineMachine'

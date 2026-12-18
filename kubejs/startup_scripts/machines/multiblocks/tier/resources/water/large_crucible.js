@@ -2,7 +2,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
 
     event
         .create('large_crucible')
-        .category('primitive')
+        .category('resource_gen')
         .setMaxIOSize(2, 0, 0, 1)
         .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT);
 

@@ -20,9 +20,7 @@ ServerEvents.recipes((event) => {
                 .large_crucible(id(`${input.split(':')[1]}_boosted_${item.split(':')[1]}`))
                 .itemInputs(input)
                 .notConsumable(item)
-                .perTick(true)
-                .outputFluids(`minecraft:water ${rate}`)
-                .perTick(false)
+                .outputFluids(`minecraft:water ${water}`)
                 .duration(water / rate);
 
         });
