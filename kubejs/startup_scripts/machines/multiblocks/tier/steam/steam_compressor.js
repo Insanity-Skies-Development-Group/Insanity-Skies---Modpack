@@ -4,7 +4,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
         .create('steam_compressor', 'multiblock')
         .rotationState(RotationState.ALL)
         .recipeType('compressor')
-        .machine((holder) => new $SteamMulti(holder, 4)) //to fix scaler as a config in multi in addition to fluid compat
+        .machine((holder) => new $SteamMulti(holder, 1.8, 6)) //to fix scaler as a config in multi in addition to fluid compat
 		.appearanceBlock(() => Block.getBlock('gtceu:steam_machine_casing'))
         .recipeModifier((machine, recipe) => $SteamMulti.recipeModifier(machine, recipe), true)
         .pattern(definition => FactoryBlockPattern.start()

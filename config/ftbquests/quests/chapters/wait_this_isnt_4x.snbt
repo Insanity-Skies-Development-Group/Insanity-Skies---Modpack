@@ -12,7 +12,7 @@
 		shape: "circle"
 		size: 1.25d
 		x: -14.0d
-		y: -5.0d
+		y: -3.0d
 	}]
 	quests: [
 		{
@@ -112,8 +112,8 @@
 				item: "gtceu:ulv_centrifuge"
 				type: "item"
 			}]
-			x: -4.0d
-			y: -9.0d
+			x: -6.0d
+			y: -7.0d
 		}
 		{
 			dependencies: [
@@ -185,8 +185,8 @@
 				}
 			]
 			title: "Energy I/O"
-			x: -8.0d
-			y: -9.0d
+			x: -10.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["5440E2ACE3CF6074"]
@@ -209,8 +209,8 @@
 				item: "gtceu:ulv_electric_piston"
 				type: "item"
 			}]
-			x: -6.0d
-			y: -3.0d
+			x: -8.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["564F7A288EB2721A"]
@@ -222,7 +222,7 @@
 				type: "item"
 			}]
 			x: -6.0d
-			y: -7.0d
+			y: -5.0d
 		}
 		{
 			dependencies: [
@@ -305,7 +305,7 @@
 				type: "item"
 			}]
 			x: -14.0d
-			y: -7.0d
+			y: -5.0d
 		}
 		{
 			dependencies: [
@@ -325,8 +325,8 @@
 					type: "item"
 				}
 			]
-			x: -10.0d
-			y: -11.0d
+			x: -14.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["2E27CCDF1CEBFE28"]
@@ -336,8 +336,8 @@
 				item: "gtceu:fungal_concrete_bucket"
 				type: "item"
 			}]
-			x: -14.0d
-			y: -9.0d
+			x: -15.0d
+			y: -8.0d
 		}
 		{
 			dependencies: ["2F9335FA3F1AE87A"]
@@ -347,7 +347,7 @@
 				item: "gtceu:refractory_heat_clay_dust"
 				type: "item"
 			}]
-			x: -12.0d
+			x: -14.0d
 			y: -11.0d
 		}
 		{
@@ -367,7 +367,7 @@
 				}
 			]
 			title: "Insulating Sediments"
-			x: -14.0d
+			x: -12.0d
 			y: -11.0d
 		}
 		{
@@ -384,7 +384,7 @@
 				item: "gtceu:potin_ingot"
 				type: "item"
 			}]
-			x: -8.0d
+			x: -10.0d
 			y: -1.0d
 		}
 		{
@@ -401,7 +401,7 @@
 				item: "gtceu:red_alloy_ingot"
 				type: "item"
 			}]
-			x: -10.0d
+			x: -12.0d
 			y: -9.0d
 		}
 		{
@@ -439,14 +439,13 @@
 				item: "gtceu:ulv_mixer"
 				type: "item"
 			}]
-			x: -6.0d
-			y: -9.0d
+			x: -8.0d
+			y: -7.0d
 		}
 		{
 			dependencies: [
 				"3554A7293C94B319"
 				"3149BE5A8D986443"
-				"53ECB443BF400357"
 			]
 			id: "564F7A288EB2721A"
 			shape: "octagon"
@@ -457,7 +456,7 @@
 				type: "item"
 			}]
 			x: -8.0d
-			y: -5.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["564F7A288EB2721A"]
@@ -469,7 +468,7 @@
 				type: "item"
 			}]
 			x: -6.0d
-			y: -5.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["4819398B2DCBBAFC"]
@@ -535,15 +534,19 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["79BF82580E5D979B"]
+			dependencies: [
+				"79BF82580E5D979B"
+				"25CF772EEF3C863A"
+				"034AF491BE41733E"
+			]
 			id: "4819398B2DCBBAFC"
 			tasks: [{
-				id: "57C2D09400F1459F"
-				item: "gtceu:primitive_steam_polarizer"
+				id: "5D804E30EE562DC6"
+				item: "gtceu:primitive_polarizer"
 				type: "item"
 			}]
-			x: -12.0d
-			y: -3.0d
+			x: -10.0d
+			y: -5.0d
 		}
 		{
 			dependencies: [
@@ -557,7 +560,7 @@
 				type: "item"
 			}]
 			x: -12.0d
-			y: -5.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["034AF491BE41733E"]
@@ -575,7 +578,7 @@
 				}
 			]
 			x: -8.0d
-			y: -11.0d
+			y: -9.0d
 		}
 		{
 			dependencies: [
@@ -641,7 +644,7 @@
 				item: "gtceu:red_alloy_single_wire"
 				type: "item"
 			}]
-			x: -10.0d
+			x: -12.0d
 			y: -7.0d
 		}
 		{
@@ -656,7 +659,7 @@
 				type: "checkmark"
 			}]
 			x: -12.0d
-			y: -7.0d
+			y: -5.0d
 		}
 		{
 			dependencies: [
@@ -676,8 +679,8 @@
 					type: "item"
 				}
 			]
-			x: -12.0d
-			y: -9.0d
+			x: -14.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["6D3BDC88ECCD072F"]
@@ -688,8 +691,8 @@
 				item: "gtceu:soldering_alloy_dust"
 				type: "item"
 			}]
-			x: -4.0d
-			y: -11.0d
+			x: -6.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["4D8EFEA7036CD327"]
@@ -743,7 +746,7 @@
 				title: "Power"
 				type: "checkmark"
 			}]
-			x: -6.0d
+			x: -8.0d
 			y: -11.0d
 		}
 		{
@@ -754,7 +757,7 @@
 				title: "larger stone barrel"
 				type: "checkmark"
 			}]
-			x: -10.0d
+			x: -8.0d
 			y: -5.0d
 		}
 		{
@@ -856,8 +859,8 @@
 				item: "gtceu:ulv_machine_hull"
 				type: "item"
 			}]
-			x: -8.0d
-			y: -7.0d
+			x: -10.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["117735789BF10989"]

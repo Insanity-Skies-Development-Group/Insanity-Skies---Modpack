@@ -25,7 +25,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .aisle('AAAAA', 'AFAFA', 'AEAEA', '     ') 
             .aisle('AAAAA', 'AA@AA', 'AAAAA', '     ') 
             .where('A', Predicates.blocks('kubejs:reinforced_stone_bricks')
-                /*.or(Predicates.abilities(PartAbility.PRIMITIVE_IO).setExactLimit(2))*/)
+                .or(Predicates.blocks('gtceu:primitive_hatch').setMaxGlobalLimited(2).setPreviewCount(1)))
             .where('B', Predicates.blocks('gtceu:treated_wood_frame'))
             .where(' ', Predicates.any())
             .where('C', Predicates.blocks('create:brass_casing'))

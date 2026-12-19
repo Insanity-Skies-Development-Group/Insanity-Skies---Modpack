@@ -330,9 +330,13 @@ machines:
   # Default: false
   orderedAssemblyLineFluids: false
 
-  # Default maximum parallel of steam multiblocks
+  # Default maximum parallel of steam multiblocks, if set to 0 then each machine will be able to have the cap set individually.
   # Default: 8
-  steamMultiParallelAmount: 8
+  steamMultiParallelAmount: 0
+
+  # Default duration multiplier of steam multiblocks, if set to 0 then each machine will be able to have the rate set individually.
+  # Default: 1.6
+  steamMultiDurationScaling: 0.0
 
   # Whether the Large Chemical Reactor should have coil benefits. WARNING: Setting this to true will remove perfect overclock from the LCR!
   # Default: true

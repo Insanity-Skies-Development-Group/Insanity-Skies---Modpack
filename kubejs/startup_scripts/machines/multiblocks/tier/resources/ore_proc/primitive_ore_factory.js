@@ -22,7 +22,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .aisle(' BCDCB ', ' BC@CB ', '  CCC  ', '   C   ', '   C   ', '       ', '       ', '       ') 
             .where('B', Predicates.blocks('gtceu:bronze_frame'))
             .where('C', Predicates.blocks('gtceu:firebricks')
-                /*.or(Predicates.abilities(PartAbility.PRIMITIVE_IO).setExactLimit(2))*/)
+                .or(Predicates.blocks('gtceu:primitive_hatch').setMaxGlobalLimited(2).setPreviewCount(1)))
             .where('D', Predicates.blocks('gtceu:bronze_firebox_casing'))
             .where(' ', Predicates.any())
             .where('E', Predicates.blocks('gtceu:bronze_pipe_casing'))

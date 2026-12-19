@@ -2,7 +2,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
 
     event
         .create('steam_furnace', 'multiblock')
-        .machine((holder) => new $SteamMulti(holder, 4))
+        .machine((holder) => new $SteamMulti(holder, 1.2, 8))
         .rotationState(RotationState.ALL)
         .recipeType('smelting')
         .recipeModifier((machine, recipe) => $SteamMulti.recipeModifier(machine, recipe), true)

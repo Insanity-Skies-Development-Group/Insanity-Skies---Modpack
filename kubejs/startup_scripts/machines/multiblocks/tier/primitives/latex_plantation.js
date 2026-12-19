@@ -33,7 +33,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .aisle('    AAAAA', '    A   A', '    B   B', '         ', '         ', '         ', '         ', '         ', '         ') 
             .aisle('    AGGGA', '    A   A', '    B   B', '         ', '         ', '         ', '         ', '         ', '         ') 
             .where('A', Predicates.blocks('minecraft:bricks')
-                /*.or(Predicates.abilities(PartAbility.PRIMITIVE_IO).setMaxGlobalLimited(2))*/)
+                .or(Predicates.blocks('gtceu:primitive_hatch').setMaxGlobalLimited(2).setPreviewCount(1)))
             .where('B', Predicates.blocks('minecraft:cobblestone_wall'))
             .where(' ', Predicates.any())
             .where('C', Predicates.blocks('minecraft:grass_block'))

@@ -29,7 +29,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .aisle('BBBBBBB', 'ABB@BBA', 'A     A', 'A     A', 'A     A', ' A   A ', '  AAA  ') 
             .where('A', Predicates.blocks('gtceu:treated_wood_frame'))
             .where('B', Predicates.blocks('gtceu:treated_wood_planks')
-                /*.or(Predicates.abilities(PartAbility.PRIMITIVE_IO).setMaxGlobalLimited(2))*/)
+                .or(Predicates.blocks('gtceu:primitive_hatch').setMaxGlobalLimited(2).setPreviewCount(1)))
             .where(' ', Predicates.any())
             .where('C', Predicates.blocks('create:tiled_glass'))
             .where('D', Predicates.blocks('minecraft:farmland'))

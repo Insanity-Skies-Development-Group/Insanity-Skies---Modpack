@@ -2,7 +2,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
 //T1
     event
         .create('large_boiler_t1', 'multiblock')
-        .machine((holder) => new $BoilerMachine(holder, 800, 1)) //hard coded, doesnt scale w/ config
+        .machine((holder) => new $BoilerMachine(holder, 1200, 1)) //hard coded, doesnt scale w/ config
         .rotationState(RotationState.ALL)
         .recipeType('large_boiler')
 		.appearanceBlock(() => Block.getBlock('gtceu:steam_machine_casing'))
@@ -18,7 +18,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .where('C', Predicates.blocks('gtceu:steam_machine_casing')
                 .or(Predicates.abilities(PartAbility.STEAM_IMPORT_ITEMS).setMaxGlobalLimited(1).setPreviewCount(1))
                 .or(Predicates.blocks('gtceu:ulv_fluid_input').setMaxGlobalLimited(2).setPreviewCount(1))
-                .or(Predicates.blocks('gtceu:ulv_fluid_output').setMaxGlobalLimited(2).setPreviewCount(1)))
+                .or(Predicates.blocks('gtceu:ulv_fluid_output').setMaxGlobalLimited(3).setPreviewCount(1)))
             .where(' ', Predicates.any())
             .where('D', Predicates.blocks('gtceu:bronze_pipe_casing'))
             .where('@', Predicates.controller(Predicates.blocks(definition.get())))
@@ -29,7 +29,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
 //T2
     event
         .create('large_boiler_t2', 'multiblock')
-        .machine((holder) => new $BoilerMachine(holder, 1600, 1)) //hard coded, doesnt scale w/ config
+        .machine((holder) => new $BoilerMachine(holder, 2400, 1)) //hard coded, doesnt scale w/ config
         .rotationState(RotationState.ALL)
         .recipeType('large_boiler')
 		.appearanceBlock(() => Block.getBlock('kubejs:high_steam_machine_casing'))
@@ -57,7 +57,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
 //T3
     event
         .create('large_boiler_t3', 'multiblock')
-        .machine((holder) => new $BoilerMachine(holder, 2400, 1)) //hard coded, doesnt scale w/ config
+        .machine((holder) => new $BoilerMachine(holder, 3600, 2)) //hard coded, doesnt scale w/ config
         .rotationState(RotationState.ALL)
         .recipeType('large_boiler')
 		.appearanceBlock(() => Block.getBlock('kubejs:refractory_machine_casing'))

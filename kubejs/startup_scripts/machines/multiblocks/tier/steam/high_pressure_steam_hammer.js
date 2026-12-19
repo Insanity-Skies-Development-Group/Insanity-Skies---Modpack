@@ -4,7 +4,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
         .create('high_pressure_steam_hammer', 'multiblock')
         .rotationState(RotationState.ALL)
         .recipeType('forge_hammer')
-        .machine((holder) => new $SteamMulti(holder, 4)) //to fix scaler as a config in multi in addition to fluid compat
+        .machine((holder) => new $SteamMulti(holder, 1.8, 6)) //to fix scaler as a config in multi in addition to fluid compat
         .appearanceBlock(() => Block.getBlock('kubejs:high_steam_machine_casing'))
         .recipeModifier((machine, recipe) => $SteamMulti.recipeModifier(machine, recipe), true)
         .pattern(definition => FactoryBlockPattern.start()

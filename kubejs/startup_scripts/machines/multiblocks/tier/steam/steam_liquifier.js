@@ -2,7 +2,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
 
     event
         .create('steam_liquifier', 'multiblock')
-        .machine((holder) => new $SteamMulti(holder, 4))
+        .machine((holder) => new $SteamMulti(holder, 3, 2))
         .rotationState(RotationState.ALL)
         .recipeType('extractor')
         .recipeModifier((machine, recipe) => $SteamMulti.recipeModifier(machine, recipe), true)

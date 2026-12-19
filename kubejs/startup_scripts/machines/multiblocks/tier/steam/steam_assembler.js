@@ -11,7 +11,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
 
     event
         .create('steam_assembler', 'multiblock')
-        .machine((holder) => new $SteamMulti(holder, 4)) //to fix scaler as a config in multi in addition to fluid compat
+        .machine((holder) => new $SteamMulti(holder, 1, 2)) //to fix scaler as a config in multi in addition to fluid compat
         .rotationState(RotationState.ALL)
         .recipeType('steam_assembler')
 		.appearanceBlock(() => Block.getBlock('kubejs:high_steam_machine_casing'))

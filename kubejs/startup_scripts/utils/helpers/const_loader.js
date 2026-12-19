@@ -13,7 +13,7 @@ const $RelativeDirection = Java.loadClass('com.gregtechceu.gtceu.api.pattern.uti
 const $SteamMulti = Java.loadClass(
     'com.gregtechceu.gtceu.common.machine.multiblock.steam.SteamParallelMultiblockMachine'
 );
-//.machine((holder) => new $SteamMulti(holder, 8))
+//.machine((holder) => new $SteamMulti(holder, {durationModifier}, {parallelCap}))
 // sets multiblock to use steam
 //.recipeModifier((machine, recipe) => $SteamMulti.recipeModifier(machine, recipe), true)
 // allows multiblock to do steam parallels

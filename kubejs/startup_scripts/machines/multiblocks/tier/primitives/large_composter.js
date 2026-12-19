@@ -25,7 +25,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .aisle('AB@BA', 'ABCBA', 'ABCBA', ' BBB ') 
             .where('A', Predicates.blocks('gtceu:wrought_iron_frame'))
             .where('B', Predicates.blocks('create:brass_casing')
-                /*.or(Predicates.abilities(PartAbility.PRIMITIVE_IO).setMaxGlobalLimited(2))*/)
+                .or(Predicates.blocks('gtceu:primitive_hatch').setMaxGlobalLimited(2).setPreviewCount(1)))
             .where('C', Predicates.blocks('gtceu:tempered_glass'))
             .where(' ', Predicates.any())
             .where('D', Predicates.blocks('gtceu:bronze_gearbox'))
