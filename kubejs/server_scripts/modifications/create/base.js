@@ -71,7 +71,7 @@ ServerEvents.recipes((event) => {
             'RIR'
         ], {
             G: 'minecraft:glass_pane',
-            C: 'create:copper_casing',
+            C: 'create:fluid_tank',
             P: 'gtceu:copper_plate',
             R: 'gtceu:rubber_ring',
             I: 'gtceu:copper_normal_fluid_pipe',
@@ -932,5 +932,33 @@ ServerEvents.recipes((event) => {
             .id(`insanity_skies:shaped/${type}_pulley`);
 
     });
+
+    event
+        .shaped('2x create:blaze_cake_base', [
+            'B B',
+            'BBB'
+        ], {
+            B: 'kubejs:refractory_heat_brick'
+        })
+        .id(`insanity_skies:shaped/refractory_brick_mold`);
+
+    event.recipes.create
+        .mechanical_crafting('create:blaze_burner', [
+            ' CWC ',
+            'RWLWR',
+            'DCWCD',
+            'D F D',
+            'BPPPB'
+        ], {
+            C: '#minecraft:coals',
+            W: 'gtceu:wrought_iron_plate',
+            R: 'gtceu:potin_ring',
+            L: '#insanity:circuits/ulv_1',
+            D: 'gtceu:potin_rod',
+            F: 'minecraft:flint_and_steel',
+            B: 'gtceu:double_potin_plate',
+            P: 'gtceu:potin_plate'
+        })
+        .id(`insanity_skies:mechanical_crafting/igneous_construct`);
 
 });

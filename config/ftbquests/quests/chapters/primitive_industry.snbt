@@ -48,12 +48,13 @@
 				type: "item"
 			}]
 			x: -19.5d
-			y: -2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
 				"59A805C314717BA0"
 				"6F1BB9A99918F256"
+				"2A7C8C43D6D58B93"
 			]
 			id: "410385DA7FBBD2FA"
 			size: 1.0d
@@ -204,7 +205,10 @@
 			y: -8.0d
 		}
 		{
-			dependencies: ["6916BCEF50092965"]
+			dependencies: [
+				"6916BCEF50092965"
+				"6B159D2754875C0C"
+			]
 			description: [""]
 			id: "5F808C6A353FF66D"
 			size: 1.0d
@@ -263,6 +267,7 @@
 				"4002DDFC6025B01D"
 				"70AF86B4A0D6A158"
 			]
+			hide_dependent_lines: true
 			id: "6B159D2754875C0C"
 			size: 1.0d
 			tasks: [{
@@ -271,7 +276,7 @@
 				type: "item"
 			}]
 			x: -19.5d
-			y: 0.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["3235C80BA953B772"]
@@ -320,8 +325,8 @@
 					type: "item"
 				}
 			]
-			x: -17.5d
-			y: 0.0d
+			x: -15.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["3981680ED3257E25"]
@@ -416,6 +421,7 @@
 				"13E13EF9C548450F"
 				"5B5C6DD98E119D94"
 				"45F6C44B6FC7AC55"
+				"6B159D2754875C0C"
 			]
 			id: "4A9BD3945A0A1E9D"
 			shape: "gear"
@@ -431,12 +437,21 @@
 		{
 			dependencies: ["18EFD38E5186D9AA"]
 			id: "63D792EF5D75290F"
+			shape: "circle"
 			size: 1.0d
-			tasks: [{
-				id: "1990722E39FEE28B"
-				item: "gtceu:nickel_ingot"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "1990722E39FEE28B"
+					item: "gtceu:nickel_ingot"
+					type: "item"
+				}
+				{
+					id: "361E9D1E0832801B"
+					item: "gtceu:nickel_dust"
+					type: "item"
+				}
+			]
+			title: "Nickel"
 			x: -15.5d
 			y: -2.0d
 		}
@@ -444,11 +459,19 @@
 			dependencies: ["18EFD38E5186D9AA"]
 			id: "0256AB9765E794B8"
 			shape: "circle"
-			tasks: [{
-				id: "465C4998259C2B23"
-				item: "gtceu:silver_dust"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "465C4998259C2B23"
+					item: "gtceu:silver_dust"
+					type: "item"
+				}
+				{
+					id: "06615A79E1AE5F9D"
+					item: "gtceu:silver_ingot"
+					type: "item"
+				}
+			]
+			title: "Silver"
 			x: -15.5d
 			y: -8.0d
 		}
@@ -563,6 +586,7 @@
 				item: "gtceu:bismuth_dust"
 				type: "item"
 			}]
+			title: "Bismuth"
 			x: -21.5d
 			y: -4.0d
 		}
@@ -747,7 +771,10 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["6916BCEF50092965"]
+			dependencies: [
+				"6916BCEF50092965"
+				"6B159D2754875C0C"
+			]
 			id: "772AA9EB3C96D758"
 			tasks: [{
 				id: "5788AADAA42F23E7"
@@ -785,8 +812,8 @@
 				}
 			]
 			title: "Ceramic Molds"
-			x: -9.5d
-			y: 2.0d
+			x: -2.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["0B6C67757BB838D3"]
@@ -863,6 +890,17 @@
 			]
 			x: -7.5d
 			y: -4.0d
+		}
+		{
+			dependencies: ["3A3BD0ECA7FC8D38"]
+			id: "78BC939D08953B1B"
+			tasks: [{
+				id: "1516EDD26ED5FE79"
+				item: "gtceu:primitive_hatch"
+				type: "item"
+			}]
+			x: -11.5d
+			y: 2.0d
 		}
 	]
 	title: "The Power of Water"

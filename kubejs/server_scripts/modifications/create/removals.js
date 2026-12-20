@@ -20,7 +20,8 @@ ServerEvents.recipes((event) => {
         'milling/gravel','milling/dripstone_block','milling_calcite','smelting/scoria','crafting/palettes/scorchia','milling/andesite','splashing/crushed_raw_iron',
         'splashing/sand','splashing/gravel','splashing/crushed_raw_copper','splashing/crushed_raw_gold','splashing/crushed_raw_zinc','splashing/red_sand',
         'haunting/infested_stone_bricks','haunting/infested_stone','haunting/infested_chiseled_stone_bricks','haunting/lapis_recycling','haunting/blackstone',
-        'haunting/infested_deepslate','haunting/infested_mossy_stone_bricks','haunting/infested_cracked_stone_bricks','mixing/compat/ae2/fluix_crystal'
+        'haunting/infested_deepslate','haunting/infested_mossy_stone_bricks','haunting/infested_cracked_stone_bricks','mixing/compat/ae2/fluix_crystal','conversion_0',
+        'crafting/kinetics/empty_blaze_burner'
     ];
     CreateIDRemoval.forEach((item) => {
         event.remove({ id: `create:${item}` });

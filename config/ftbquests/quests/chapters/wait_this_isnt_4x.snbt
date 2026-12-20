@@ -113,7 +113,7 @@
 				type: "item"
 			}]
 			x: -6.0d
-			y: -7.0d
+			y: -5.0d
 		}
 		{
 			dependencies: [
@@ -221,7 +221,7 @@
 				item: "gtceu:ulv_electric_pump"
 				type: "item"
 			}]
-			x: -6.0d
+			x: -8.0d
 			y: -5.0d
 		}
 		{
@@ -439,7 +439,7 @@
 				item: "gtceu:ulv_mixer"
 				type: "item"
 			}]
-			x: -8.0d
+			x: -6.0d
 			y: -7.0d
 		}
 		{
@@ -493,9 +493,9 @@
 			shape: "gear"
 			size: 1.25d
 			tasks: [{
-				id: "259394670EDA9168"
-				title: "machine assembly"
-				type: "checkmark"
+				id: "35238BD663079CB6"
+				item: "gtceu:machine_assembly_array"
+				type: "item"
 			}]
 			x: -4.0d
 			y: -3.0d
@@ -583,7 +583,6 @@
 		{
 			dependencies: [
 				"4E0718995767109D"
-				"5962DB4CE7E006D6"
 				"26DD9952DE7FB445"
 			]
 			id: "0A04C804354E2181"
@@ -654,9 +653,9 @@
 			]
 			id: "28D6DED3E2390994"
 			tasks: [{
-				id: "5962DB4CE7E006D6"
-				title: "Wirery"
-				type: "checkmark"
+				id: "6B659B3D6A9A62C0"
+				item: "gtceu:primitive_wiremill"
+				type: "item"
 			}]
 			x: -12.0d
 			y: -5.0d
@@ -750,15 +749,15 @@
 			y: -11.0d
 		}
 		{
-			dependencies: ["564F7A288EB2721A"]
+			dependencies: ["3A1AE7329B090F5C"]
 			id: "67F333F9B54D7CC6"
 			tasks: [{
-				id: "4C6A075D797A4CA1"
-				title: "larger stone barrel"
-				type: "checkmark"
+				id: "26A7D75A6EF02CF6"
+				item: "gtceu:larger_stone_barrel"
+				type: "item"
 			}]
 			x: -8.0d
-			y: -5.0d
+			y: -7.0d
 		}
 		{
 			dependencies: [
@@ -767,9 +766,9 @@
 			]
 			id: "68B674DDCBC1188F"
 			tasks: [{
-				id: "5BEA3363DC88429E"
-				title: "electric barrel"
-				type: "checkmark"
+				id: "7A83126D4D7A861B"
+				item: "gtceu:electrified_barrel"
+				type: "item"
 			}]
 			x: 2.0d
 			y: -7.0d

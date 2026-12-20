@@ -58,4 +58,25 @@ ServerEvents.recipes((event) => {
 
     // });
 
+    // Framedblocks
+    event.remove({ id:'framedblocks:framed_cube' });
+
+    event.shaped('4x framedblocks:framed_cube', [
+        'SSS',
+        'SFS',
+        'SSS'
+    ], {
+        S: 'minecraft:stick',
+        F: 'gtceu:wood_frame'
+    }).id('insanity_skies:shaped/framed_cube_wood');
+
+    event.shaped('12x framedblocks:framed_cube', [
+        'SSS',
+        'SFS',
+        'SSS'
+    ], {
+        S: 'minecraft:stick',
+        F: 'gtceu:treated_wood_frame'
+    }).id('insanity_skies:shaped/framed_cube_treated_wood');
+
 });

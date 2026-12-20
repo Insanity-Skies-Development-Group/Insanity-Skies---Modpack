@@ -126,6 +126,9 @@
     "block.gtceu.large_barrel": "Large Barrel",
     "gtceu.large_barrel": "Barrel Processing",
 
+    "block.gtceu.electrified_barrel": "Electrified Barrel",
+    "gtceu.electrified_barrel": "Electrified - Barrel Processing",
+
     "block.gtceu.large_composter": "Large Composter",
     "gtceu.composter": "Composting",
   
@@ -138,25 +141,26 @@
     "block.gtceu.large_pump": "Large Pump",
     "gtceu.large_pump": "Large Pump",
 
-    "block.gtceu.large_stone_barrel": "Massive Stone Barrel",
+    "block.gtceu.large_stone_barrel": "Large Stone Barrel",
     "gtceu.large_stone_barrel": "Stone Barrel Processing",
+
+    "block.gtceu.larger_stone_barrel": "Massive Stone Barrel",
+    "gtceu.larger_stone_barrel": "Advanced - Stone Barrel Processing",
     
     "block.gtceu.new_steam_macerator": "Steam Pressured Macerator",
-    "gtceu.new_steam_macerator": "Steam Powered - Maceration",
 
     "block.gtceu.new_steam_furnace": "Steam Pressured  Furnace",
-    "gtceu.new_steam_furnace": "Steam Powered - Smelting",
 
-    "block.gtceu.mega_kiln": "Hyper Thermal Refracting Hearth",
+    "block.gtceu.mega_kiln": "High Thermal Refractory Kiln",
     "gtceu.mega_kiln": "High Temperature Firing",
 
     "block.gtceu.mega_coke_oven": "Super Heated Pyrolizing Colossus",
     "gtceu.mega_coke_oven": "High Temperature Pyrolosis",
 
-    "block.gtceu.mega_bloomery": "Colossal High Temperature Foundry",
-    "gtceu.mega_bloomery": "High Temperature Blasting",
+    "block.gtceu.mega_bloomery": "Colossal Refractory Bloomery",
+    "gtceu.mega_bloomery": "Colassal Blooming",
 
-    "block.gtceu.large_rugged_forge": "Advanced Rugged Forgery",
+    "block.gtceu.large_rugged_forge": "Massive Rugged Forgery",
     "gtceu.large_rugged_forge": "Advanced - Rugged Forge",
 
     "block.gtceu.large_pbf": "Foundry Blast Tower",

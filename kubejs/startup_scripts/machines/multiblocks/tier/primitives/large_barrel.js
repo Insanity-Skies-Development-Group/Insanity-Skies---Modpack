@@ -27,7 +27,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .where('@', Predicates.controller(Predicates.blocks(definition.get())))
             .build()
         )
-        .workableCasingModel('create:block/copper_casing', 'kubejs:block/multiblock/primitive_blast_furnace')
+        .workableCasingModel('create:block/copper_casing', 'gtceu:block/machines/brewery')
         .editableUI(
             global.ui_builder({
                 group: 'primitive',

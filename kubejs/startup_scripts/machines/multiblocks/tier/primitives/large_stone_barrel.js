@@ -29,7 +29,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .where('@', Predicates.controller(Predicates.blocks(definition.get())))
             .build()
         )
-		.workableCasingModel('kubejs:block/hardmode/reinforced_stone_bricks', 'kubejs:block/multiblock/primitive_blast_furnace')
+		.workableCasingModel('kubejs:block/hardmode/reinforced_stone_bricks', 'gtceu:block/machines/brewery')
         .editableUI(
             global.ui_builder({
                 group: 'primitive',

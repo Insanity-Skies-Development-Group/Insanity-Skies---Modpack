@@ -27,7 +27,7 @@ ServerEvents.recipes((event) => {
         event.recipes.gtceu
             .large_stone_barrel(id(`${t1}_slurry`))
             .inputFluids('gtceu:grout 750','minecraft:water 250')
-            .itemInputs(`2x exnihilosequentia:crushed_${t1}`)
+            .itemInputs(`1x exnihilosequentia:crushed_${t1}`)
             .outputFluids(`gtceu:${t1}_slurry_t1 1000`)
             .duration(200);
 
@@ -36,9 +36,9 @@ ServerEvents.recipes((event) => {
             .primitive_slurry_strainer(id(`${t1}_slurry_decomposition_flint`))
             .inputFluids(`gtceu:${t1}_slurry_t1 1000`)
             .chancedInput('1x exnihilosequentia:flint_mesh', 10, 0)
-            .chancedOutput(`1x gtceu:${t1}_residue_dust`, 7500, 0)
-            .chancedOutput(`1x gtceu:${ore}_dust`, 2000, 0)
-            .chancedOutput(`1x gtceu:${t1byproduct}_dust`, 500, 0)
+            .chancedOutput(`1x gtceu:${t1}_residue_dust`, 5000, 0)
+            .chancedOutput(`1x gtceu:${ore}_dust`, 5000, 0)
+            .chancedOutput(`1x gtceu:${t1byproduct}_dust`, 1000, 0)
             .outputFluids(`minecraft:water 125`)
             .duration(240);
 
@@ -46,9 +46,9 @@ ServerEvents.recipes((event) => {
             .primitive_slurry_strainer(id(`${t1}_slurry_decomposition_iron`))
             .inputFluids(`gtceu:${t1}_slurry_t1 1000`)
             .chancedInput('1x exnihilosequentia:iron_mesh', 10, 0)
-            .chancedOutput(`1x gtceu:${t1}_residue_dust`, 9000, 0)
-            .chancedOutput(`1x gtceu:${ore}_dust`, 3000, 0)
-            .chancedOutput(`1x gtceu:${t1byproduct}_dust`, 1250, 0)
+            .chancedOutput(`1x gtceu:${t1}_residue_dust`, 7500, 0)
+            .chancedOutput(`1x gtceu:${ore}_dust`, 7500, 0)
+            .chancedOutput(`1x gtceu:${t1byproduct}_dust`, 2000, 0)
             .outputFluids(`minecraft:water 125`)
             .duration(240);
 
@@ -56,45 +56,45 @@ ServerEvents.recipes((event) => {
             .steam_slurry_strainer(id(`${t1}_slurry_decomposition_flint`))
             .inputFluids(`gtceu:${t1}_slurry_t1 1000`)
             .chancedInput('1x exnihilosequentia:flint_mesh', 10, 0)
-            .chancedOutput(`1x gtceu:${t1}_residue_dust`, 7500, 0)
-            .chancedOutput(`1x gtceu:${ore}_dust`, 2000, 0)
-            .chancedOutput(`1x gtceu:${t1byproduct}_dust`, 500, 0)
+            .chancedOutput(`1x gtceu:${t1}_residue_dust`, 5000, 0)
+            .chancedOutput(`1x gtceu:${ore}_dust`, 5000, 0)
+            .chancedOutput(`1x gtceu:${t1byproduct}_dust`, 1000, 0)
             .outputFluids(`minecraft:water 125`)
             .duration(240)
-            .EUt(GTValues.VA[GTValues.LV]);
+            .EUt(GTValues.VHA[GTValues.LV]);
 
         event.recipes.gtceu
             .steam_slurry_strainer(id(`${t1}_slurry_decomposition_iron`))
             .inputFluids(`gtceu:${t1}_slurry_t1 1000`)
             .chancedInput('1x exnihilosequentia:iron_mesh', 10, 0)
-            .chancedOutput(`1x gtceu:${t1}_residue_dust`, 9000, 0)
-            .chancedOutput(`1x gtceu:${ore}_dust`, 3000, 0)
-            .chancedOutput(`1x gtceu:${t1byproduct}_dust`, 1250, 0)
+            .chancedOutput(`1x gtceu:${t1}_residue_dust`, 7500, 0)
+            .chancedOutput(`1x gtceu:${ore}_dust`, 7500, 0)
+            .chancedOutput(`1x gtceu:${t1byproduct}_dust`, 2000, 0)
             .outputFluids(`minecraft:water 125`)
             .duration(240)
-            .EUt(GTValues.VA[GTValues.LV]);
+            .EUt(GTValues.VHA[GTValues.LV]);
 
         event.recipes.gtceu
             .electric_slurry_strainer(id(`${t1}_slurry_decomposition_flint`))
             .inputFluids(`gtceu:${t1}_slurry_t1 1000`)
             .chancedInput('1x exnihilosequentia:flint_mesh', 10, 0)
             .chancedOutput(`1x gtceu:${t1}_residue_dust`, 7500, 0)
-            .chancedOutput(`1x gtceu:${ore}_dust`, 2000, 0)
-            .chancedOutput(`1x gtceu:${t1byproduct}_dust`, 500, 0)
+            .chancedOutput(`1x gtceu:${ore}_dust`, 7500, 0)
+            .chancedOutput(`1x gtceu:${t1byproduct}_dust`, 2000, 0)
             .outputFluids(`minecraft:water 125`)
             .duration(180)
-            .EUt(GTValues.VHA[GTValues.ULV]);
+            .EUt(GTValues.VA[GTValues.ULV]);
 
         event.recipes.gtceu
             .electric_slurry_strainer(id(`${t1}_slurry_decomposition_iron`))
             .inputFluids(`gtceu:${t1}_slurry_t1 1000`)
             .chancedInput('1x exnihilosequentia:iron_mesh', 10, 0)
-            .chancedOutput(`1x gtceu:${t1}_residue_dust`, 9000, 0)
-            .chancedOutput(`1x gtceu:${ore}_dust`, 3000, 0)
-            .chancedOutput(`1x gtceu:${t1byproduct}_dust`, 1250, 0)
+            .chancedOutput(`1x gtceu:${t1}_residue_dust`, 10000, 0)
+            .chancedOutput(`1x gtceu:${ore}_dust`, 10000, 0)
+            .chancedOutput(`1x gtceu:${t1byproduct}_dust`, 3000, 0)
             .outputFluids(`minecraft:water 125`)
             .duration(180)
-            .EUt(GTValues.VHA[GTValues.ULV]);
+            .EUt(GTValues.VA[GTValues.ULV]);
 
         //t2 creation
         event.recipes.gtceu
@@ -102,8 +102,8 @@ ServerEvents.recipes((event) => {
             .inputFluids('minecraft:lava 50')
             .itemInputs(`gtceu:${t1}_residue_dust`)
             .itemOutputs(`create:${t2}`)
-            .duration(480)
-            .EUt(GTValues.VA[GTValues.LV]);
+            .duration(160)
+            .EUt(GTValues.VHA[GTValues.LV]);
 
         //t2 dust
         event.recipes.gtceu
@@ -117,7 +117,7 @@ ServerEvents.recipes((event) => {
         event.recipes.gtceu
             .large_stone_barrel(id(`${t2}_slurry`))
             .inputFluids('gtceu:grout 500','minecraft:water 500')
-            .itemInputs(`2x gtceu:${t2}_dust`)
+            .itemInputs(`1x gtceu:${t2}_dust`)
             .outputFluids(`gtceu:${t2}_slurry_t2 1000`)
             .duration(200);
 
@@ -127,20 +127,20 @@ ServerEvents.recipes((event) => {
             .inputFluids(`gtceu:${t2}_slurry_t2 1000`)
             .chancedInput('1x exnihilosequentia:iron_mesh', 15, 0)
             .chancedOutput(`1x #forge:dusts/${t2byproduct[0]}`, 7500, 0)
-            .chancedOutput(`1x gtceu:${t2byproduct[1]}_dust`, 2500, 0)
+            .chancedOutput(`1x gtceu:${t2byproduct[1]}_dust`, 2000, 0)
             .outputFluids(`minecraft:water 125`)
             .duration(320)
-            .EUt(GTValues.VA[GTValues.LV]);
+            .EUt(GTValues.VHA[GTValues.LV]);
 
         event.recipes.gtceu
             .electric_slurry_strainer(id(`${t2}_slurry_decomposition_iron`))
             .inputFluids(`gtceu:${t2}_slurry_t2 1000`)
             .chancedInput('1x exnihilosequentia:iron_mesh', 15, 0)
-            .chancedOutput(`1x #forge:dusts/${t2byproduct[0]}`, 7500, 0)
-            .chancedOutput(`1x gtceu:${t2byproduct[1]}_dust`, 2500, 0)
+            .chancedOutput(`1x #forge:dusts/${t2byproduct[0]}`, 10000, 0)
+            .chancedOutput(`1x gtceu:${t2byproduct[1]}_dust`, 3000, 0)
             .outputFluids(`minecraft:water 125`)
             .duration(240)
-            .EUt(GTValues.VHA[GTValues.ULV]);
+            .EUt(GTValues.VA[GTValues.ULV]);
 
     });
 
