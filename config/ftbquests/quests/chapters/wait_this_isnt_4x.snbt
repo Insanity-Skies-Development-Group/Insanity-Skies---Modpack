@@ -24,7 +24,7 @@
 				item: "gtceu:ulv_assembler"
 				type: "item"
 			}]
-			x: -2.0d
+			x: 0.0d
 			y: -3.0d
 		}
 		{
@@ -112,8 +112,8 @@
 				item: "gtceu:ulv_centrifuge"
 				type: "item"
 			}]
-			x: -6.0d
-			y: -5.0d
+			x: -4.0d
+			y: -7.0d
 		}
 		{
 			dependencies: [
@@ -127,7 +127,7 @@
 				item: "gtceu:glue_bucket"
 				type: "item"
 			}]
-			x: -4.0d
+			x: -2.0d
 			y: -7.0d
 		}
 		{
@@ -165,7 +165,7 @@
 				}
 				type: "item"
 			}]
-			x: -4.0d
+			x: -2.0d
 			y: -5.0d
 		}
 		{
@@ -221,7 +221,7 @@
 				item: "gtceu:ulv_electric_pump"
 				type: "item"
 			}]
-			x: -8.0d
+			x: -6.0d
 			y: -5.0d
 		}
 		{
@@ -236,8 +236,8 @@
 				item: "kubejs:ulv_circuit_1"
 				type: "item"
 			}]
-			x: 0.0d
-			y: -7.0d
+			x: 2.0d
+			y: -9.0d
 		}
 		{
 			dependencies: [
@@ -252,8 +252,8 @@
 				item: "kubejs:ulv_circuit_2"
 				type: "item"
 			}]
-			x: 0.0d
-			y: -5.0d
+			x: 2.0d
+			y: -6.95d
 		}
 		{
 			dependencies: ["6BE934F78E8CEC85"]
@@ -294,7 +294,7 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: -3.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["771228FABFF32E86"]
@@ -304,8 +304,8 @@
 				item: "gtceu:terminal"
 				type: "item"
 			}]
-			x: -14.0d
-			y: -5.0d
+			x: -13.0d
+			y: -4.0d
 		}
 		{
 			dependencies: [
@@ -375,6 +375,7 @@
 				"772AA9EB3C96D758"
 				"27C34074704FFB5B"
 				"6C9CBCF4C1B1495E"
+				"782B3E5CCEF8278C"
 			]
 			id: "3149BE5A8D986443"
 			shape: "circle"
@@ -446,6 +447,7 @@
 			dependencies: [
 				"3554A7293C94B319"
 				"3149BE5A8D986443"
+				"23FD9AFC6E53B427"
 			]
 			id: "564F7A288EB2721A"
 			shape: "octagon"
@@ -560,7 +562,7 @@
 				type: "item"
 			}]
 			x: -12.0d
-			y: -3.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["034AF491BE41733E"]
@@ -629,7 +631,7 @@
 				item: "gtceu:resistor"
 				type: "item"
 			}]
-			x: -2.0d
+			x: 0.0d
 			y: -7.0d
 		}
 		{
@@ -657,7 +659,7 @@
 				item: "gtceu:primitive_wiremill"
 				type: "item"
 			}]
-			x: -12.0d
+			x: -14.0d
 			y: -5.0d
 		}
 		{
@@ -714,7 +716,7 @@
 				}
 			]
 			x: 0.0d
-			y: -3.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["55B15054D3B78F2E"]
@@ -756,13 +758,13 @@
 				item: "gtceu:larger_stone_barrel"
 				type: "item"
 			}]
-			x: -8.0d
-			y: -7.0d
+			x: -4.0d
+			y: -5.0d
 		}
 		{
 			dependencies: [
-				"4C9BF86B532F48A1"
 				"25CF772EEF3C863A"
+				"034AF491BE41733E"
 			]
 			id: "68B674DDCBC1188F"
 			tasks: [{
@@ -770,19 +772,19 @@
 				item: "gtceu:electrified_barrel"
 				type: "item"
 			}]
-			x: 2.0d
+			x: -8.0d
 			y: -7.0d
 		}
 		{
-			dependencies: ["2D0DE63B5BC03678"]
+			dependencies: ["4F573E8A8EA0C9B6"]
 			id: "432D449F5F14F122"
 			tasks: [{
 				id: "3DE57CA7C890803D"
 				item: "gtceu:electric_slurry_strainer"
 				type: "item"
 			}]
-			x: 4.0d
-			y: -7.0d
+			x: 6.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["334BA1EE323BD63E"]
@@ -814,8 +816,8 @@
 				item: "gtceu:industrial_aqueous_source"
 				type: "item"
 			}]
-			x: 2.0d
-			y: -5.0d
+			x: 4.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["2D0DE63B5BC03678"]
@@ -831,12 +833,15 @@
 		{
 			dependencies: ["432D449F5F14F122"]
 			id: "0D75CB7D08C0A8E3"
+			shape: "gear"
+			size: 1.25d
+			subtitle: "Not in PreAlpha"
 			tasks: [{
 				id: "5635A29E91518D02"
 				title: "LV Materials"
 				type: "checkmark"
 			}]
-			x: 6.0d
+			x: 10.0d
 			y: -9.0d
 		}
 		{
@@ -891,7 +896,38 @@
 				item: "gtceu:large_boiler_t2"
 				type: "item"
 			}]
-			x: -2.0d
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["27C34074704FFB5B"]
+			id: "782B3E5CCEF8278C"
+			shape: "circle"
+			tasks: [
+				{
+					id: "4C5BE93219131F4D"
+					item: "gtceu:lead_dust"
+					type: "item"
+				}
+				{
+					id: "4BA31B80D2FFC16E"
+					item: "gtceu:lead_ingot"
+					type: "item"
+				}
+			]
+			title: "Lead"
+			x: -12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["68B674DDCBC1188F"]
+			id: "23FD9AFC6E53B427"
+			tasks: [{
+				id: "5B62841CB866AAA4"
+				item: "gtceu:lubricant_bucket"
+				type: "item"
+			}]
+			x: -8.0d
 			y: -5.0d
 		}
 	]

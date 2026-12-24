@@ -33,7 +33,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
                 .or(Predicates.abilities(PartAbility.IMPORT_ITEMS).setMaxGlobalLimited(2).setPreviewCount(1))
                 .or(Predicates.abilities(PartAbility.EXPORT_ITEMS).setMaxGlobalLimited(6).setPreviewCount(1))
                 .or(Predicates.abilities(PartAbility.INPUT_ENERGY).setMaxGlobalLimited(1)))
-			.where('C', Predicates.blocks('create:andesite_casing'))
+			.where('C', Predicates.blocks('create:andesite_encased_shaft'))
 			.where('D', Predicates.blocks('kubejs:wroughted_pipe_casing'))
 			.where('E', Predicates.blocks('gtceu:wrought_iron_frame'))
 			.where('F', Predicates.blocks('create:chute'))

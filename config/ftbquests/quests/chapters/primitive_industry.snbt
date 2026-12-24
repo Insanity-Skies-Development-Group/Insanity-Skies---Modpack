@@ -196,19 +196,24 @@
 			id: "4FB04EF25E12F5FA"
 			optional: true
 			size: 1.0d
-			tasks: [{
-				id: "5BCFE19E51AA19BC"
-				item: "gtceu:steam_ore_factory"
-				type: "item"
-			}]
-			x: -5.5d
+			tasks: [
+				{
+					id: "5BCFE19E51AA19BC"
+					item: "gtceu:steam_ore_factory"
+					type: "item"
+				}
+				{
+					id: "52E3231F685B3F31"
+					item: "gtceu:steam_forge"
+					type: "item"
+				}
+			]
+			title: "More Steam Multis"
+			x: -7.5d
 			y: -8.0d
 		}
 		{
-			dependencies: [
-				"6916BCEF50092965"
-				"6B159D2754875C0C"
-			]
+			dependencies: ["6916BCEF50092965"]
 			description: [""]
 			id: "5F808C6A353FF66D"
 			size: 1.0d
@@ -217,7 +222,7 @@
 				item: "gtceu:steam_casting_array"
 				type: "item"
 			}]
-			x: -7.5d
+			x: -5.5d
 			y: -2.0d
 		}
 		{
@@ -244,13 +249,21 @@
 					item: "gtceu:steam_compressor"
 					type: "item"
 				}
+				{
+					id: "0E1BE3B3204BB708"
+					title: "wood"
+					type: "checkmark"
+				}
 			]
 			title: "Steam Multiblocks"
 			x: -13.5d
 			y: 2.0d
 		}
 		{
-			dependencies: ["3A3BD0ECA7FC8D38"]
+			dependencies: [
+				"3A3BD0ECA7FC8D38"
+				"61A890617E888B0D"
+			]
 			id: "40B1212619EC3444"
 			size: 1.0d
 			tasks: [{
@@ -277,19 +290,6 @@
 			}]
 			x: -19.5d
 			y: 2.0d
-		}
-		{
-			dependencies: ["3235C80BA953B772"]
-			id: "11B71B1B4A0E43A1"
-			optional: true
-			size: 1.0d
-			tasks: [{
-				id: "4B880AF575171349"
-				item: "gtceu:steam_forge"
-				type: "item"
-			}]
-			x: -7.5d
-			y: -8.0d
 		}
 		{
 			dependencies: [
@@ -489,7 +489,7 @@
 				type: "item"
 			}]
 			title: "The First \"Circuit\""
-			x: -3.5d
+			x: -1.5d
 			y: -2.0d
 		}
 		{
@@ -500,8 +500,8 @@
 				item: "minecraft:redstone"
 				type: "item"
 			}]
-			x: -7.5d
-			y: 2.0d
+			x: -3.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["3235C80BA953B772"]
@@ -512,7 +512,7 @@
 				type: "item"
 			}]
 			x: -5.5d
-			y: -6.0d
+			y: -8.0d
 		}
 		{
 			dependencies: ["3235C80BA953B772"]
@@ -543,7 +543,7 @@
 				type: "item"
 			}]
 			x: -9.5d
-			y: -2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0B6C67757BB838D3"]
@@ -592,6 +592,7 @@
 		}
 		{
 			dependencies: ["50F2743FA699173A"]
+			hide_dependent_lines: true
 			id: "61A890617E888B0D"
 			tasks: [{
 				id: "2596E0D760846294"
@@ -599,7 +600,7 @@
 				type: "item"
 			}]
 			x: -15.5d
-			y: -4.0d
+			y: -6.0d
 		}
 		{
 			dependencies: [
@@ -664,13 +665,13 @@
 				}
 			]
 			title: "T2 Slurry Byproducts"
-			x: -7.5d
+			x: -5.5d
 			y: 0.0d
 		}
 		{
 			dependencies: [
 				"45F6C44B6FC7AC55"
-				"40B1212619EC3444"
+				"6916BCEF50092965"
 			]
 			id: "1BF44956DA8D08F1"
 			tasks: [{
@@ -678,8 +679,8 @@
 				item: "gtceu:steam_slurry_strainer"
 				type: "item"
 			}]
-			x: -9.5d
-			y: 0.0d
+			x: -7.5d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -694,7 +695,7 @@
 				type: "item"
 			}]
 			x: -15.5d
-			y: -6.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["1152148CB39D8A2B"]
@@ -711,8 +712,8 @@
 					type: "item"
 				}
 			]
-			x: -5.5d
-			y: 2.0d
+			x: -3.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["27C34074704FFB5B"]
@@ -722,7 +723,7 @@
 				item: "minecraft:gold_ingot"
 				type: "item"
 			}]
-			x: -5.5d
+			x: -1.5d
 			y: 0.0d
 		}
 		{
@@ -750,8 +751,8 @@
 				item: "create:electron_tube"
 				type: "item"
 			}]
-			x: -3.5d
-			y: 0.0d
+			x: -1.5d
+			y: -4.0d
 		}
 		{
 			dependencies: [
@@ -768,13 +769,10 @@
 				type: "item"
 			}]
 			x: -3.5d
-			y: 2.0d
+			y: -6.0d
 		}
 		{
-			dependencies: [
-				"6916BCEF50092965"
-				"6B159D2754875C0C"
-			]
+			dependencies: ["6916BCEF50092965"]
 			id: "772AA9EB3C96D758"
 			tasks: [{
 				id: "5788AADAA42F23E7"
@@ -782,7 +780,7 @@
 				type: "item"
 			}]
 			x: -5.5d
-			y: -2.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["19A0099F62CB5FF1"]
@@ -812,8 +810,8 @@
 				}
 			]
 			title: "Ceramic Molds"
-			x: -2.5d
-			y: 1.0d
+			x: -3.5d
+			y: -8.0d
 		}
 		{
 			dependencies: ["0B6C67757BB838D3"]
@@ -835,7 +833,7 @@
 				type: "item"
 			}]
 			x: -5.5d
-			y: -4.0d
+			y: -6.0d
 		}
 		{
 			dependencies: [
@@ -892,11 +890,22 @@
 			y: -4.0d
 		}
 		{
-			dependencies: ["3A3BD0ECA7FC8D38"]
+			dependencies: ["40B1212619EC3444"]
 			id: "78BC939D08953B1B"
 			tasks: [{
 				id: "1516EDD26ED5FE79"
 				item: "gtceu:primitive_hatch"
+				type: "item"
+			}]
+			x: -9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3A3BD0ECA7FC8D38"]
+			id: "5082D0E6BEBA439B"
+			tasks: [{
+				id: "6627762CB997C4BC"
+				item: "gtceu:large_composter"
 				type: "item"
 			}]
 			x: -11.5d

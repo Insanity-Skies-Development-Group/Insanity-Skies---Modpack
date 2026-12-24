@@ -2,7 +2,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
 //T1
     event
         .create('large_boiler_t1', 'multiblock')
-        .machine((holder) => new $BoilerMachine(holder, 1200, 1)) //hard coded, doesnt scale w/ config
+        .machine((holder) => new $BoilerMachine(holder, 1600, 1)) //hard coded, doesnt scale w/ config
         .rotationState(RotationState.ALL)
         .recipeType('large_boiler')
 		.appearanceBlock(() => Block.getBlock('gtceu:steam_machine_casing'))
@@ -29,7 +29,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
 //T2
     event
         .create('large_boiler_t2', 'multiblock')
-        .machine((holder) => new $BoilerMachine(holder, 2400, 1)) //hard coded, doesnt scale w/ config
+        .machine((holder) => new $BoilerMachine(holder, 3200, 1)) //hard coded, doesnt scale w/ config
         .rotationState(RotationState.ALL)
         .recipeType('large_boiler')
 		.appearanceBlock(() => Block.getBlock('kubejs:high_steam_machine_casing'))
@@ -57,7 +57,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
 //T3
     event
         .create('large_boiler_t3', 'multiblock')
-        .machine((holder) => new $BoilerMachine(holder, 3600, 2)) //hard coded, doesnt scale w/ config
+        .machine((holder) => new $BoilerMachine(holder, 4800, 2)) //hard coded, doesnt scale w/ config
         .rotationState(RotationState.ALL)
         .recipeType('large_boiler')
 		.appearanceBlock(() => Block.getBlock('kubejs:refractory_machine_casing'))

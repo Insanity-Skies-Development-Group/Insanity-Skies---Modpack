@@ -2,7 +2,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
     event
         .create('steam_assembler')
         .category('steam')
-        .setMaxIOSize(8, 1, 1, 0)
+        .setMaxIOSize(6, 1, 2, 0)
         .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, FillDirection.LEFT_TO_RIGHT)
         .setSound(GTSoundEntries.ASSEMBLER);
 });
@@ -11,9 +11,9 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
 
     event
         .create('steam_assembler', 'multiblock')
-        .machine((holder) => new $SteamMulti(holder, 1, 2)) //to fix scaler as a config in multi in addition to fluid compat
-        .rotationState(RotationState.ALL)
+        .machine((holder) => new $SteamMulti(holder, 1, 2))
         .recipeType('steam_assembler')
+        .rotationState(RotationState.ALL)
 		.appearanceBlock(() => Block.getBlock('kubejs:high_steam_machine_casing'))
         .recipeModifier((machine, recipe) => $SteamMulti.recipeModifier(machine, recipe), true)
         .pattern(definition => FactoryBlockPattern.start()

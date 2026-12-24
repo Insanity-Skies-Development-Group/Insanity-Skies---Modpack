@@ -252,4 +252,58 @@ ServerEvents.recipes((event) => {
             S: 'minecraft:stick'
         });
 
+    event.recipes.create
+        .mechanical_crafting('kubejs:logistic_contraption', [
+            'BGGGB',
+            'ISCSI',
+            'IRPRI',
+            'BIVIB'
+        ], {
+            B: 'gtceu:silver_bolt',
+            G: 'minecraft:glass_pane',
+            I: 'gtceu:iron_plate',
+            S: 'gtceu:silver_screw',
+            C: 'gtceu:cadmium_dust',
+            R: 'gtceu:small_copper_spring',
+            P: 'gtceu:iron_spring',
+            V: 'gtceu:silver_plate'
+        })
+        .id('insanity_skies:mechanical_crafting/logistic_contraption');
+
+    event.recipes.gtceu
+        .alloy_smelter(id('rose_quartz'))
+        .itemInputs('7x minecraft:redstone','2x gtceu:quartzite_gem')
+        .itemOutputs('2x create:rose_quartz')
+        .duration(360)
+        .EUt(GTValues.VHA[GTValues.LV]);
+
+    event.recipes.gtceu
+        .compressor(id('polished_rose_quartz'))
+        .itemInputs('1x create:rose_quartz')
+        .itemOutputs('1x create:polished_rose_quartz')
+        .duration(400)
+        .EUt(GTValues.VA[GTValues.ULV]);
+
+    let tube = 'gtceu:glass_tube';
+    event.recipes.create
+        .sequenced_assembly([Item.of(`create:electron_tube`)], tube, [
+            event.recipes.createDeploying(tube, [tube, `create:polished_rose_quartz`]),
+            event.recipes.createCutting(tube, tube),
+            event.recipes.createDeploying(tube, [tube, `gtceu:nickeled_gray_iron_plate`]),
+            event.recipes.createDeploying(tube, [tube, `gtceu:iron_bolt`]),
+            event.recipes.createDeploying(tube, [tube, `gtceu:iron_bolt`]),
+            event.recipes.createPressing(tube, tube)
+        ])
+        .transitionalItem(tube)
+        .loops(1)
+        .id('insanity_skies:sequenced_assembly/electron_tube');
+    
+    event.recipes.gtceu
+        .steam_assembler(id('integrated_contraption'))
+        .itemInputs('3x gtceu:gold_plate','2x kubejs:logistic_contraption','gtceu:gold_spring','2x create:electron_tube','2x gtceu:electrum_bolt')
+        .inputFluids('gtceu:tin_alloy 216')
+        .itemOutputs('kubejs:integrated_contraption')
+        .duration(400)
+        .EUt(GTValues.VA[GTValues.LV]);
+
 });

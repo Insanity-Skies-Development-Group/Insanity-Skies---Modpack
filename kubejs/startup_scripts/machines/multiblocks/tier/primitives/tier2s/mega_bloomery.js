@@ -44,7 +44,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .where('C', Predicates.blocks('gtceu:steel_frame'))
             .where('D', Predicates.blocks('kubejs:primitive_heat_escape_casing'))
             .where('E', Predicates.blocks('gtceu:steel_pipe_casing'))
-            .where('F', Predicates.blocks('create:andesite_casing'))
+            .where('F', Predicates.blocks('create:andesite_encased_shaft'))
             .where('G', Predicates.blocks('gtceu:steel_gearbox'))
             .where('@', Predicates.controller(Predicates.blocks(definition.get())))
             .build()

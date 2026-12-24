@@ -11,7 +11,7 @@
 // 	.where(' ', Predicates.any())
 // 	.where('D', Predicates.blocks('gtceu:copper_frame'))
 // 	.where('E', Predicates.blocks('kubejs:generator_coil_block'))
-// 	.where('F', Predicates.blocks('create:andesite_casing').exact(1).or(wroughted_casing))
+// 	.where('F', Predicates.blocks('create:andesite_encased_shaft').exact(1).or(wroughted_casing))
 // 	.where('G', Predicates.blocks('gtceu:magnetic_iron_block'))
 // 	.where('@', Predicates.controller(Predicates.blocks(definition.get())))
 //     .build()

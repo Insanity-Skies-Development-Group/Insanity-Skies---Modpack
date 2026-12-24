@@ -45,7 +45,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
                 .addTooltips(Component.translatable("gtceu.multiblock.pattern.location_end")))
             .build()
         )
-        ["partSorter(java.util.function.Function)"]((mc) => $AssemblyLineMulti.partSorter(mc))
+        ["partSorter(java.util.function.Function)"]((holder) => $AssemblyLineMulti.partSorter(holder))
         .workableCasingModel('kubejs:block/casings/wroughted/machine_casing','gtceu:block/machines/assembler');
 
 });

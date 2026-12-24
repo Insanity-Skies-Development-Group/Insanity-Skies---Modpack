@@ -4,7 +4,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
         .create('steam_furnace', 'multiblock')
         .machine((holder) => new $SteamMulti(holder, 1.2, 8))
         .rotationState(RotationState.ALL)
-        .recipeType('smelting')
+        .recipeType('electric_furnace')
         .recipeModifier((machine, recipe) => $SteamMulti.recipeModifier(machine, recipe), true)
 		.appearanceBlock(() => Block.getBlock('gtceu:steam_machine_casing'))
         .pattern(definition => FactoryBlockPattern.start()

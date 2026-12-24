@@ -25,7 +25,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .aisle('AAA', 'A@A', 'AAA') 
             .where('A', Predicates.blocks('kubejs:refractory_machine_casing')
                 .or(Predicates.blocks('gtceu:primitive_hatch').setMaxGlobalLimited(2).setPreviewCount(1)))
-            .where('B', Predicates.blocks('create:andesite_casing')) //kinetic hatch
+            .where('B', Predicates.blocks('create:andesite_encased_shaft')) //kinetic hatch
             .where('C', Predicates.blocks('gtceu:tempered_glass'))
             .where('D', Predicates.blocks('kubejs:wroughted_pipe_casing'))
             .where('@', Predicates.controller(Predicates.blocks(definition.get())))

@@ -2,7 +2,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
 
     event
         .create('steam_alloyer', 'multiblock')
-        .machine((holder) => new $SteamMulti(holder, 2.5, 4)) //to fix scaler as a config in multi in addition to fluid compat
+        .machine((holder) => new $SteamMulti(holder, 2.5, 4))
         .rotationState(RotationState.ALL)
         .recipeType('alloy_smelter')
 		.appearanceBlock(() => Block.getBlock('kubejs:high_steam_machine_casing'))

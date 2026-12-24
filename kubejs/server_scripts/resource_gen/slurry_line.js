@@ -102,8 +102,8 @@ ServerEvents.recipes((event) => {
             .inputFluids('minecraft:lava 50')
             .itemInputs(`gtceu:${t1}_residue_dust`)
             .itemOutputs(`create:${t2}`)
-            .duration(160)
-            .EUt(GTValues.VHA[GTValues.LV]);
+            .duration(30)
+            .EUt(GTValues.VA[GTValues.LV]);
 
         //t2 dust
         event.recipes.gtceu

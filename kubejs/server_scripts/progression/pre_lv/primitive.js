@@ -297,7 +297,7 @@ ServerEvents.recipes((event) => {
 
     event.remove({ id: 'minecraft:flint_and_steel' });
     event
-        .shapeless(Item.of('minecraft:flint_and_steel'), ['gtceu:gray_iron_ring', 'minecraft:flint'])
+        .shapeless(Item.of('minecraft:flint_and_steel'), ['minecraft:flint', 'gtceu:small_gray_iron_gear', 'gtceu:small_iron_spring'])
         .id('insanity_skies:shapeless/flint_and_steel');
 
     event

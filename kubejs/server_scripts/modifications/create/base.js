@@ -934,7 +934,7 @@ ServerEvents.recipes((event) => {
     });
 
     event
-        .shaped('2x create:blaze_cake_base', [
+        .shaped('3x create:blaze_cake_base', [
             'B B',
             'BBB'
         ], {
