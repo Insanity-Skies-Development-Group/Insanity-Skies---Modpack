@@ -250,13 +250,13 @@
 					type: "item"
 				}
 				{
-					id: "0E1BE3B3204BB708"
-					title: "wood"
-					type: "checkmark"
-				}
-				{
 					id: "24CB414BB73E0511"
 					item: "gtceu:high_pressure_steam_hammer"
+					type: "item"
+				}
+				{
+					id: "4F3AEBEE400C654A"
+					item: "gtceu:steam_lumberyard"
 					type: "item"
 				}
 			]
@@ -377,7 +377,7 @@
 				item: "kubejs:logistic_contraption"
 				type: "item"
 			}]
-			x: -13.5d
+			x: -11.5d
 			y: -8.0d
 		}
 		{
@@ -477,7 +477,7 @@
 				}
 			]
 			title: "Silver"
-			x: -15.5d
+			x: -13.5d
 			y: -8.0d
 		}
 		{
@@ -536,8 +536,8 @@
 				}
 			]
 			title: "Bulk Processing"
-			x: -9.5d
-			y: -8.0d
+			x: -5.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["772AA9EB3C96D758"]
@@ -578,7 +578,7 @@
 				}
 			]
 			title: "Tom's Storage"
-			x: -11.5d
+			x: -9.5d
 			y: -8.0d
 		}
 		{
@@ -801,7 +801,7 @@
 				}
 			]
 			title: "Ceramic Molds"
-			x: -5.5d
+			x: -1.5d
 			y: -6.0d
 		}
 		{

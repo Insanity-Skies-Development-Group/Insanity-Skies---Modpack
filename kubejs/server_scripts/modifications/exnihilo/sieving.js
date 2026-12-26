@@ -97,7 +97,7 @@ ServerEvents.recipes((event) => {
     // });
 
     // Rooted Dirt
-    ['carrot', 'potato', 'melon_seeds', 'pumpkin_seeds', 'beetroot_seeds', 'bamboo'].forEach((Crop) => {
+    ['carrot', 'potato', 'melon_seeds', 'pumpkin_seeds', 'beetroot_seeds', 'bamboo', 'fern'].forEach((Crop) => {
         sieve('flint', 0.15, rDirt, `minecraft:${Crop}`, false);
     });
     sieve('flint', 0.1, rDirt, 'exnihilosequentia:grass_seeds', false);

@@ -373,11 +373,11 @@ machines:
   smallBoilers:
     # The amount of steam a Steam Solid Boiler produces per second at max temperature.
     # Default: 120
-    solidBoilerBaseOutput: 240
+    solidBoilerBaseOutput: 500
 
     # The amount of steam a High Pressure Steam Solid Boiler produces per second at max temperature.
     # Default: 300
-    hpSolidBoilerBaseOutput: 640
+    hpSolidBoilerBaseOutput: 1000
 
     # The amount of steam a Steam Liquid Boiler produces per second at max temperature.
     # Default: 240
@@ -385,7 +385,7 @@ machines:
 
     # The amount of steam a High Pressure Steam Liquid Boiler produces per second at max temperature.
     # Default: 600
-    hpLiquidBoilerBaseOutput: 1280
+    hpLiquidBoilerBaseOutput: 1600
 
     # The amount of steam a Steam Solar Boiler produces per second at max temperature.
     # Default: 120

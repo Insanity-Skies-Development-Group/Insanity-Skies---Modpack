@@ -716,7 +716,13 @@
 					item: "exnihilosequentia:grass_seeds"
 					type: "item"
 				}
+				{
+					id: "7782EFCB38A21817"
+					item: "minecraft:fern"
+					type: "item"
+				}
 			]
+			title: "All the \"Crops\""
 			x: -7.5d
 			y: -13.0d
 		}

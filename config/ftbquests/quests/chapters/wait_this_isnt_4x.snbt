@@ -36,7 +36,7 @@
 				item: "gtceu:reinforced_blast_furnace"
 				type: "item"
 			}]
-			x: -2.0d
+			x: 0.0d
 			y: -1.0d
 		}
 		{
@@ -197,7 +197,7 @@
 				item: "gtceu:ulv_robot_arm"
 				type: "item"
 			}]
-			x: -6.0d
+			x: -4.0d
 			y: -1.0d
 		}
 		{
@@ -209,7 +209,7 @@
 				item: "gtceu:ulv_electric_piston"
 				type: "item"
 			}]
-			x: -8.0d
+			x: -6.0d
 			y: -1.0d
 		}
 		{
@@ -304,8 +304,8 @@
 				item: "gtceu:terminal"
 				type: "item"
 			}]
-			x: -13.0d
-			y: -4.0d
+			x: -14.0d
+			y: -1.0d
 		}
 		{
 			dependencies: [
@@ -385,7 +385,7 @@
 				item: "gtceu:potin_ingot"
 				type: "item"
 			}]
-			x: -10.0d
+			x: -8.0d
 			y: -1.0d
 		}
 		{
@@ -457,7 +457,7 @@
 				item: "gtceu:ulv_electric_motor"
 				type: "item"
 			}]
-			x: -8.0d
+			x: -6.0d
 			y: -3.0d
 		}
 		{
@@ -469,7 +469,7 @@
 				item: "gtceu:ulv_conveyor_module"
 				type: "item"
 			}]
-			x: -6.0d
+			x: -4.0d
 			y: -3.0d
 		}
 		{
@@ -481,7 +481,7 @@
 				item: "gtceu:magnetic_iron_rod"
 				type: "item"
 			}]
-			x: -10.0d
+			x: -8.0d
 			y: -3.0d
 		}
 		{
@@ -490,6 +490,7 @@
 				"5C764F939DCEA2B4"
 				"0A8FE243A5A8CC64"
 				"25CF772EEF3C863A"
+				"0F30A5D87EE3BDF2"
 			]
 			id: "74BB91295B6B22F0"
 			shape: "gear"
@@ -499,7 +500,7 @@
 				item: "gtceu:machine_assembly_array"
 				type: "item"
 			}]
-			x: -4.0d
+			x: -2.0d
 			y: -3.0d
 		}
 		{
@@ -513,7 +514,7 @@
 				item: "create:blaze_burner"
 				type: "item"
 			}]
-			x: -14.0d
+			x: -12.0d
 			y: -1.0d
 		}
 		{
@@ -532,8 +533,8 @@
 				}
 			]
 			title: "Easy Superheating"
-			x: -13.0d
-			y: -2.0d
+			x: -12.0d
+			y: -3.0d
 		}
 		{
 			dependencies: [
@@ -751,15 +752,15 @@
 			y: -11.0d
 		}
 		{
-			dependencies: ["3A1AE7329B090F5C"]
+			dependencies: ["73CD76CEA3D91EED"]
 			id: "67F333F9B54D7CC6"
 			tasks: [{
 				id: "26A7D75A6EF02CF6"
 				item: "gtceu:larger_stone_barrel"
 				type: "item"
 			}]
-			x: -4.0d
-			y: -5.0d
+			x: -15.0d
+			y: -6.0d
 		}
 		{
 			dependencies: [
@@ -852,7 +853,7 @@
 				item: "gtceu:electric_sieving_array"
 				type: "item"
 			}]
-			x: -4.0d
+			x: -2.0d
 			y: -1.0d
 		}
 		{
@@ -916,7 +917,7 @@
 				}
 			]
 			title: "Lead"
-			x: -12.0d
+			x: -10.0d
 			y: -3.0d
 		}
 		{
@@ -928,6 +929,29 @@
 				type: "item"
 			}]
 			x: -8.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"5B5C6DD98E119D94"
+				"7CD00805074FEA0D"
+			]
+			id: "0F30A5D87EE3BDF2"
+			shape: "circle"
+			subtitle: "Not Needed in PreAlpha"
+			tasks: [
+				{
+					id: "1256F24396B12F06"
+					item: "gtceu:basic_studiary"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1B528A6DFAE85761"
+					type: "checkmark"
+				}
+			]
+			x: -4.0d
 			y: -5.0d
 		}
 	]
