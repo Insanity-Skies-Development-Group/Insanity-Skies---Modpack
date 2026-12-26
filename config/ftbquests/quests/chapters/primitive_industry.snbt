@@ -254,6 +254,11 @@
 					title: "wood"
 					type: "checkmark"
 				}
+				{
+					id: "24CB414BB73E0511"
+					item: "gtceu:high_pressure_steam_hammer"
+					type: "item"
+				}
 			]
 			title: "Steam Multiblocks"
 			x: -13.5d
@@ -535,14 +540,14 @@
 			y: -8.0d
 		}
 		{
-			dependencies: ["4A9BD3945A0A1E9D"]
+			dependencies: ["772AA9EB3C96D758"]
 			id: "415F174AB3A1BE12"
 			tasks: [{
 				id: "2EBA19EB484B7CA2"
 				item: "exnihilosequentia:iron_mesh"
 				type: "item"
 			}]
-			x: -9.5d
+			x: -7.5d
 			y: 0.0d
 		}
 		{
@@ -728,20 +733,6 @@
 		}
 		{
 			dependencies: [
-				"0091DD5DAE9FDF9C"
-				"45F6C44B6FC7AC55"
-			]
-			id: "2C0549BAD57F30C5"
-			tasks: [{
-				id: "08C17474EACFA9F0"
-				item: "gtceu:high_pressure_steam_hammer"
-				type: "item"
-			}]
-			x: -13.5d
-			y: -6.0d
-		}
-		{
-			dependencies: [
 				"12B19BAA5DB8DC5D"
 				"0D18A28F0FF10EEA"
 			]
@@ -779,8 +770,8 @@
 				item: "gtceu:steam_liquifier"
 				type: "item"
 			}]
-			x: -5.5d
-			y: -4.0d
+			x: -9.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["19A0099F62CB5FF1"]
@@ -810,8 +801,8 @@
 				}
 			]
 			title: "Ceramic Molds"
-			x: -3.5d
-			y: -8.0d
+			x: -5.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["0B6C67757BB838D3"]
@@ -833,7 +824,7 @@
 				type: "item"
 			}]
 			x: -5.5d
-			y: -6.0d
+			y: -4.0d
 		}
 		{
 			dependencies: [
@@ -843,31 +834,22 @@
 			id: "3C25FBF49B065F37"
 			tasks: [
 				{
-					id: "29263440232AD3B7"
-					title: "Kineto Steam Multis"
-					type: "checkmark"
-				}
-				{
-					id: "72A32A9852095ACF"
-					title: "\"lathe\""
-					type: "checkmark"
-				}
-				{
-					id: "28DAAC2D9A4A2012"
-					title: "mold former \"pipes\""
-					type: "checkmark"
-				}
-				{
-					id: "0A0A37A462087182"
-					title: "extrude \"assembly\""
-					type: "checkmark"
-				}
-				{
 					id: "1B73DAA45DD6F614"
 					item: "gtceu:steam_cutter"
 					type: "item"
 				}
+				{
+					id: "532AF9B2123EAE67"
+					item: "gtceu:steam_lathe"
+					type: "item"
+				}
+				{
+					id: "569AA06CF3EE3527"
+					item: "gtceu:steam_extrusury"
+					type: "item"
+				}
 			]
+			title: "Kineto-Steam Multiblocks"
 			x: -9.5d
 			y: -6.0d
 		}
@@ -898,7 +880,7 @@
 				type: "item"
 			}]
 			x: -9.5d
-			y: 2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3A3BD0ECA7FC8D38"]

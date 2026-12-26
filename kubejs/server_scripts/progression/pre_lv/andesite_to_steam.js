@@ -91,7 +91,7 @@ ServerEvents.recipes((event) => {
 
     event
         .shapeless(Item.of('gtceu:wood_plate', 2), [
-            '#forge:tools/files',
+            '#forge:tools/axes',
             '#minecraft:planks',
             '#minecraft:planks',
             '#minecraft:planks',
@@ -170,20 +170,6 @@ ServerEvents.recipes((event) => {
         .mixing('3x gtceu:bronze_dust', ['1x gtceu:tin_dust', '3x gtceu:copper_dust'])
         .heatRequirement('lowheated')
         .id('insanity_skies:create_mixer/bronze_dust');
-
-    event.recipes.create
-        .mechanical_crafting('exnihilosequentia:flint_mesh',[
-            'FSFSF', 
-            'SRSRS', 
-            'FSFSF', 
-            'SRSRS', 
-            'FSFSF',
-        ],{
-            F: 'minecraft:flint',
-            R: 'gtceu:tin_ring',
-            S: '#forge:string',
-        })
-        .id('insanity_skies:mechanical_crafting/flint_mesh');
 
     // event.recipes.create
     //     .mechanical_crafting('gtceu:ulv_barrel', [

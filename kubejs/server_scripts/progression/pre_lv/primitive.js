@@ -345,18 +345,6 @@ ServerEvents.recipes((event) => {
     event.recipes.create.cutting(['kubejs:plant_fibers'], 'kubejs:straw').id('insanity_skies:cutting/plant_fibers');
     event.recipes.create.cutting(['kubejs:straw'], 'kubejs:bark').id('insanity_skies:cutting/straw');
 
-    event.remove({ output: 'exnihilosequentia:string_mesh' });
-    event
-        .shaped(Item.of('exnihilosequentia:string_mesh'), [
-            'SSS', 
-            'SCS', 
-            'SSS'
-        ], {
-            S: '#forge:string',
-            C: 'kubejs:canvas',
-        })
-        .id(`insanity_skies:shaped/ens_string_mesh`);
-
     event.remove({ id: 'minecraft:kjs/gtceu_wood_plate' });
 
     // Bricks

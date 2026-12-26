@@ -279,7 +279,7 @@ ServerEvents.recipes((event) => {
 
     event.recipes.gtceu
         .compressor(id('polished_rose_quartz'))
-        .itemInputs('1x create:rose_quartz')
+        .itemInputs('2x create:rose_quartz')
         .itemOutputs('1x create:polished_rose_quartz')
         .duration(400)
         .EUt(GTValues.VA[GTValues.ULV]);
@@ -300,7 +300,8 @@ ServerEvents.recipes((event) => {
     
     event.recipes.gtceu
         .steam_assembler(id('integrated_contraption'))
-        .itemInputs('3x gtceu:gold_plate','2x kubejs:logistic_contraption','gtceu:gold_spring','2x create:electron_tube','2x gtceu:electrum_bolt')
+        .itemInputs('3x gtceu:gold_plate','2x kubejs:logistic_contraption','gtceu:gold_spring',
+            '2x create:electron_tube','2x gtceu:electrum_bolt')
         .inputFluids('gtceu:tin_alloy 216')
         .itemOutputs('kubejs:integrated_contraption')
         .duration(400)
