@@ -121,4 +121,20 @@ ServerEvents.recipes(event => {
         event.remove({ id: `gtceu:centrifuge/${item}` });
     });
 
+    const MixerRemovalItems = [ 'stainless_steel', 'rose_gold', 'molybdenum_disilicide', 'niobium_titanium', 'mercury_barium_calcium_cuprate', 'rtm_alloy', 'ultimet', 'nichrome', 
+        'ruridit', 'energium', 'kanthal','graphene', 'rad_away', 'ender_pearl', 'titanium_carbide', 'uranium_triplatinum', 'tantalum_carbide', 'ferrite_mixture', 'ruthenium_trinium_americium_neutronate', 
+        'sterling_silver', 'lapotron', 'rhodium_plated_palladium', 'tungsten_steel', 'indium_tin_barium_titanium_cuprate', 'vanadium_gallium', 'magnesium_diboride', 'naquadah_alloy', 'vanadium_steel', 
+        'stainless_steel', 'hsse', 'hssg', 'hsss', 'samarium_iron_arsenic_oxide', 'hsla_steel', '', 'enriched_naquadah_trinium_europium_duranide', 'tungsten_carbide', 'osmiridium', 'uranium_rhodium_dinaquadide'
+     ];
+    MixerRemovalItems.forEach((item) => {
+        event.remove({ output: `gtceu:${item}_dust` });
+    });
+
+    const MixerRemovalFluids = [ 'diesel', 'cetane_boosted_diesel', 'gelatin_mixture', 'sapphire_slurry', 'ruby_slurry', 'indium_concentrate', 'pcb_coolant',
+         'acidic_enriched_naquadah_solution', 'raw_growth_medium', 'green_sapphire_slurry'
+    ];
+    MixerRemovalFluids.forEach((item) => {
+        event.remove({ output: Fluid.of(`gtceu:${item}`) });
+    });
+    
 });
