@@ -22,8 +22,7 @@ ServerEvents.recipes(event => {
         /*'systeams:frost_boiler'*/, 'exnihilosequentia:golden_mesh', 'minecraft:mycelium', /*'thermal:gunpowder_4', 'thermal:dirt_crafting', '#thermal:rockwool',*/ 'create:brass_block', 'create:zinc_block',
         /*'createdieselgenerators:wire_cutters', 'createdieselgenerators:hammer', 'createdieselgenerators:pumpjack_hole', 'createdieselgenerators:bulk_fermenter',
         'createdieselgenerators:chemical_turret',*/ 'create:andesite_alloy', /*'thermal:device_xp_condenser', 'vintage:vanadium_block'*/
-        // Following 2 to be removed for Zeta/Eta due to exploits and bugs
-        // 'gtceu:me_pattern_buffer_proxy', 'gtceu:me_pattern_buffer',
+    
     ];
     const toRemoveId = [/*'thermal:slime_mushroom_spores', 'thermal_extra:sticky_ball_to_paper', 'farmersdelight:paper_from_tree_bark',*/ 'create:pressing/sugar_cane',
         'exnihilo:fluid_item/ens_slime', 'gtceu:shaped/good_circuit_board', /*'thermal:rubber_from_vine', 'thermal:rubber_from_dandelion', 'thermal:smelting/cured_rubber_from_smelting',*/
@@ -106,5 +105,36 @@ ServerEvents.recipes(event => {
     event.remove({ id: /create:crushing\/.*horse_armor/});
 
     event.remove({ id: 'minecraft:minecart' });
+
+    event.remove({ id: /gtceu:alloy_smelter\/.*_dust.*/ });
+    event.remove({ id: /gtceu:alloy_smelter\/.*annealed_.*/ });
+    event.remove({ id: /gtceu:alloy_smelter\/.*iron_.*/ });
+
+    event.remove({ id: /gtceu:shaped\/.*mortar_grind.*/ });
+
+    const CentrifugeRemoval = [ 'ruby_slurry_centrifuging', 'gelatin', 'ender_air_separation', 'sapphire_slurry_centrifuging', 'uranium_238_separation', 'plutonium_239_separation',
+         'lava_separation', 'stone_dust_separation', 'uranium_hexafluoride_separation', 'soul_sand_separation', 'impure_naquadria_solution_separation', 'nether_air_separation', 
+         'glowstone_separation', 'acidic_enriched_naquadah_separation', 'pgs_separation', 'iridium_metal_residue_separation', 'deuterium_separation', 'helium_separation', 
+         'impure_enriched_naquadah_solution_separation', 'acidic_naquadria_solution_separation', 'metal_mixture_separation'
+    ];
+    CentrifugeRemoval.forEach((item) => {
+        event.remove({ id: `gtceu:centrifuge/${item}` });
+    });
+
+    const MixerRemovalItems = [ 'stainless_steel', 'rose_gold', 'molybdenum_disilicide', 'niobium_titanium', 'mercury_barium_calcium_cuprate', 'rtm_alloy', 'ultimet', 'nichrome', 
+        'ruridit', 'energium', 'kanthal','graphene', 'rad_away', 'ender_pearl', 'titanium_carbide', 'uranium_triplatinum', 'tantalum_carbide', 'ferrite_mixture', 'ruthenium_trinium_americium_neutronate', 
+        'sterling_silver', 'lapotron', 'rhodium_plated_palladium', 'tungsten_steel', 'indium_tin_barium_titanium_cuprate', 'vanadium_gallium', 'magnesium_diboride', 'naquadah_alloy', 'vanadium_steel', 
+        'stainless_steel', 'hsse', 'hssg', 'hsss', 'samarium_iron_arsenic_oxide', 'hsla_steel', '', 'enriched_naquadah_trinium_europium_duranide', 'tungsten_carbide', 'osmiridium', 'uranium_rhodium_dinaquadide'
+     ];
+    MixerRemovalItems.forEach((item) => {
+        event.remove({ output: `gtceu:${item}_dust` });
+    });
+
+    const MixerRemovalFluids = [ 'diesel', 'cetane_boosted_diesel', 'gelatin_mixture', 'sapphire_slurry', 'ruby_slurry', 'indium_concentrate', 'pcb_coolant',
+         'acidic_enriched_naquadah_solution', 'raw_growth_medium', 'green_sapphire_slurry'
+    ];
+    MixerRemovalFluids.forEach((item) => {
+        event.remove({ output: Fluid.of(`gtceu:${item}`) });
+    });
     
 });
