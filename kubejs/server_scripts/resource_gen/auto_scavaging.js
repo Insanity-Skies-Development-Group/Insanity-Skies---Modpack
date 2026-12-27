@@ -15,7 +15,7 @@ ServerEvents.recipes((event) => {
         .adjacentBlocks('minecraft:coarse_dirt')
         .duration(20);
 
-    event.recipes.gtceu
+    event.recipes.gtceu//make kinetic
         .large_auto_scavenger(id(`flint`))
         .notConsumable('minecraft:coarse_dirt')
         .itemOutputs('minecraft:flint')

@@ -12,7 +12,7 @@
 		shape: "circle"
 		size: 1.25d
 		x: -14.0d
-		y: -3.0d
+		y: -5.0d
 	}]
 	quests: [
 		{
@@ -101,10 +101,7 @@
 			y: -7.0d
 		}
 		{
-			dependencies: [
-				"3A1AE7329B090F5C"
-				"25CF772EEF3C863A"
-			]
+			dependencies: ["3A1AE7329B090F5C"]
 			id: "218ACEFEBECC31E9"
 			size: 1.0d
 			tasks: [{
@@ -253,7 +250,7 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: -6.95d
+			y: -7.0d
 		}
 		{
 			dependencies: ["6BE934F78E8CEC85"]
@@ -281,9 +278,8 @@
 		}
 		{
 			dependencies: [
-				"4C9BF86B532F48A1"
 				"301FF7F900A30DC7"
-				"25CF772EEF3C863A"
+				"2C2CF65602A4939F"
 			]
 			id: "6BE934F78E8CEC85"
 			shape: "gear"
@@ -294,10 +290,10 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: -5.0d
+			y: -3.0d
 		}
 		{
-			dependencies: ["771228FABFF32E86"]
+			dependencies: ["53ECB443BF400357"]
 			id: "2B34E1BC6FC71B04"
 			tasks: [{
 				id: "0E888EF5B4E88F4D"
@@ -305,7 +301,7 @@
 				type: "item"
 			}]
 			x: -14.0d
-			y: -1.0d
+			y: -9.0d
 		}
 		{
 			dependencies: [
@@ -325,8 +321,8 @@
 					type: "item"
 				}
 			]
-			x: -14.0d
-			y: -9.0d
+			x: -12.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["2E27CCDF1CEBFE28"]
@@ -336,8 +332,8 @@
 				item: "gtceu:fungal_concrete_bucket"
 				type: "item"
 			}]
-			x: -15.0d
-			y: -8.0d
+			x: -14.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["2F9335FA3F1AE87A"]
@@ -347,8 +343,8 @@
 				item: "gtceu:refractory_heat_clay_dust"
 				type: "item"
 			}]
-			x: -14.0d
-			y: -11.0d
+			x: -10.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["27C34074704FFB5B"]
@@ -367,8 +363,8 @@
 				}
 			]
 			title: "Insulating Sediments"
-			x: -12.0d
-			y: -11.0d
+			x: -8.0d
+			y: -1.0d
 		}
 		{
 			dependencies: [
@@ -378,15 +374,14 @@
 				"782B3E5CCEF8278C"
 			]
 			id: "3149BE5A8D986443"
-			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				id: "717975F911885AA4"
 				item: "gtceu:potin_ingot"
 				type: "item"
 			}]
-			x: -8.0d
-			y: -1.0d
+			x: -16.0d
+			y: -3.0d
 		}
 		{
 			dependencies: [
@@ -402,7 +397,7 @@
 				item: "gtceu:red_alloy_ingot"
 				type: "item"
 			}]
-			x: -12.0d
+			x: -16.0d
 			y: -9.0d
 		}
 		{
@@ -429,10 +424,7 @@
 			y: -3.0d
 		}
 		{
-			dependencies: [
-				"3A1AE7329B090F5C"
-				"25CF772EEF3C863A"
-			]
+			dependencies: ["3A1AE7329B090F5C"]
 			id: "6D3BDC88ECCD072F"
 			size: 1.0d
 			tasks: [{
@@ -446,7 +438,6 @@
 		{
 			dependencies: [
 				"3554A7293C94B319"
-				"3149BE5A8D986443"
 				"23FD9AFC6E53B427"
 			]
 			id: "564F7A288EB2721A"
@@ -489,7 +480,6 @@
 				"6B9955C330297628"
 				"5C764F939DCEA2B4"
 				"0A8FE243A5A8CC64"
-				"25CF772EEF3C863A"
 				"0F30A5D87EE3BDF2"
 			]
 			id: "74BB91295B6B22F0"
@@ -514,8 +504,8 @@
 				item: "create:blaze_burner"
 				type: "item"
 			}]
-			x: -12.0d
-			y: -1.0d
+			x: -16.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["652D689544CF629C"]
@@ -533,8 +523,8 @@
 				}
 			]
 			title: "Easy Superheating"
-			x: -12.0d
-			y: -3.0d
+			x: -16.0d
+			y: -7.0d
 		}
 		{
 			dependencies: [
@@ -562,8 +552,8 @@
 				item: "kubejs:generator_coil_block"
 				type: "item"
 			}]
-			x: -12.0d
-			y: -5.0d
+			x: -10.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["034AF491BE41733E"]
@@ -580,7 +570,7 @@
 					type: "checkmark"
 				}
 			]
-			x: -8.0d
+			x: -10.0d
 			y: -9.0d
 		}
 		{
@@ -646,7 +636,7 @@
 				item: "gtceu:red_alloy_single_wire"
 				type: "item"
 			}]
-			x: -12.0d
+			x: -14.0d
 			y: -7.0d
 		}
 		{
@@ -660,13 +650,14 @@
 				item: "gtceu:primitive_wiremill"
 				type: "item"
 			}]
-			x: -14.0d
+			x: -12.0d
 			y: -5.0d
 		}
 		{
 			dependencies: [
 				"09627F9CBEFF9F72"
 				"5B7F29EEB08B672F"
+				"3149BE5A8D986443"
 			]
 			id: "73CD76CEA3D91EED"
 			tasks: [
@@ -682,7 +673,7 @@
 				}
 			]
 			x: -14.0d
-			y: -7.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["6D3BDC88ECCD072F"]
@@ -749,7 +740,7 @@
 				type: "checkmark"
 			}]
 			x: -8.0d
-			y: -11.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["73CD76CEA3D91EED"]
@@ -759,8 +750,8 @@
 				item: "gtceu:larger_stone_barrel"
 				type: "item"
 			}]
-			x: -15.0d
-			y: -6.0d
+			x: -12.0d
+			y: -3.0d
 		}
 		{
 			dependencies: [
@@ -806,8 +797,8 @@
 				item: "minecraft:slime_ball"
 				type: "item"
 			}]
-			x: -2.0d
-			y: -11.0d
+			x: -4.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["4C9BF86B532F48A1"]
@@ -864,8 +855,8 @@
 				item: "gtceu:ulv_machine_hull"
 				type: "item"
 			}]
-			x: -10.0d
-			y: -9.0d
+			x: -12.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["117735789BF10989"]
@@ -917,8 +908,8 @@
 				}
 			]
 			title: "Lead"
-			x: -10.0d
-			y: -3.0d
+			x: -16.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["68B674DDCBC1188F"]
@@ -936,6 +927,7 @@
 				"5B5C6DD98E119D94"
 				"7CD00805074FEA0D"
 			]
+			description: ["The Terminal does not approve of this design"]
 			id: "0F30A5D87EE3BDF2"
 			shape: "circle"
 			subtitle: "Not Needed in PreAlpha"
@@ -952,6 +944,17 @@
 				}
 			]
 			x: -4.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4C9BF86B532F48A1"]
+			id: "2C2CF65602A4939F"
+			tasks: [{
+				id: "6D66BC094569535F"
+				item: "kubejs:ulv_emitter"
+				type: "item"
+			}]
+			x: 2.0d
 			y: -5.0d
 		}
 	]

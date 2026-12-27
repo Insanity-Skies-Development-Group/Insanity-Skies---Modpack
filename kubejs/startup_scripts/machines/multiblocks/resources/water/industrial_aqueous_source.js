@@ -1,6 +1,13 @@
 GTCEuStartupEvents.registry('gtceu:recipe_type', event => {
 
-    event.create('industrial_aqueous_source')
+    event.create('industrial_aqueous_source_active')
+        .category('resource_gen')
+        .setEUIO('in')
+        .setMaxIOSize(1, 0, 0, 1)
+        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, FillDirection.LEFT_TO_RIGHT)
+        .setSound(GTSoundEntries.BATH);
+
+    event.create('industrial_aqueous_source_passive')
         .category('resource_gen')
         .setEUIO('in')
         .setMaxIOSize(1, 0, 0, 1)
@@ -14,7 +21,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
     event
         .create('industrial_aqueous_source', 'multiblock')
         .rotationState(RotationState.ALL)
-        .recipeType('industrial_aqueous_source')
+        .recipeTypes(['industrial_aqueous_source_active','industrial_aqueous_source_passive'])
 		.appearanceBlock(() => Block.getBlock('kubejs:refractory_machine_casing'))
         .pattern(definition => FactoryBlockPattern.start()
             .aisle('    BBB    ', '    BCB    ', '    BCB    ', '    BCB    ', '    BBB    ') 

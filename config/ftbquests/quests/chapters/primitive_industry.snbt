@@ -458,7 +458,7 @@
 			]
 			title: "Nickel"
 			x: -15.5d
-			y: -2.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["18EFD38E5186D9AA"]
@@ -596,7 +596,10 @@
 			y: -4.0d
 		}
 		{
-			dependencies: ["50F2743FA699173A"]
+			dependencies: [
+				"50F2743FA699173A"
+				"548D1554537B14F0"
+			]
 			hide_dependent_lines: true
 			id: "61A890617E888B0D"
 			tasks: [{
@@ -605,7 +608,7 @@
 				type: "item"
 			}]
 			x: -15.5d
-			y: -6.0d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -700,7 +703,7 @@
 				type: "item"
 			}]
 			x: -15.5d
-			y: -4.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["1152148CB39D8A2B"]

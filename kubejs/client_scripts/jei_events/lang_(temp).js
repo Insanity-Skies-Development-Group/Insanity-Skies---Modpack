@@ -5,8 +5,8 @@ ClientEvents.lang('en_us', (event) => {
     event.renameItem('exnihilosequentia:iron_mesh', 'Reinforced Mesh');
     
     event.renameItem('gtceu:matches', 'Fire Starter');
-    event.renameBlock('gtceu:steel_machine_casing', 'Nickeled-Gray Iron Machine Casing');
-    event.renameBlock('gtceu:steel_brick_casing', 'Bricked Nickeled-Gray Iron Casing');
+    event.renameBlock('gtceu:steel_machine_casing', 'Gray Iron Machine Casing');
+    event.renameBlock('gtceu:steel_brick_casing', 'Bricked Gray Iron Casing');
     event.renameItem('gtceu:tantalum_capacitor', 'Copper-Wrapped Capacitor');
 
 });

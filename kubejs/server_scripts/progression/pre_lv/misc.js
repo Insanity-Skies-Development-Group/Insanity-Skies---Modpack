@@ -401,8 +401,4 @@ ServerEvents.recipes((event) => {
     MinecraftRemoval.forEach((item) => {
         event.remove({ output: `minecraft:${item}` });
     });
-    const TomsSSRemoval = ['trim', 'open_crate', 'inventory_proxy'];
-    TomsSSRemoval.forEach((item) => {
-        event.remove({ output: `toms_storage:ts.${item}` });
-    });
 });

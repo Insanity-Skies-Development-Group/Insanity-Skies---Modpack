@@ -403,7 +403,7 @@ ServerEvents.recipes((event) => {
             C: 'kubejs:concrete_bowl',
             B: 'kubejs:stone_brick',
             H: '#forge:tools/hammers',
-            S: 'gtceu:iron_screw'
+            S: 'gtceu:iron_bolt'
         })
         .replaceIngredient('kubejs:concrete_bowl', 'minecraft:bowl')
         .id('insanity_skies:shaped/reinforced_stone_bricks');
