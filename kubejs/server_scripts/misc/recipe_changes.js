@@ -26,6 +26,36 @@ ServerEvents.recipes((event) => {
         .filling('gtceu:treated_wood_planks', [Fluid.of('gtceu:creosote', 125), '#minecraft:planks'])
         .id('insanity_skies:filling/treated_wood_planks');
 
+    event.recipes.gtceu
+        .extractor(id('mud_balls'))
+        .itemInputs('minecraft:packed_mud')
+        .itemOutputs('4x kubejs:packed_mud_ball')
+        .duration(300)
+        .EUt(GTValues.V[GTValues.ULV] / 4);
+
+    event.remove({ id: 'gtceu:compressor/clay' });
+
+    event.recipes.gtceu
+        .compressor(id('compressed_clay'))
+        .itemInputs('minecraft:clay_ball')
+        .itemOutputs('gtceu:compressed_clay')
+        .duration(80)
+        .EUt(GTValues.VH[GTValues.ULV]);
+
+    event.recipes.gtceu
+        .compressor(id('compressed_coke_clay'))
+        .itemInputs('gtceu:coke_clay_dust')
+        .itemOutputs('gtceu:compressed_coke_clay')
+        .duration(80)
+        .EUt(GTValues.VH[GTValues.ULV]);
+
+    event.recipes.gtceu
+        .compressor(id('compressed_refractory_heat_clay'))
+        .itemInputs('gtceu:refractory_heat_clay_dust')
+        .itemOutputs('kubejs:compressed_refractory_heat_clay')
+        .duration(80)
+        .EUt(GTValues.VH[GTValues.ULV]);      
+
     //certus fixes
     // [
     //     { name: `exquisite_certus_quartz_gem`, dustCount: 4 },

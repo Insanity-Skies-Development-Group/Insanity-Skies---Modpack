@@ -242,8 +242,6 @@
 		{
 			dependencies: [
 				"5D7F04E799702BAB"
-				"01D6D41D5CB2BADC"
-				"58B6F56EE2E51EF6"
 				"1AF5ABF5D4FB1244"
 			]
 			id: "4C9BF86B532F48A1"
@@ -306,8 +304,8 @@
 				item: "gtceu:terminal"
 				type: "item"
 			}]
-			x: -13.0d
-			y: -4.0d
+			x: -14.0d
+			y: -7.0d
 		}
 		{
 			dependencies: [
@@ -426,8 +424,8 @@
 				item: "gtceu:steam_alloyer"
 				type: "item"
 			}]
-			x: 1.0d
-			y: 0.0d
+			x: 4.0d
+			y: -3.0d
 		}
 		{
 			dependencies: [
@@ -451,7 +449,8 @@
 				"53ECB443BF400357"
 			]
 			id: "564F7A288EB2721A"
-			size: 1.0d
+			shape: "octagon"
+			size: 1.1d
 			tasks: [{
 				id: "38BC4EA451C41CE0"
 				item: "gtceu:ulv_electric_motor"
@@ -539,9 +538,9 @@
 			dependencies: ["79BF82580E5D979B"]
 			id: "4819398B2DCBBAFC"
 			tasks: [{
-				id: "0DED54E6D93F5F57"
-				title: "polarizer multi"
-				type: "checkmark"
+				id: "57C2D09400F1459F"
+				item: "gtceu:primitive_steam_polarizer"
+				type: "item"
 			}]
 			x: -12.0d
 			y: -3.0d
@@ -632,28 +631,6 @@
 			y: -7.0d
 		}
 		{
-			dependencies: ["4D8EFEA7036CD327"]
-			id: "58B6F56EE2E51EF6"
-			tasks: [{
-				id: "23AB272A4B1D197B"
-				item: "gtceu:tantalum_capacitor"
-				type: "item"
-			}]
-			x: -2.0d
-			y: -5.0d
-		}
-		{
-			dependencies: ["4D8EFEA7036CD327"]
-			id: "01D6D41D5CB2BADC"
-			tasks: [{
-				id: "0047FA929FAA4982"
-				item: "gtceu:inductor"
-				type: "item"
-			}]
-			x: 0.0d
-			y: -3.0d
-		}
-		{
 			dependencies: [
 				"291A793E984F63CC"
 				"28D6DED3E2390994"
@@ -717,13 +694,25 @@
 		{
 			dependencies: ["4D8EFEA7036CD327"]
 			id: "5D7F04E799702BAB"
-			tasks: [{
-				id: "626C60D711EE36D5"
-				item: "gtceu:vacuum_tube"
-				type: "item"
-			}]
-			x: -1.0d
-			y: -4.0d
+			tasks: [
+				{
+					id: "626C60D711EE36D5"
+					item: "gtceu:vacuum_tube"
+					type: "item"
+				}
+				{
+					id: "08F331EB3F1D6630"
+					item: "gtceu:tantalum_capacitor"
+					type: "item"
+				}
+				{
+					id: "57EA410D1199DFF7"
+					item: "gtceu:inductor"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["55B15054D3B78F2E"]
@@ -786,9 +775,9 @@
 			dependencies: ["2D0DE63B5BC03678"]
 			id: "432D449F5F14F122"
 			tasks: [{
-				id: "6AB3BC5C72C05EE5"
-				title: "electric slurry"
-				type: "checkmark"
+				id: "3DE57CA7C890803D"
+				item: "gtceu:electric_slurry_strainer"
+				type: "item"
 			}]
 			x: 4.0d
 			y: -7.0d
@@ -819,9 +808,9 @@
 			dependencies: ["4C9BF86B532F48A1"]
 			id: "318DFFA753A6F18D"
 			tasks: [{
-				id: "2040E00F9CB557EB"
-				title: "aquatic_gen"
-				type: "checkmark"
+				id: "24C142880690A019"
+				item: "gtceu:industrial_aqueous_source"
+				type: "item"
 			}]
 			x: 2.0d
 			y: -5.0d
@@ -852,9 +841,9 @@
 			dependencies: ["74BB91295B6B22F0"]
 			id: "3DD0FF9C69797CE8"
 			tasks: [{
-				id: "7BDFBC1041A85C93"
-				title: "t2 large stone barrel"
-				type: "checkmark"
+				id: "62EA0BD21C7C129B"
+				item: "gtceu:electric_sieving_array"
+				type: "item"
 			}]
 			x: -4.0d
 			y: -1.0d
@@ -871,15 +860,15 @@
 			y: -7.0d
 		}
 		{
-			dependencies: ["301FF7F900A30DC7"]
+			dependencies: ["117735789BF10989"]
 			id: "2B5CF5CCA4BB46C8"
 			tasks: [{
-				id: "2B18E4B1A2329FD6"
-				title: "t3 steam gen multi"
-				type: "checkmark"
+				id: "5E9A6FF8E2234328"
+				item: "gtceu:large_boiler_t3"
+				type: "item"
 			}]
-			x: 4.0d
-			y: -3.0d
+			x: 10.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["2D0DE63B5BC03678"]
@@ -893,15 +882,15 @@
 			y: -5.0d
 		}
 		{
-			dependencies: ["771228FABFF32E86"]
+			dependencies: ["0A8FE243A5A8CC64"]
 			id: "78712D94C318DA56"
 			tasks: [{
-				id: "76CEA9D1B1B48974"
-				title: "t2 steam gen multi"
-				type: "checkmark"
+				id: "11EA69CB5C24F9B9"
+				item: "gtceu:large_boiler_t2"
+				type: "item"
 			}]
-			x: -14.0d
-			y: -7.0d
+			x: -2.0d
+			y: -5.0d
 		}
 	]
 	title: "Wait... this isn't 4x"

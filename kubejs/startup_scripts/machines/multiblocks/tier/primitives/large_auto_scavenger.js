@@ -2,7 +2,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
 
     event
         .create('large_auto_scavenger')
-        .category('primitive')
+        .category('resource_gen')
         .setEUIO('in')
         .setMaxIOSize(1, 1, 0, 0)
         .setProgressBar(GuiTextures.PROGRESS_BAR_SIFT, FillDirection.LEFT_TO_RIGHT)

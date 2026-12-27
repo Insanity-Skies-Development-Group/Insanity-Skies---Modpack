@@ -14,7 +14,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
         .create('latex_plantation', 'primitive')
         .rotationState(RotationState.ALL)
         .recipeType('latex_plantation')
-        .appearanceBlock(GTBlocks.CASING_PRIMITIVE_BRICKS)
+		.appearanceBlock(() => Block.getBlock('minecraft:bricks'))
         .pattern(definition => FactoryBlockPattern.start()
             .aisle('AAAAAAAAA', 'AAAAAAAAA', 'BBBBBBBBB', '         ', '         ', '         ', '         ', '         ', '         ') 
             .aisle('AAAAAAAAA', 'ACCCCCCCA', 'B       B', '         ', '         ', '         ', ' DDD     ', '  D  DDD ', '      D  ') 

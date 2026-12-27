@@ -4,10 +4,8 @@ ServerEvents.recipes((event) => {
     event.recipes.gtceu
         .large_pump(id('basic_production'))
         .notConsumable('minecraft:water_bucket')
-        .perTick(true)
-        .outputFluids(`minecraft:water 5`)
-        .perTick(false)
-        .duration(1200);
+        .outputFluids(`minecraft:water 1000`)
+        .duration(200);
 
 //     event.remove({ id: 'gtceu:centrifuge/lava_separation' });
 //     event.recipes.gtceu

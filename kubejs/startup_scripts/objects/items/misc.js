@@ -16,13 +16,9 @@ StartupEvents.registry('item', (event) => {
 
     event.create('canvas').texture(`kubejs:item/hm/pre-lv/canvas`);
 
-    event.create('igneous_construct').texture(`kubejs:item/hm/pre-lv/igneous_construct`);
-
     event.create('kinetic_contraption').texture(`kubejs:item/hm/pre-lv/kinetic_contraption`);
 
     event.create('fluid_contraption').texture(`kubejs:item/hm/pre-lv/fluid_contraption`);
-
-    event.create('igneous_contraption').texture(`kubejs:item/hm/pre-lv/igneous_contraption`);
 
     event.create('pneumatic_contraption').texture(`kubejs:item/hm/pre-lv/pneumatic_contraption`);
 
