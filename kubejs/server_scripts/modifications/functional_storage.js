@@ -73,19 +73,6 @@ ServerEvents.recipes((event) => {
         })
         .id('insanity_skies:shaped/storage_controller');
 
-    event
-        .shaped(Item.of('2x functionalstorage:ender_drawer'), [
-            'OOO', 
-            'GPG', 
-            'OCO'
-        ], {
-            O: 'minecraft:obsidian',
-            G: '#forge:glass',
-            P: 'minecraft:ender_pearl',
-            C: '#gtceu:circuits/lv',
-        })
-        .id('insanity_skies:shaped/ender_drawer');
-
     // global.with_framedblocks(
     //     () => {
     //         ['1', '2', '4'].forEach((size) => {

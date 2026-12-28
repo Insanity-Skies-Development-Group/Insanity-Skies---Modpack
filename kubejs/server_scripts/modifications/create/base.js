@@ -356,7 +356,7 @@ ServerEvents.recipes((event) => {
         ], {
             F: 'create:brass_funnel',
             C: 'create:brass_casing',
-            P: 'create:precision_mechanism'
+            P: 'gtceu:brass_ingot'
         })
         .id('insanity_skies:shaped/brass_tunnel');
 
