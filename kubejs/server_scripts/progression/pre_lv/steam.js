@@ -1,5 +1,5 @@
-// ServerEvents.recipes((event) => {
-//     const id = global.id;
+ServerEvents.recipes((event) => {
+    const id = global.id;
 
 //     ['lp', 'hp'].forEach((SteamTier) => {
 //         [
@@ -403,4 +403,299 @@
 //         .transitionalItem(inter)
 //         .loops(1)
 //         .id('insanity_skies:sequenced_assembly/ulv_fluid_input');
-// });
+
+event.recipes.create
+        .mechanical_crafting('gtceu:lp_steam_solid_boiler',[
+            'BPSPB',
+            'PTITP',
+            'STCTS',
+            'PFIFP',
+            'BPSPB'
+        ],{
+            B: 'gtceu:bronze_brick_casing',
+            P: 'gtceu:bronze_plate',
+            S: 'gtceu:bronze_small_fluid_pipe',
+            T: 'create:fluid_tank',
+            I: 'gtceu:bronze_tiny_fluid_pipe',
+            C: 'kubejs:pneumatic_contraption',
+            F: 'minecraft:furnace',
+        })
+        .id('insanity_skies:mechanical_crafting/lp_steam_solid_boiler');
+
+event.recipes.create
+        .mechanical_crafting('gtceu:hp_steam_solid_boiler',[
+            'BPSPB',
+            'PTITP',
+            'STCTS',
+            'PFIFP',
+            'BPSPB'
+        ],{
+            B: 'gtceu:steel_brick_casing',
+            P: 'gtceu:gray_iron_plate',
+            S: 'gtceu:tin_alloy_small_fluid_pipe',
+            T: 'create:fluid_tank',
+            I: 'gtceu:tin_alloy_tiny_fluid_pipe',
+            C: 'kubejs:hydraulic_contraption',
+            F: 'gtceu:lp_steam_solid_boiler',
+        })
+        .id('insanity_skies:mechanical_crafting/hp_steam_solid_boiler');
+
+event.recipes.create
+        .mechanical_crafting('gtceu:hp_steam_liquid_boiler',[
+            'BPSPB',
+            'PTCTP',
+            'SOTOS',
+            'PTCTP',
+            'BPSPB'
+        ],{
+            B: 'gtceu:steel_brick_casing',
+            P: 'gtceu:gray_iron_plate',
+            S: 'gtceu:tin_alloy_small_fluid_pipe',
+            T: 'fluidlogistics:multi_fluid_tank',
+            C: 'kubejs:hydraulic_contraption',
+            O: 'gtceu:lp_steam_solid_boiler',
+        })
+        .id('insanity_skies:mechanical_crafting/hp_steam_liquid_boiler');
+
+event.recipes.create
+        .mechanical_crafting('gtceu:lp_steam_furnace',[
+            'BPTPB',
+            'PRSRP',
+            'TSFST',
+            'PRSRP',
+            'BPTPB'
+        ],{
+            B: 'gtceu:bronze_brick_casing',
+            P: 'gtceu:bronze_plate',
+            T: 'gtceu:bronze_tiny_fluid_pipe',
+            R: 'gtceu:bronze_rod',
+            S: 'gtceu:bronze_small_fluid_pipe',
+            F: 'minecraft:furnace',
+        })
+        .id('insanity_skies:mechanical_crafting/lp_steam_furnace');
+
+event.recipes.create
+        .mechanical_crafting('gtceu:lp_steam_forge_hammer',[
+            'BPTPB',
+            'PRTRP',
+            'gGMGg',
+            'PRTRP',
+            'BPTPB'
+        ],{
+            B: 'gtceu:bronze_brick_casing',
+            P: 'gtceu:bronze_plate',
+            T: 'gtceu:bronze_tiny_fluid_pipe',
+            R: 'gtceu:bronze_rod',
+            g: 'gtceu:small_bronze_gear',
+            G: 'gtceu:bronze_gear',
+            M: 'create:mechanical_press',
+        })
+        .id('insanity_skies:mechanical_crafting/lp_steam_forge_hammer')
+
+event.recipes.create
+        .mechanical_crafting('gtceu:lp_steam_macerator',[
+            'BPTPB',
+            'PGTGP',
+            'SgMgS',
+            'PGTGP',
+            'BPTPB'
+        ],{
+            B: 'gtceu:bronze_brick_casing',
+            P: 'gtceu:bronze_plate',
+            T: 'gtceu:bronze_tiny_fluid_pipe',
+            G: 'gtceu:bronze_gear',
+            g: 'gtceu:small_bronze_gear',
+            S: 'gtceu:bronze_screw',
+            M: 'create:millstone',
+        })
+        .id('insanity_skies:mechanical_crafting/lp_steam_macerator')
+
+event.recipes.create
+        .mechanical_crafting('gtceu:lp_steam_extractor',[
+            'BPTPB',
+            'PRCRP',
+            'gGMGg',
+            'PRbRP',
+            'BPTPB'
+        ],{
+            B: 'gtceu:bronze_brick_casing',
+            P: 'gtceu:bronze_plate',
+            T: 'gtceu:bronze_tiny_fluid_pipe',
+            R: 'gtceu:bronze_rod',
+            C: 'create:chute',
+            g: 'gtceu:small_bronze_gear',
+            G: 'gtceu:bronze_gear',
+            M: 'create:mechanical_press',
+            b: 'create:basin'
+        })
+        .id('insanity_skies:mechanical_crafting/lp_steam_extractor')
+
+event.recipes.create
+        .mechanical_crafting('gtceu:lp_steam_alloy_smelter',[
+            'BPFPB',
+            'PgMgP',
+            'TTbTT',
+            'PRURP',
+            'BPFPB'
+        ],{
+            B: 'gtceu:bronze_brick_casing',
+            P: 'gtceu:bronze_plate',
+            F: 'minecraft:furnace',
+            g: 'gtceu:small_bronze_gear',
+            M: 'create:mechanical_mixer',
+            T: 'gtceu:bronze_tiny_fluid_pipe',
+            b: 'create:basin',
+            R: 'gtceu:bronze_rod',
+            U: 'createlowheated:basic_burner'
+        })
+        .id('insanity_skies:mechanical_crafting/lp_steam_alloy_smelter')
+
+event.recipes.create
+        .mechanical_crafting('gtceu:lp_steam_compressor',[
+            'BPgPB',
+            'PRGRP',
+            'TTMTT',
+            'PRGRP',
+            'BPgPB'
+        ],{
+            B: 'gtceu:bronze_brick_casing',
+            P: 'gtceu:bronze_plate',
+            g: 'gtceu:small_bronze_gear',
+            R: 'gtceu:bronze_rod',
+            G: 'gtceu:bronze_gear',
+            T: 'gtceu:bronze_tiny_fluid_pipe',
+            M: 'create:mechanical_press'
+        })
+        .id('insanity_skies:mechanical_crafting/lp_steam_compressor')
+
+event.recipes.create
+        .mechanical_crafting('gtceu:hp_steam_furnace',[
+            'BPTPB',
+            'PRCRP',
+            'TSFST',
+            'PRCRP',
+            'BPTPB'
+        ],{
+            B: 'gtceu:steel_brick_casing',
+            P: 'gtceu:gray_iron_plate',
+            T: 'gtceu:tin_alloy_tiny_fluid_pipe',
+            R: 'gtceu:gray_iron_rod',
+            C: 'kubejs:hydraulic_contraption',
+            S: 'gtceu:tin_alloy_small_fluid_pipe',
+            F: 'gtceu:lp_steam_furnace',
+        })
+        .id('insanity_skies:mechanical_crafting/hp_steam_furnace')
+
+event.recipes.create
+        .mechanical_crafting('gtceu:hp_steam_forge_hammer',[
+            'BPTPB',
+            'PRCRP',
+            'gGHGg',
+            'PRCRP',
+            'BPTPB'
+        ],{
+            B: 'gtceu:steel_brick_casing',
+            P: 'gtceu:gray_iron_plate',
+            T: 'gtceu:tin_alloy_tiny_fluid_pipe',
+            R: 'gtceu:gray_iron_rod',
+            C: 'kubejs:hydraulic_contraption',
+            g: 'gtceu:small_gray_iron_gear',
+            G: 'gtceu:gray_iron_gear',
+            H: 'gtceu:lp_steam_forge_hammer',
+        })
+        .id('insanity_skies:mechanical_crafting/hp_steam_forge_hammer')
+
+event.recipes.create
+        .mechanical_crafting('gtceu:hp_steam_macerator',[
+            'BPTPB',
+            'PGCGP',
+            'SgMgS',
+            'PGCGP',
+            'BPTPB'
+        ],{
+            B: 'gtceu:steel_brick_casing',
+            P: 'gtceu:gray_iron_plate',
+            T: 'gtceu:tin_alloy_tiny_fluid_pipe',
+            G: 'gtceu:gray_iron_gear',
+            g: 'gtceu:small_gray_iron_gear',
+            C: 'kubejs:hydraulic_contraption',
+            S: 'gtceu:gray_iron_screw',
+            M: 'gtceu:lp_steam_macerator',
+        })
+        .id('insanity_skies:mechanical_crafting/hp_steam_macerator')
+
+event.recipes.create
+        .mechanical_crafting('gtceu:hp_steam_extractor',[
+            'BPTPB',
+            'PRCRP',
+            'gGEGg',
+            'PRCRP',
+            'BPTPB'
+        ],{
+            B: 'gtceu:steel_brick_casing',
+            P: 'gtceu:gray_iron_plate',
+            T: 'gtceu:tin_alloy_tiny_fluid_pipe',
+            R: 'gtceu:gray_iron_rod',
+            C: 'kubejs:hydraulic_contraption',
+            g: 'gtceu:small_gray_iron_gear',
+            G: 'gtceu:gray_iron_gear',
+            E: 'gtceu:lp_steam_extractor',
+        })
+        .id('insanity_skies:mechanical_crafting/hp_steam_extractor')
+
+event.recipes.create
+        .mechanical_crafting('gtceu:hp_steam_alloy_smelter',[
+            'BPTPB',
+            'PRSRP',
+            'TCACT',
+            'PRSRP',
+            'BPTPB'
+        ],{
+            B: 'gtceu:steel_brick_casing',
+            P: 'gtceu:gray_iron_plate',
+            T: 'gtceu:tin_alloy_tiny_fluid_pipe',
+            R: 'gtceu:gray_iron_rod',
+            S: 'gtceu:tin_alloy_small_fluid_pipe',
+            C: 'kubejs:hydraulic_contraption',
+            A: 'gtceu:lp_steam_alloy_smelter',
+        })
+        .id('insanity_skies:mechanical_crafting/hp_steam_alloy_smelter')
+
+event.recipes.create
+        .mechanical_crafting('gtceu:hp_steam_compressor',[
+            'BPgPB',
+            'PRGRP',
+            'TCcCT',
+            'PRGRP',
+            'BPgPB'
+        ],{
+            B: 'gtceu:steel_brick_casing',
+            P: 'gtceu:gray_iron_plate',
+            g: 'gtceu:small_gray_iron_gear',
+            R: 'gtceu:gray_iron_rod',
+            G: 'gtceu:gray_iron_gear',
+            T: 'gtceu:tin_alloy_tiny_fluid_pipe',
+            C: 'kubejs:hydraulic_contraption',
+            c: 'gtceu:lp_steam_compressor',
+        })
+        .id('insanity_skies:mechanical_crafting/hp_steam_compressor')
+
+
+event.recipes.create
+        .mechanical_crafting('gtceu:hp_steam_blaster',[
+            'BPTPB',
+            'PRCRP',
+            'TSFST',
+            'PRCRP',
+            'BPTPB'
+        ],{
+            B: 'gtceu:steel_brick_casing',
+            P: 'gtceu:gray_iron_plate',
+            T: 'gtceu:tin_alloy_tiny_fluid_pipe',
+            R: 'gtceu:gray_iron_rod',
+            C: 'kubejs:hydraulic_contraption',
+            S: 'gtceu:tin_alloy_small_fluid_pipe',
+            F: 'gtceu:hp_steam_furnace',
+        })
+        .id('insanity_skies:mechanical_crafting/hp_steam_blaster')
+});
