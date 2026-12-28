@@ -424,7 +424,7 @@ ServerEvents.recipes((event) => {
     event.replaceInput({ id: 'create:crafting/logistics/content_observer' }, 'create:electron_tube', 'kubejs:logistic_contraption');
     event.replaceInput({ id: 'create:crafting/logistics/stockpile_switch' }, 'create:electron_tube', 'kubejs:logistic_contraption');
     event.replaceInput({ id: 'create:crafting/appliances/copper_diving_helmet' }, 'minecraft:copper_ingot', 'gtceu:copper_plate');
-    event.replaceInput({ id: 'create:crafting/appliances/copper_diving_helmet' }, 'minecraft:copper_ingot', 'gtceu:copper_plate');
+    event.replaceInput({ id: 'create:crafting/appliances/copper_diving_boots' }, 'minecraft:copper_ingot', 'gtceu:copper_plate');
 
     event.remove({ id: 'create:crafting/kinetics/vertical_gearbox' });
     event.remove({ id: 'create:crafting/kinetics/gearbox' });
