@@ -1,7 +1,6 @@
 ServerEvents.recipes((event) => {
     const id = global.id;
 
-    // Temp for Pre-Alpha 1
     event.remove({mod: 'fluidlogistics'})
     
     event
@@ -30,5 +29,62 @@ ServerEvents.recipes((event) => {
             W: '#minecraft:wool'
         })
         .id('insanity_skies:shaped/package_list_filter');
+
+    event
+        .shaped('1x fluidlogistics:smart_hopper', [
+            'T', 
+            'H',
+            'F'
+        ], {
+            T: 'create:fluid_tank',
+            H: 'minecraft:hopper',
+            F: 'kubejs:fluid_contraption'
+        })
+        .id(`insanity_skies:shaped/smart_hopper`);
+
+    event
+        .shaped('1x fluidlogistics:fluid_transporter', [
+            'CLC',
+            'CFC'
+        ], {
+            C: 'gtceu:copper_plate',
+            L: 'kubejs:logistic_contraption',
+            F: 'fluidlogistics:smart_hopper'
+        })
+        .id(`insanity_skies:shaped/fluid_transporter`);
+
+    event
+        .shaped('2x fluidlogistics:fluid_hatch', [
+            'CR', 
+            'CH'
+        ], {
+            C: 'minecraft:copper_ingot',
+            R: 'gtceu:rubber_plate',
+            H: 'fluidlogistics:smart_hopper',
+        })
+        .id(`insanity_skies:shaped/fluid_hatch`);
+
+    event
+        .shaped('4x fluidlogistics:multi_fluid_tank', [
+            'PTP',
+            'T T',
+            'PTP'
+        ], {
+            T: 'create:fluid_tank',
+            P: 'gtceu:brass_plate'
+        })
+        .id('insanity_skies:shaped/multi_fluid_tank');
+
+    event
+        .shapeless('1x fluidlogistics:multi_fluid_tank', [
+            'fluidlogistics:horizontal_multi_fluid_tank'
+        ])
+        .id('insanity_skies:shapeless/horizontal_multi_fluid_tank');
+
+    event
+        .shapeless('1x fluidlogistics:horizontal_multi_fluid_tank', [
+            'fluidlogistics:multi_fluid_tank'
+        ])
+        .id('insanity_skies:shapeless/multi_fluid_tank');
 
 });
