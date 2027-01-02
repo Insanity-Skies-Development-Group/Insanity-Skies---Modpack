@@ -55,8 +55,12 @@ ServerEvents.recipes((event) => {
     //     .EUt(6);
 
     event.recipes.create
-        .mixing('1x gtceu:coke_clay_dust', ['1x gtceu:quartz_sand_dust', '1x gtceu:clay_dust'])
+        .mixing('2x gtceu:coke_clay_dust', ['1x gtceu:quartz_sand_dust', '1x gtceu:clay_dust'])
         .id('insanity_skies:create_mixer/coke_clay_dust');
+
+    event.recipes.create
+        .mixing('5x gtceu:refractory_heat_clay_dust', ['3x gtceu:fireclay_dust', '1x gtceu:magnesia_dust', '1x gtceu:mica_dust'])
+        .id('insanity_skies:create_mixer/refractory_heat_clay_dust');
 
     // event.recipes.gtceu
     //     .centrifuge(id('coke_clay'))
@@ -156,7 +160,7 @@ ServerEvents.recipes((event) => {
             B: 'gtceu:firebricks',
             F: 'minecraft:furnace',
         })
-        .id('insanity_skies:mechanical_crafting/primitive_ore_factory');
+        .id('insanity_skies:shaped/primitive_ore_factory');
 
     event.remove({ id: 'gtceu:smelting/smelt_dust_bronze_to_ingot' });
     event.remove({ id: 'gtceu:smelting/smelt_dust_brass_to_ingot' });

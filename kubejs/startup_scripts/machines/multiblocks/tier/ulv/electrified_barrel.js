@@ -14,7 +14,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
     event
         .create('electrified_barrel', 'multiblock')
         .rotationState(RotationState.ALL)
-        .recipeType('electrified_barrel')
+        .recipeTypes(['electrified_barrel','brewery'])
 		.appearanceBlock(() => Block.getBlock('kubejs:wroughted_machine_casing'))
 		.pattern(definition => FactoryBlockPattern.start()
 			.aisle('ABBBA', 'ABCBA', 'BBCBB', 'BCCCB', 'BBCBB', 'ABCBA', 'ABBBA') 

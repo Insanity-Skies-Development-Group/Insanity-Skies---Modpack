@@ -403,7 +403,9 @@
 		{
 			dependencies: ["301FF7F900A30DC7"]
 			id: "0EB7B1893BDE32A3"
+			optional: true
 			size: 1.0d
+			subtitle: "Not in PreAlpha 2.0"
 			tasks: [{
 				id: "074734D6F4DC9465"
 				item: "modularrouters:modular_router"
@@ -861,6 +863,7 @@
 		{
 			dependencies: ["117735789BF10989"]
 			id: "2B5CF5CCA4BB46C8"
+			optional: true
 			tasks: [{
 				id: "5E9A6FF8E2234328"
 				item: "gtceu:large_boiler_t3"
@@ -883,6 +886,7 @@
 		{
 			dependencies: ["0A8FE243A5A8CC64"]
 			id: "78712D94C318DA56"
+			optional: true
 			tasks: [{
 				id: "11EA69CB5C24F9B9"
 				item: "gtceu:large_boiler_t2"

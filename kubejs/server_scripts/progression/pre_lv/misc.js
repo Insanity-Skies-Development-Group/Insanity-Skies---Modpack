@@ -150,8 +150,6 @@ ServerEvents.recipes((event) => {
         .deploying('4x kubejs:packed_mud_ball', ['minecraft:packed_mud', 'minecraft:bowl'])
         .keepHeldItem();
 
-    event.smelting('minecraft:slime_ball', 'kubejs:ripened_mycelium_spores').id('insanity_skies:smelting/slime_ball_manual_only');
-
     event.replaceInput({ output: 'functionalstorage:configuration_tool' }, 'minecraft:emerald', '#forge:dyes/lime');
     event.remove({ id: 'gtceu:shaped/casing_steel_solid' });
     event.remove({ id: 'gtceu:assembler/casing_steel_solid' });
@@ -309,30 +307,6 @@ ServerEvents.recipes((event) => {
     //     .itemOutputs('2x kubejs:meshblock')
     //     .duration(80)
     //     .EUt(6);
-
-    let fluidPipez = 'gtceu:iron_foil';
-    event.recipes.create
-        .sequenced_assembly([Item.of(`3x pipez:fluid_pipe`)], fluidPipez, [
-            event.recipes.createDeploying(fluidPipez, [fluidPipez, `gtceu:copper_small_fluid_pipe`]),
-            event.recipes.createDeploying(fluidPipez, [fluidPipez, `gtceu:bronze_small_fluid_pipe`]),
-            event.recipes.createDeploying(fluidPipez, [fluidPipez, `gtceu:lead_small_fluid_pipe`]),
-            event.recipes.createDeploying(fluidPipez, [fluidPipez, `gtceu:wrought_iron_ring`]),
-            event.recipes.createPressing(fluidPipez, fluidPipez),
-        ])
-        .transitionalItem(fluidPipez)
-        .loops(1);
-
-    let itemPipez = 'gtceu:nickel_foil';
-    event.recipes.create
-        .sequenced_assembly([Item.of(`3x pipez:item_pipe`)], itemPipez, [
-            event.recipes.createDeploying(itemPipez, [itemPipez, `gtceu:tin_small_item_pipe`]),
-            event.recipes.createDeploying(itemPipez, [itemPipez, `gtceu:brass_small_item_pipe`]),
-            event.recipes.createDeploying(itemPipez, [itemPipez, `gtceu:nickel_small_item_pipe`]),
-            event.recipes.createDeploying(itemPipez, [itemPipez, `gtceu:wrought_iron_ring`]),
-            event.recipes.createPressing(itemPipez, itemPipez),
-        ])
-        .transitionalItem(itemPipez)
-        .loops(1);
 
     // event.remove({ output: 'architects_palette:flint_block' });
     // event

@@ -106,9 +106,10 @@ ServerEvents.recipes(event => {
 
     event.remove({ id: 'minecraft:minecart' });
 
-    event.remove({ id: /gtceu:alloy_smelter\/.*_dust.*/ });
-    event.remove({ id: /gtceu:alloy_smelter\/.*annealed_.*/ });
-    event.remove({ id: /gtceu:alloy_smelter\/.*iron_.*/ });
+    event.remove({ type: 'gtceu:alloy_smelter', input: /gtceu:.*_dust/ });
+    event.remove({ type: 'gtceu:alloy_smelter', input: /gtceu:annealed_.*/ });
+    event.remove({ type: 'gtceu:alloy_smelter', input: /minecraft:iron_.*/ });
+    event.remove({ type: 'gtceu:alloy_smelter', output: /.*brick/ });
 
     event.remove({ id: /gtceu:shaped\/.*mortar_grind.*/ });
 

@@ -84,6 +84,22 @@ ServerEvents.recipes((event) => {
         primitiveBlastFurnaceRecipesDust('bismuth_bronze',400,1);
         primitiveBlastFurnaceRecipesDust('potin',560,2);
 
+        event.recipes.gtceu
+            .primitive_blast_furnace(id(`tempering_glass_via_${material}`))
+            .itemInputs(`minecraft:glass`)
+            .itemInputs(`${1 * defaultUseQuantity}x ${materialTag}`)
+            .itemOutputs(`gtceu:tempered_glass`)
+            .itemOutputs(`${1 * defaultUseQuantity}x gtceu:tiny_${ashType}_dust`)
+            .duration(durationModifier * 800);
+
+        event.recipes.gtceu
+            .large_pbf(id(`tempering_glass_via_${material}`))
+            .itemInputs(`16x minecraft:glass`)
+            .itemInputs(`${1 * defaultUseQuantity}x ${blockTag}`)
+            .itemOutputs(`16x gtceu:tempered_glass`)
+            .itemOutputs(`${1 * defaultUseQuantity * 2}x gtceu:${ashType}_dust`)
+            .duration(9 * durationModifier * 800);
+
         const reinforcedBlastFurnaceRecipes = (input,output,durationScaler,baseFuelQuantity) => {
 
             event.recipes.gtceu

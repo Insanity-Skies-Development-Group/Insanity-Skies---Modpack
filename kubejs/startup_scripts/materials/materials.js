@@ -344,7 +344,7 @@ GTCEuStartupEvents.registry('gtceu:material', event => {
     event
         .create('refractory_heat_clay')
         .dust()
-        .components('1x fireclay','1x magnesia','1x mica')
+        .components('3x fireclay','1x magnesia','1x mica')
         .color(0x704885)
         .secondaryColor(0x37167a)
         .iconSet(ROUGH)

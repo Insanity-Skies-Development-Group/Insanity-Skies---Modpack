@@ -1,6 +1,21 @@
 ServerEvents.recipes((event) => {
     const id = global.id;
 
+    event.recipes.gtceu
+        .extractor(id('slime'))
+        .itemInputs('kubejs:ripened_mycelium_spores')
+        .itemOutputs('minecraft:slime_ball')
+        .duration(120)
+        .EUt(GTValues.VHA[GTValues.ULV]);
+
+    event.recipes.create
+        .mixing(Fluid.of('gtceu:fungal_concrete', 1200), [
+            Fluid.of('gtceu:concrete', 1000),
+            Fluid.of('exnihilosequentia:witch_water', 200),
+            'minecraft:bone_meal'
+        ])
+        .id('insanity_skies:create_mixer/fungal_concrete');
+
     // Ethanol => Ethane
     // ['fermented_spider_eye', 'fermentable'].forEach((type) => {
     //     event.remove({ id: `createdieselgenerators:basin_fermenting/${type}` });
@@ -271,8 +286,15 @@ ServerEvents.recipes((event) => {
         .id('insanity_skies:mechanical_crafting/logistic_contraption');
 
     event.recipes.gtceu
-        .alloy_smelter(id('rose_quartz'))
-        .itemInputs('7x minecraft:redstone','2x gtceu:quartzite_gem')
+        .alloy_smelter(id('rose_quartz_from_quartzite'))
+        .itemInputs('9x minecraft:redstone','2x gtceu:quartzite_gem')
+        .itemOutputs('2x create:rose_quartz')
+        .duration(360)
+        .EUt(GTValues.VHA[GTValues.LV]);
+
+    event.recipes.gtceu
+        .alloy_smelter(id('rose_quartz_from_quartz'))
+        .itemInputs('9x minecraft:redstone','2x minecraft:quartz')
         .itemOutputs('2x create:rose_quartz')
         .duration(360)
         .EUt(GTValues.VHA[GTValues.LV]);

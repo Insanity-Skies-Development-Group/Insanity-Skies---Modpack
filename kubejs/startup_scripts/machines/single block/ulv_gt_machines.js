@@ -5,7 +5,9 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .create(machine, 'simple')
             .tiers(GTValues.ULV)
             .definition((tier, builder) =>
-                builder.recipeType(machine).workableTieredHullModel(`gtceu:block/machines/${machine}`)
+                builder
+                    .recipeType(machine)
+                    .workableTieredHullModel(`gtceu:block/machines/${machine}`)
             );
     };
 

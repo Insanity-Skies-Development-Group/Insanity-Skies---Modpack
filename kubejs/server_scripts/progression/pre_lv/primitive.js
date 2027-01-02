@@ -182,17 +182,8 @@ ServerEvents.recipes((event) => {
     event.recipes.create.cutting(`3x create:shaft`, `create:andesite_alloy`).id(`insanity_skies:cutting/shaft`);
 
     [
-        'oak',
-        'spruce',
-        'birch',
-        'jungle',
-        'acacia',
-        'dark_oak',
-        'mangrove',
-        'cherry',
-        'bamboo',
-        'crimson',
-        'warped',
+        'oak','spruce','birch','jungle','acacia','dark_oak',
+        'mangrove','cherry','bamboo','crimson','warped',
     ].forEach((log) => {
         event.remove({ output: `exnihilosequentia:${log}_sieve` });
         event
@@ -231,34 +222,6 @@ ServerEvents.recipes((event) => {
             .id(`insanity_skies:cutting/${log}_slab`);
         event.recipes.create.cutting(`minecraft:stick`, `minecraft:${log}_slab`).id(`insanity_skies:cutting/stick_${log}`);
 
-        if (log == 'bamboo') return;
-
-        event.remove({ output: `functionalstorage:${log}_1` });
-        event
-            .shaped(`functionalstorage:${log}_1`, [
-                'WSW', 
-                'SCS', 
-                'WSW'
-            ], {
-                W: 'gtceu:iron_screw',
-                S: `minecraft:${log}_slab`,
-                C: 'minecraft:chest',
-            })
-            .id(`insanity_skies:shaped/funcstor_${log}_drawer_1x`);
-
-        event.remove({ output: `functionalstorage:${log}_2` });
-        event.shapeless(`2x functionalstorage:${log}_2`, [`2x functionalstorage:${log}_1`]);
-
-        event.remove({ output: `functionalstorage:${log}_4` });
-        event.shapeless(`2x functionalstorage:${log}_4`, [`2x functionalstorage:${log}_2`]);
-
-        event
-            .shaped(`4x functionalstorage:${log}_4`, [
-                'DD', 
-                'DD'
-            ], { 
-                D: `functionalstorage:${log}_1` })
-            .id(`insanity_skies:shaped/${log}_1_alt`);
     });
 
     event.remove({ output: `minecraft:crafting_table` });
