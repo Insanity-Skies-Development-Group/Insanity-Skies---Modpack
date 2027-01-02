@@ -16,7 +16,7 @@
 	}]
 	quests: [
 		{
-			dependencies: ["74BB91295B6B22F0"]
+			dependencies: ["4C9BF86B532F48A1"]
 			id: "4D8EFEA7036CD327"
 			size: 1.0d
 			tasks: [{
@@ -24,8 +24,8 @@
 				item: "gtceu:ulv_assembler"
 				type: "item"
 			}]
-			x: 0.0d
-			y: -3.0d
+			x: 4.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["74BB91295B6B22F0"]
@@ -37,7 +37,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: -1.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["6974D4ADDEA9535F"]
@@ -50,7 +50,7 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: -1.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["301FF7F900A30DC7"]
@@ -60,7 +60,7 @@
 				item: "gtceu:mega_coke_oven"
 				type: "item"
 			}]
-			x: 4.0d
+			x: 2.0d
 			y: -1.0d
 		}
 		{
@@ -72,8 +72,8 @@
 				item: "gtceu:coke_gem"
 				type: "item"
 			}]
-			x: 6.0d
-			y: -3.0d
+			x: 4.0d
+			y: -1.0d
 		}
 		{
 			dependencies: [
@@ -86,19 +86,19 @@
 				item: "gtceu:damascus_steel_ingot"
 				type: "item"
 			}]
-			x: 8.0d
-			y: -5.0d
+			x: 6.0d
+			y: -3.0d
 		}
 		{
-			dependencies: ["4F573E8A8EA0C9B6"]
+			dependencies: ["301FF7F900A30DC7"]
 			id: "4048F116069786BF"
 			tasks: [{
 				id: "60B87F0862B6639E"
 				item: "gtceu:mega_bloomery"
 				type: "item"
 			}]
-			x: 8.0d
-			y: -7.0d
+			x: 4.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["3A1AE7329B090F5C"]
@@ -233,13 +233,14 @@
 				item: "kubejs:ulv_circuit_1"
 				type: "item"
 			}]
-			x: 2.0d
-			y: -9.0d
+			x: 0.0d
+			y: -7.0d
 		}
 		{
 			dependencies: [
 				"5D7F04E799702BAB"
 				"1AF5ABF5D4FB1244"
+				"301FF7F900A30DC7"
 			]
 			id: "4C9BF86B532F48A1"
 			shape: "octagon"
@@ -250,7 +251,7 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: -7.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["6BE934F78E8CEC85"]
@@ -260,11 +261,11 @@
 				item: "kubejs:ulv_circuit_3"
 				type: "item"
 			}]
-			x: 4.0d
+			x: 8.0d
 			y: -5.0d
 		}
 		{
-			dependencies: ["7AA107CB16AC7232"]
+			dependencies: ["2D0DE63B5BC03678"]
 			id: "117735789BF10989"
 			shape: "gear"
 			size: 1.25d
@@ -278,8 +279,8 @@
 		}
 		{
 			dependencies: [
-				"301FF7F900A30DC7"
 				"2C2CF65602A4939F"
+				"7AA107CB16AC7232"
 			]
 			id: "6BE934F78E8CEC85"
 			shape: "gear"
@@ -289,8 +290,8 @@
 				item: "gtceu:basic_circuit_assembly"
 				type: "item"
 			}]
-			x: 2.0d
-			y: -3.0d
+			x: 6.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["53ECB443BF400357"]
@@ -300,8 +301,8 @@
 				item: "gtceu:terminal"
 				type: "item"
 			}]
-			x: -14.0d
-			y: -9.0d
+			x: -11.0d
+			y: -10.0d
 		}
 		{
 			dependencies: [
@@ -397,7 +398,7 @@
 				item: "gtceu:red_alloy_ingot"
 				type: "item"
 			}]
-			x: -16.0d
+			x: -14.0d
 			y: -9.0d
 		}
 		{
@@ -411,19 +412,8 @@
 				item: "modularrouters:modular_router"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["301FF7F900A30DC7"]
-			id: "39E9FEE7A5F2BD5B"
-			tasks: [{
-				id: "4218C5698080ABB9"
-				item: "gtceu:steam_alloyer"
-				type: "item"
-			}]
-			x: 4.0d
-			y: -3.0d
+			x: 0.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["3A1AE7329B090F5C"]
@@ -572,7 +562,7 @@
 					type: "checkmark"
 				}
 			]
-			x: -10.0d
+			x: -8.0d
 			y: -9.0d
 		}
 		{
@@ -610,13 +600,13 @@
 				title: "Knapping"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: -11.0d
+			x: 2.0d
+			y: -9.0d
 		}
 		{
 			dependencies: [
 				"4A9BD3945A0A1E9D"
-				"624C1E0FD86FD884"
+				"4E0718995767109D"
 			]
 			id: "641D73AE6A72FE33"
 			tasks: [{
@@ -624,8 +614,8 @@
 				item: "gtceu:resistor"
 				type: "item"
 			}]
-			x: 0.0d
-			y: -7.0d
+			x: 1.0d
+			y: -8.0d
 		}
 		{
 			dependencies: [
@@ -638,8 +628,8 @@
 				item: "gtceu:red_alloy_single_wire"
 				type: "item"
 			}]
-			x: -14.0d
-			y: -7.0d
+			x: -12.0d
+			y: -9.0d
 		}
 		{
 			dependencies: [
@@ -690,7 +680,7 @@
 			y: -9.0d
 		}
 		{
-			dependencies: ["4D8EFEA7036CD327"]
+			dependencies: ["4E0718995767109D"]
 			id: "5D7F04E799702BAB"
 			tasks: [
 				{
@@ -709,8 +699,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -5.0d
+			x: 2.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["55B15054D3B78F2E"]
@@ -728,8 +718,8 @@
 				}
 			]
 			title: "Carbon"
-			x: 8.0d
-			y: -3.0d
+			x: 6.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["41BCA7E0617042DE"]
@@ -741,8 +731,8 @@
 				title: "Power"
 				type: "checkmark"
 			}]
-			x: -8.0d
-			y: -9.0d
+			x: -7.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["73CD76CEA3D91EED"]
@@ -770,15 +760,15 @@
 			y: -7.0d
 		}
 		{
-			dependencies: ["4F573E8A8EA0C9B6"]
+			dependencies: ["2D0DE63B5BC03678"]
 			id: "432D449F5F14F122"
 			tasks: [{
 				id: "3DE57CA7C890803D"
 				item: "gtceu:electric_slurry_strainer"
 				type: "item"
 			}]
-			x: 6.0d
-			y: -9.0d
+			x: 8.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["334BA1EE323BD63E"]
@@ -811,21 +801,25 @@
 				type: "item"
 			}]
 			x: 4.0d
-			y: -7.0d
+			y: -5.0d
 		}
 		{
-			dependencies: ["2D0DE63B5BC03678"]
+			dependencies: ["4C9BF86B532F48A1"]
+			hide_dependent_lines: true
 			id: "4F573E8A8EA0C9B6"
 			tasks: [{
 				id: "4481AED8EA58B59F"
 				title: "t2 kinetic hatch"
 				type: "checkmark"
 			}]
-			x: 6.0d
-			y: -7.0d
+			x: 3.0d
+			y: -4.0d
 		}
 		{
-			dependencies: ["432D449F5F14F122"]
+			dependencies: [
+				"432D449F5F14F122"
+				"4F573E8A8EA0C9B6"
+			]
 			id: "0D75CB7D08C0A8E3"
 			shape: "gear"
 			size: 1.25d
@@ -836,7 +830,7 @@
 				type: "checkmark"
 			}]
 			x: 10.0d
-			y: -9.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["74BB91295B6B22F0"]
@@ -857,8 +851,8 @@
 				item: "gtceu:ulv_machine_hull"
 				type: "item"
 			}]
-			x: -12.0d
-			y: -7.0d
+			x: -10.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["117735789BF10989"]
@@ -870,7 +864,7 @@
 				type: "item"
 			}]
 			x: 10.0d
-			y: -7.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["2D0DE63B5BC03678"]
@@ -880,8 +874,8 @@
 				title: "steam turbine"
 				type: "checkmark"
 			}]
-			x: 6.0d
-			y: -5.0d
+			x: 8.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["0A8FE243A5A8CC64"]
@@ -892,8 +886,8 @@
 				item: "gtceu:large_boiler_t2"
 				type: "item"
 			}]
-			x: -1.0d
-			y: -4.0d
+			x: 0.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["27C34074704FFB5B"]
@@ -931,7 +925,8 @@
 				"5B5C6DD98E119D94"
 				"7CD00805074FEA0D"
 			]
-			description: ["The Terminal does not approve of this design"]
+			description: ["The Terminal does not approve of this design.... for now"]
+			icon: "gtceu:basic_studiary"
 			id: "0F30A5D87EE3BDF2"
 			shape: "circle"
 			subtitle: "Not Needed in PreAlpha"
@@ -951,15 +946,15 @@
 			y: -5.0d
 		}
 		{
-			dependencies: ["4C9BF86B532F48A1"]
+			dependencies: ["4D8EFEA7036CD327"]
 			id: "2C2CF65602A4939F"
 			tasks: [{
 				id: "6D66BC094569535F"
 				item: "kubejs:ulv_emitter"
 				type: "item"
 			}]
-			x: 2.0d
-			y: -5.0d
+			x: 6.0d
+			y: -7.0d
 		}
 	]
 	title: "Wait... this isn't 4x"

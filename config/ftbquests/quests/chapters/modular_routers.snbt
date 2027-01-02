@@ -5,21 +5,15 @@
 	group: "09BCC84318EF0F4A"
 	icon: "modularrouters:modular_router"
 	id: "5F79E956904E330E"
-	order_index: 5
-	quest_links: [ ]
+	order_index: 4
+	quest_links: [{
+		id: "732FF869B22474E1"
+		linked_quest: "0EB7B1893BDE32A3"
+		size: 1.5d
+		x: -0.5d
+		y: 0.0d
+	}]
 	quests: [
-		{
-			hide_until_deps_complete: true
-			id: "6AE4AF1DD0002698"
-			size: 1.5d
-			tasks: [{
-				id: "67C6FA73FA0857B8"
-				item: "modularrouters:modular_router"
-				type: "item"
-			}]
-			x: -0.75d
-			y: 0.0d
-		}
 		{
 			dependencies: ["77E19589278F3347"]
 			description: ["A Mk1 Sender module will by default send 1 item at a time from a selected adjacent block."]
@@ -100,7 +94,7 @@
 			y: -3.5d
 		}
 		{
-			dependencies: ["6AE4AF1DD0002698"]
+			dependencies: ["0EB7B1893BDE32A3"]
 			description: [
 				"A Modular Router [MR] is enabled by the modules that they hold."
 				""

@@ -5,10 +5,11 @@
 	group: "09BCC84318EF0F4A"
 	icon: "create:stock_ticker"
 	id: "5B9688A365AAFEBC"
-	order_index: 3
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["0B6C67757BB838D3"]
 			description: ["Create's Storage and Autocrafting System."]
 			hide_until_deps_complete: true
 			icon: "create:stock_ticker"

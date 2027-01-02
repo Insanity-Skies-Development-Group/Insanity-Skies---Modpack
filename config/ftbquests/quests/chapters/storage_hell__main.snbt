@@ -11,9 +11,7 @@
 	quests: [
 		{
 			dependencies: ["278AB32EECE9FA5F"]
-			hide_until_deps_complete: true
 			id: "265025566B480345"
-			subtitle: "Smallest backpack in the pack"
 			tasks: [{
 				id: "7F7E3F49D7BB4EFD"
 				item: "simplybackpacks:commonbackpack"
@@ -24,10 +22,9 @@
 		}
 		{
 			dependencies: ["278AB32EECE9FA5F"]
-			hide_until_deps_complete: true
 			icon: "projectred_transmission:red_alloy_wire"
 			id: "0F44AF3EB49C55BD"
-			subtitle: "Redstone with actual logic components"
+			subtitle: "Redstone with Logic Components"
 			tasks: [{
 				id: "6867548203C70C25"
 				item: "projectred_core:plate"
@@ -40,7 +37,6 @@
 		{
 			dependencies: ["278AB32EECE9FA5F"]
 			id: "109FC1579CF55248"
-			subtitle: "Instant Travel!"
 			tasks: [{
 				id: "7F76F7B5453CC644"
 				item: "travelanchors:travel_anchor"
@@ -52,7 +48,6 @@
 		{
 			dependencies: ["278AB32EECE9FA5F"]
 			id: "48EC507E7CE94E14"
-			subtitle: "Not only is this unrealistic, it's also crazy useful!"
 			tasks: [
 				{
 					id: "7A3D4308E6D88B1B"
@@ -64,6 +59,11 @@
 					item: "trashcans:liquid_trash_can"
 					type: "item"
 				}
+				{
+					id: "73F3EC7BE0DAA900"
+					item: "trashcans:energy_trash_can"
+					type: "item"
+				}
 			]
 			title: "Trash Cans"
 			x: 3.0d
@@ -71,9 +71,7 @@
 		}
 		{
 			dependencies: ["278AB32EECE9FA5F"]
-			hide_until_deps_complete: true
 			id: "25CDEFF7D3E8D86B"
-			subtitle: "God, are these helpful"
 			tasks: [
 				{
 					id: "076614147A3CF8BA"
@@ -116,6 +114,7 @@
 			y: 1.5d
 		}
 		{
+			dependencies: ["1472BFF306FEA342"]
 			icon: "create:builders_tea"
 			id: "278AB32EECE9FA5F"
 			size: 2.0d
@@ -131,7 +130,6 @@
 		{
 			dependencies: ["265025566B480345"]
 			id: "4BC73A2B3A795355"
-			subtitle: "Common backpack but it's uncommon"
 			tasks: [{
 				id: "137DD4F4D8A1CD3F"
 				item: "simplybackpacks:uncommonbackpack"
@@ -143,7 +141,6 @@
 		{
 			dependencies: ["4BC73A2B3A795355"]
 			id: "05D99A120BBE1639"
-			subtitle: "Rare mean it's the rarest right?!"
 			tasks: [{
 				id: "01EDF03C5CA56773"
 				item: "simplybackpacks:rarebackpack"
@@ -154,9 +151,7 @@
 		}
 		{
 			dependencies: ["109FC1579CF55248"]
-			description: ["Travel Staffs let you teleport to pre-existing Travel Anchors."]
 			id: "4ED7CB5C41CAFD5E"
-			subtitle: "Twavel shtick"
 			tasks: [{
 				id: "1E84DA5294C8D3AD"
 				item: "travelanchors:travel_staff"
@@ -166,34 +161,8 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["05D99A120BBE1639"]
-			description: [""]
-			id: "56022D2F92B10DA9"
-			subtitle: "&l&b&kA&r&l&dEPIC&r&l&b&kA&r"
-			tasks: [{
-				id: "49DCED4978F3DF55"
-				item: "simplybackpacks:epicbackpack"
-				type: "item"
-			}]
-			x: 6.0d
-			y: -3.5d
-		}
-		{
-			dependencies: ["56022D2F92B10DA9"]
-			id: "03C1B04C93E7A177"
-			subtitle: "Biggest backpack in the pack :D"
-			tasks: [{
-				id: "05BDDAEBB92317A5"
-				item: "simplybackpacks:ultimatebackpack"
-				type: "item"
-			}]
-			x: 6.0d
-			y: -2.0d
-		}
-		{
 			dependencies: ["278AB32EECE9FA5F"]
 			id: "5DAA6731947B2A67"
-			subtitle: "Handy"
 			tasks: [{
 				id: "4940806B656F8E10"
 				item: "effortlessbuilding:reach_upgrade1"
@@ -205,7 +174,6 @@
 		{
 			dependencies: ["5DAA6731947B2A67"]
 			id: "071C2473253E5335"
-			subtitle: "Footy"
 			tasks: [{
 				id: "7E28377607133864"
 				item: "effortlessbuilding:reach_upgrade2"
@@ -217,7 +185,6 @@
 		{
 			dependencies: ["071C2473253E5335"]
 			id: "713E387D919ABABF"
-			subtitle: "Army"
 			tasks: [{
 				id: "33F120BEAF6C12FD"
 				item: "effortlessbuilding:reach_upgrade3"
@@ -229,7 +196,6 @@
 		{
 			dependencies: ["48EC507E7CE94E14"]
 			id: "372933951AB7BE00"
-			subtitle: "Even MORE unrealistic, and about the same level of useful"
 			tasks: [{
 				id: "62C802EE105AD2A0"
 				item: "trashcans:ultimate_trash_can"

@@ -207,6 +207,11 @@
 					item: "gtceu:steam_forge"
 					type: "item"
 				}
+				{
+					id: "1D920F03F11A079C"
+					item: "gtceu:steam_alloyer"
+					type: "item"
+				}
 			]
 			title: "More Steam Multis"
 			x: -7.5d
@@ -875,15 +880,18 @@
 			y: -4.0d
 		}
 		{
-			dependencies: ["40B1212619EC3444"]
+			dependencies: [
+				"3A3BD0ECA7FC8D38"
+				"6E4E66851C359241"
+			]
 			id: "78BC939D08953B1B"
 			tasks: [{
 				id: "1516EDD26ED5FE79"
 				item: "gtceu:primitive_hatch"
 				type: "item"
 			}]
-			x: -9.5d
-			y: 0.0d
+			x: -12.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["3A3BD0ECA7FC8D38"]

@@ -1,10 +1,12 @@
 GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
+
     event
         .create('steam_assembler')
         .category('steam')
         .setMaxIOSize(6, 1, 2, 0)
         .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, FillDirection.LEFT_TO_RIGHT)
         .setSound(GTSoundEntries.ASSEMBLER);
+
 });
 
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {
@@ -34,8 +36,8 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .where('D', Predicates.blocks('create:andesite_encased_shaft'))
             .where('E', Predicates.blocks('gtceu:gray_iron_frame'))
             .where('F', Predicates.blocks('gtceu:tempered_glass'))
-            .where('G', Predicates.blocks('kubejs:wroughted_gearbox'))
-            .where('H', Predicates.blocks('kubejs:wroughted_pipe_casing'))
+            .where('G', Predicates.blocks('gtceu:bronze_gearbox'))
+            .where('H', Predicates.blocks('gtceu:bronze_pipe_casing'))
             .where('I', Predicates.blocks('gtceu:wrought_iron_frame'))
             .where('J', Predicates.blocks('create:mechanical_arm'))
             .where('L', Predicates.blocks('create:depot'))
@@ -43,4 +45,5 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             .build()
         )
         .workableCasingModel('kubejs:block/casings/basic/high_steam_machine_casing','gtceu:block/machines/assembler');
+        
 });
